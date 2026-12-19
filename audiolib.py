@@ -102,7 +102,7 @@ def hook_png(text, path):
     ov.save(path)
 def cta_png(cliff, path):
     ov = Image.new("RGBA", (720, 1280), (0, 0, 0, 0)); d = ImageDraw.Draw(ov)
-    lines = ["follow so you don't", "miss part 2"] if cliff else ["follow for more stories", "from this town"]
+    lines = ["part 2 is on my page", "tap my name to watch"] if cliff else ["follow for more stories", "from this town"]
     y = 900
     d.rounded_rectangle([90, y - 18, 630, y + 2 * 54 + 14], 28, fill=(255, 40, 80, 215))
     for i, ln in enumerate(lines):

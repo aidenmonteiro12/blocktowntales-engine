@@ -41,9 +41,9 @@ def next_slot(after):
 
 def when(part2, part1):
     h = {12: "noon", 17: "5 PM", 20: "8 PM"}[part2.hour]
-    if part2.date() == part1.date(): return f"Part 2 at {h}."
-    if part2.date() == part1.date() + timedelta(days=1): return f"Part 2 tomorrow at {h}."
-    return f"Part 2 on {part2.strftime('%A')} at {h}."
+    if part2.date() == part1.date(): return f"Part 2 at {h} on my page 👉"
+    if part2.date() == part1.date() + timedelta(days=1): return f"Part 2 tomorrow at {h} on my page 👉"
+    return f"Part 2 on {part2.strftime('%A')} at {h} on my page 👉"
 
 def assign(sid, a1, a2):
     s = load()
@@ -53,7 +53,7 @@ def assign(sid, a1, a2):
     now = datetime.now(TZ) + timedelta(hours=2)
     last = datetime.fromisoformat(s["last_slot"])
     t1 = next_slot(max(last, now)); t2 = next_slot(t1)
-    base1 = re.sub(r"\s*Part 2[^.👇]*\.?", "", st["caption1"]).strip()
+    base1 = re.sub(r"\s*Part 2[^.👇👉]*(\.| 👉)?", "", st["caption1"]).strip()
     c1 = base1 + " " + when(t2, t1) + TAGS
     c2 = st["caption2"].strip() + TAGS
     secs = [None, None]
@@ -81,7 +81,7 @@ def reslot(after_iso):
     for i, r in enumerate(s["ready"]):
         if r["part"] == 1 and i + 1 < len(s["ready"]) and s["ready"][i + 1]["story"] == r["story"]:
             t1 = datetime.fromisoformat(r["dueAt"]); t2 = datetime.fromisoformat(s["ready"][i + 1]["dueAt"])
-            r["caption"] = re.sub(r"Part 2 (at|tomorrow at|on \w+ at) [^.]+\.", when(t2, t1), r["caption"])
+            r["caption"] = re.sub(r"Part 2 (at|tomorrow at|on \w+ at) [^.👉#]+(\.| 👉)", when(t2, t1), r["caption"])
     if s["ready"]: s["last_slot"] = s["ready"][-1]["dueAt"]
     save(s); print(json.dumps(s["ready"], indent=1, ensure_ascii=False))
 

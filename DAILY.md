@@ -40,6 +40,8 @@ Run `python3 postq.py monetize`. If `active` is false:
    2. Tell the user, **prominently**, that the account now qualifies. They must apply themselves: TikTok app → Profile → ☰ → TikTok Studio → Creator Rewards Program. You can't apply for them.
 
    Videos that are already scheduled in Buffer stay as they are; don't edit or delete them.
+
+**Playlists:** TikTok usually unlocks creator playlists at about 10,000 followers. The first time Windsor shows 10,000+ followers, also tell the user they can group each story's two parts into a playlist (Profile → Manage playlists, or TikTok Studio → Playlist). Playlists are made in the app; you can't make them yourself.
 3. If the user has said in the repo (a `MONETIZE_ON` file) that they joined, treat it as active too.
 
 If `active` is true: make every new story in long format (see STORY_GUIDE.md, "Monetization mode"), and never create a Buffer post for a ready item without `seconds` ≥ 60.
