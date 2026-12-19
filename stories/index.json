@@ -1,0 +1,68 @@
+[
+ {
+  "id": "s1_late",
+  "title": "Late to school",
+  "theme": "teen always late because he takes his little sister to school and visits mom in hospital",
+  "narrator": "am_michael"
+ },
+ {
+  "id": "s1_lily",
+  "title": "Lily's play",
+  "theme": "nobody came to her school play; brother bursts in on video call with mom",
+  "narrator": "af_sky"
+ },
+ {
+  "id": "s1_marcus",
+  "title": "Marcus",
+  "theme": "class clown sleeps in class because he works nights helping his family",
+  "narrator": "am_puck"
+ },
+ {
+  "id": "s1_ruiz",
+  "title": "Mr. Ruiz",
+  "theme": "lonely old man on a bench nobody waves to; becomes crossing guard",
+  "narrator": "am_onyx"
+ },
+ {
+  "id": "s1_harlow",
+  "title": "Ms. Harlow",
+  "theme": "strict teacher learns why a student is late",
+  "narrator": "af_sarah"
+ },
+ {
+  "id": "s1_mom",
+  "title": "Mom",
+  "theme": "mom in hospital watching kids from window; gets better",
+  "narrator": "af_heart"
+ },
+ {
+  "id": "s2_danny",
+  "title": "Danny",
+  "theme": "new kid eats lunch alone; Marcus sits with him",
+  "narrator": "am_liam"
+ },
+ {
+  "id": "s2_rosa",
+  "title": "Nurse Rosa",
+  "theme": "night-shift nurse never home; daughter brings home to her",
+  "narrator": "af_nicole"
+ },
+ {
+  "id": "s2_biscuit",
+  "title": "Biscuit",
+  "theme": "stray dog with no family; Mr. Ruiz adopts him",
+  "narrator": "am_adam"
+ },
+ {
+  "id": "s2_sophie",
+  "title": "Sophie",
+  "theme": "silent girl sings at the talent show",
+  "narrator": "af_jessica"
+ },
+ {
+  "id": "s2_jayden",
+  "title": "Jayden's future",
+  "theme": "doesn't know what he wants to be; decides to become a nurse",
+  "narrator": "am_michael"
+ }
+]

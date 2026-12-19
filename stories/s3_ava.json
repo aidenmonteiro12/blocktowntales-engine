@@ -1,0 +1,447 @@
+{
+ "id": "s3_ava",
+ "title": "Ava's birthday",
+ "label": "ava's story",
+ "narrator": "af_kore",
+ "key": 3,
+ "hook1": "she didn't tell\nanyone it was\nher birthday",
+ "hook2": "every light in\nthe house was off",
+ "caption1": "She didn't tell anyone it was her birthday. Part 2 at 8 PM \ud83d\udc47",
+ "caption2": "Tag someone who made your birthday special \ud83c\udf82",
+ "characters": {
+  "ava": {
+   "base": "kid4",
+   "shirt": "#e8a0c8",
+   "pants": "#e8a0c8",
+   "dress": true,
+   "hair": "pigtails",
+   "hairColor": "#2a1a10",
+   "skin": "#8a5a3c",
+   "small": true,
+   "face": "neutral"
+  },
+  "grandma": {
+   "base": "adult1",
+   "shirt": "#8a6a9a",
+   "pants": "#4a3a4a",
+   "hair": "bun",
+   "hairColor": "#d8d8d8",
+   "glasses": true,
+   "skin": "#8a5a3c",
+   "face": "soft"
+  }
+ },
+ "parts": [
+  {
+   "lines": [
+    {
+     "text": "In this town, every kid gets a birthday party.",
+     "beat": {
+      "set": "park",
+      "cast": [
+       {
+        "who": "kid0",
+        "spot": "A",
+        "do": "cheer",
+        "face": "laugh",
+        "prop": "balloon"
+       },
+       {
+        "who": "kid3",
+        "spot": "B",
+        "do": "cheer",
+        "face": "laugh"
+       }
+      ],
+      "extras": 4,
+      "fx": [
+       "confetti"
+      ],
+      "cam": "wide"
+     },
+     "pause": 0.3,
+     "speed": 1.0
+    },
+    {
+     "text": "Except for me.",
+     "beat": {
+      "set": "street",
+      "time": "dusk",
+      "cast": [
+       {
+        "who": "ava",
+        "do": "sad_walk",
+        "face": "sad",
+        "prop": "backpack"
+       }
+      ],
+      "cam": "follow:0"
+     },
+     "pause": 0.6,
+     "speed": 0.95
+    },
+    {
+     "text": "I live with my grandma. She works two jobs, so we don't really do parties.",
+     "beat": {
+      "set": "living",
+      "time": "night",
+      "cast": [
+       {
+        "who": "grandma",
+        "spot": "couch1",
+        "do": "sleep"
+       },
+       {
+        "who": "ava",
+        "spot": "B",
+        "face": "soft"
+       }
+      ],
+      "cam": "wide"
+     },
+     "pause": 0.4,
+     "speed": 1.0
+    },
+    {
+     "text": "On my birthday, I didn't tell anyone at school.",
+     "beat": {
+      "set": "classroom",
+      "board": [
+       "Spelling Test",
+       "Today!"
+      ],
+      "cast": [
+       {
+        "who": "ava",
+        "spot": "desk6",
+        "face": "sad",
+        "do": "look_down"
+       }
+      ],
+      "extras": 9,
+      "cam": "close:0"
+     },
+     "pause": 0.4,
+     "speed": 1.0
+    },
+    {
+     "text": "But Lily saw the date on my folder.",
+     "beat": {
+      "set": "classroom",
+      "board": [
+       "Spelling Test",
+       "Today!"
+      ],
+      "cast": [
+       {
+        "who": "lily",
+        "spot": "desk7",
+        "face": "surprised"
+       },
+       {
+        "who": "ava",
+        "spot": "desk6",
+        "face": "neutral"
+       }
+      ],
+      "extras": 8,
+      "cam": "two:0,1"
+     },
+     "pause": 0.3,
+     "speed": 1.0
+    },
+    {
+     "text": "Is today your birthday?",
+     "beat": {
+      "set": "classroom",
+      "board": [
+       "Spelling Test",
+       "Today!"
+      ],
+      "cast": [
+       {
+        "who": "lily",
+        "spot": "desk7",
+        "do": "talk",
+        "face": "smile"
+       }
+      ],
+      "extras": 8,
+      "cam": "close:0"
+     },
+     "pause": 0.4,
+     "speed": 1.05,
+     "voice": "af_sky"
+    },
+    {
+     "text": "I said no. I didn't want anyone to feel sorry for me.",
+     "beat": {
+      "set": "classroom",
+      "board": [
+       "Spelling Test",
+       "Today!"
+      ],
+      "cast": [
+       {
+        "who": "ava",
+        "spot": "desk6",
+        "face": "sad",
+        "do": "talk"
+       }
+      ],
+      "extras": 8,
+      "cam": "close:0"
+     },
+     "pause": 0.5,
+     "speed": 1.0
+    },
+    {
+     "text": "That night, I walked home. And every light in our house was off.",
+     "beat": {
+      "set": "street",
+      "time": "night",
+      "cast": [
+       {
+        "who": "ava",
+        "spot": "C",
+        "do": "walk_in",
+        "face": "surprised"
+       }
+      ],
+      "cam": "wide"
+     },
+     "pause": 0.8,
+     "speed": 0.95
+    }
+   ]
+  },
+  {
+   "lines": [
+    {
+     "text": "I opened the door.",
+     "beat": {
+      "set": "living",
+      "time": "night",
+      "cast": [
+       {
+        "who": "ava",
+        "spot": "door",
+        "face": "surprised"
+       }
+      ],
+      "cam": "medium:0"
+     },
+     "pause": 0.2,
+     "speed": 1.0
+    },
+    {
+     "text": "Surprise!",
+     "beat": {
+      "set": "living",
+      "time": "night",
+      "tree": true,
+      "cast": [
+       {
+        "who": "lily",
+        "spot": "A",
+        "do": "cheer",
+        "face": "laugh"
+       },
+       {
+        "who": "jayden",
+        "spot": "C",
+        "do": "cheer",
+        "face": "laugh"
+       },
+       {
+        "who": "marcus",
+        "spot": "B",
+        "do": "cheer",
+        "face": "laugh"
+       },
+       {
+        "who": "grandma",
+        "spot": "C",
+        "do": "clap",
+        "face": "happycry"
+       }
+      ],
+      "fx": [
+       "confetti"
+      ],
+      "cam": "wide"
+     },
+     "pause": 0.4,
+     "speed": 1.1,
+     "voice": "am_puck"
+    },
+    {
+     "text": "Lily told her big brother. And Jayden told the whole class.",
+     "beat": {
+      "set": "living",
+      "time": "night",
+      "tree": true,
+      "cast": [
+       {
+        "who": "lily",
+        "spot": "A",
+        "do": "laugh",
+        "face": "laugh"
+       },
+       {
+        "who": "jayden",
+        "spot": "A",
+        "face": "smile",
+        "do": "talk"
+       }
+      ],
+      "cam": "two:0,1"
+     },
+     "pause": 0.4,
+     "speed": 1.0
+    },
+    {
+     "text": "And Grandma traded shifts, just to be home.",
+     "beat": {
+      "set": "living",
+      "time": "night",
+      "tree": true,
+      "cast": [
+       {
+        "who": "grandma",
+        "spot": "C",
+        "face": "happycry"
+       }
+      ],
+      "cam": "medium:0"
+     },
+     "pause": 0.3,
+     "speed": 1.0
+    },
+    {
+     "text": "Happy birthday, baby girl.",
+     "beat": {
+      "set": "living",
+      "time": "night",
+      "tree": true,
+      "cast": [
+       {
+        "who": "grandma",
+        "spot": "C",
+        "face": "happycry",
+        "do": "talk"
+       }
+      ],
+      "cam": "close:0"
+     },
+     "pause": 0.4,
+     "speed": 0.95,
+     "voice": "af_bella"
+    },
+    {
+     "text": "There was a cake with my name spelled wrong. It was perfect.",
+     "beat": {
+      "set": "kitchen",
+      "time": "night",
+      "cast": [
+       {
+        "who": "ava",
+        "spot": "table1",
+        "do": "laugh",
+        "face": "laugh"
+       },
+       {
+        "who": "lily",
+        "spot": "table2",
+        "face": "laugh"
+       }
+      ],
+      "props": [
+       {
+        "kind": "cake",
+        "at": "table"
+       }
+      ],
+      "cam": "wide"
+     },
+     "pause": 0.4,
+     "speed": 1.0
+    },
+    {
+     "text": "For the first time, I didn't feel sorry for myself.",
+     "beat": {
+      "set": "living",
+      "time": "night",
+      "tree": true,
+      "cast": [
+       {
+        "who": "ava",
+        "spot": "C",
+        "do": "hug",
+        "with": 1,
+        "face": "happycry"
+       },
+       {
+        "who": "grandma",
+        "spot": "C",
+        "face": "happycry"
+       }
+      ],
+      "fx": [
+       "hearts"
+      ],
+      "cam": "two:0,1"
+     },
+     "pause": 0.5,
+     "speed": 1.0
+    },
+    {
+     "text": "In this town, every kid gets a birthday party. Now, so do I.",
+     "beat": {
+      "set": "living",
+      "time": "night",
+      "tree": true,
+      "cast": [
+       {
+        "who": "ava",
+        "spot": "C",
+        "do": "cheer",
+        "face": "laugh"
+       },
+       {
+        "who": "lily",
+        "spot": "A",
+        "do": "cheer",
+        "face": "laugh"
+       },
+       {
+        "who": "jayden",
+        "spot": "B",
+        "do": "clap",
+        "face": "smile"
+       },
+       {
+        "who": "grandma",
+        "spot": "A",
+        "face": "happycry",
+        "do": "clap"
+       },
+       {
+        "who": "marcus",
+        "spot": "B",
+        "do": "cheer",
+        "face": "laugh"
+       }
+      ],
+      "fx": [
+       "confetti"
+      ],
+      "cam": "wide"
+     },
+     "pause": 0.4,
+     "speed": 0.95
+    }
+   ]
+  }
+ ]
+}
