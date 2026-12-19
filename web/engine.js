@@ -94,7 +94,9 @@ SETS.school = (o) => {
 };
 SETS.classroom = (o) => {
   indoorBase(o);
-  room(36, 34, 14, 0xe8dcc0, 0, { floorMat: new THREE.MeshStandardMaterial({ map: plankTex('#b08458', '#a07a50'), roughness: 0.8 }), front: false });
+  room(36, 34, 14, 0xe8dcc0, 0, { floorMat: new THREE.MeshStandardMaterial({ map: plankTex('#b08458', '#a07a50'), roughness: 0.8 }), door: -12 });
+  for (const [x, txt, c] of [[-8, ['READ', 'EVERY', 'DAY'], '#3a6ab0'], [8, ['BE', 'KIND'], '#c0503a']]) { const pp = plane(4, 5, textTex(txt, { bg: '#fdf6e4', fg: c, size: 90, w: 400, h: 500 })); pp.position.set(x, 8, 16.75); pp.rotation.y = Math.PI; scene.add(pp); }
+  const shelfB = box(10, 4, 1.6, 0x8a6444, 0.05); shelfB.position.set(4, 2, 16.1); scene.add(shelfB);
   const bd = box(18, 7, 0.3, 0x2f4a3a, 0.05); bd.position.set(0, 7.5, -16.75); scene.add(bd);
   const lines = Array.isArray(o.board) ? o.board : (o.board ? [o.board] : ['']);
   const bt = plane(17, 6.2, textTex(lines, { bg: '#2f5a3e', fg: '#f4f4ec', size: lines.length > 2 ? 64 : 84, w: 1400, h: 510, font: '"Comic Relief", sans-serif' })); bt.position.set(0, 7.5, -16.55); scene.add(bt);
@@ -104,7 +106,7 @@ SETS.classroom = (o) => {
   const sp = { front: S_(0, -11, 0), A: S_(-4.5, -9, 0), B: S_(4.5, -9, 0), door: S_(-15.5, 4, Math.PI / 2), aisle: S_(0, 7, Math.PI) };
   const xs = [-10.5, -3.5, 3.5, 10.5], zs = [-3, 2.5, 8]; let n = 1; const seats = [];
   for (const z of zs) for (const x of xs) { desk(x, z); chair(x, z + 1.9, Math.PI, 0x3a6ab0); sp['desk' + n] = S_(x, z + 1.7, Math.PI, 'seat'); seats.push('desk' + n); n++; }
-  return { spots: sp, seats, wide: { a: [14, 13, 15], b: [13, 12.5, 12], la: [-2, 3, -6] }, walk: [1, 0], bounds: [-17.5, 17.5, -16.5, 40] };
+  return { spots: sp, seats, wide: { a: [14, 13, 15], b: [13, 12.5, 12], la: [-2, 3, -6] }, walk: [1, 0], bounds: [-17.5, 17.5, -16.5, 16.4] };
 };
 SETS.hallway = (o) => {
   lockerHall(); if (o.time === 'night') { scene.children.forEach((c) => { if (c.isLight) c.intensity *= 0.45; }); }
@@ -270,6 +272,73 @@ function confetti(n = 500, c = V(0, 0, 0)) {
   return (t) => { seeds.forEach(([x, y, z, ph], i) => { d.position.set(c.x + x + Math.sin(t * 2 + ph) * 0.5, c.y + ((y - t * 3) % 14 + 14) % 14, c.z + z); d.rotation.set(t * 3 + ph, t * 2 + ph, 0); d.updateMatrix(); m.setMatrixAt(i, d.matrix); }); m.instanceMatrix.needsUpdate = true; };
 }
 
+
+// ---------------------------------------------------------------- faces v2 (expressive, lip-sync, blink)
+const face2Cache = {};
+const HAPPY = new Set(['smile', 'laugh', 'happycry', 'soft', 'sing']);
+const SADS = new Set(['sad', 'cry']);
+function face2Tex(mood, mouth, blink) {
+  const key = mood + '|' + mouth + '|' + (blink ? 1 : 0);
+  if (face2Cache[key]) return face2Cache[key];
+  const t = canvasTex(256, 256, (g) => {
+    g.clearRect(0, 0, 256, 256); g.lineCap = 'round'; g.lineJoin = 'round';
+    const ink = '#1b1b20'; g.strokeStyle = ink; g.fillStyle = ink;
+    const happy = HAPPY.has(mood), sad = SADS.has(mood);
+    const L = 90, R = 166, ey = sad ? 112 : 106;
+    // brows
+    g.lineWidth = 8;
+    const br = (x0, y0, x1, y1, curve = 0) => { g.beginPath(); g.moveTo(x0, y0); g.quadraticCurveTo((x0 + x1) / 2, (y0 + y1) / 2 - curve, x1, y1); g.stroke(); };
+    if (sad) { br(64, 86, 108, 70, 2); br(192, 86, 148, 70, 2); }
+    else if (mood === 'angry') { br(64, 70, 110, 88); br(192, 70, 146, 88); }
+    else if (mood === 'surprised') { br(66, 66, 110, 62, 8); br(190, 66, 146, 62, 8); }
+    else if (happy) { br(68, 80, 110, 76, 8); br(188, 80, 146, 76, 8); }
+    else { br(70, 80, 108, 79, 2); br(186, 80, 148, 79, 2); }
+    // eyes
+    const closedLid = (x) => { g.lineWidth = 9; g.beginPath(); g.arc(x, ey - 6, 17, 0.15 * Math.PI, 0.85 * Math.PI); g.stroke(); };
+    const happyLid = (x) => { g.lineWidth = 10; g.beginPath(); g.arc(x, ey + 10, 18, 1.15 * Math.PI, 1.85 * Math.PI); g.stroke(); };
+    const eye = (x) => {
+      const rx = mood === 'surprised' ? 15 : 13, ry = mood === 'surprised' ? 24 : (sad ? 19 : 22);
+      g.fillStyle = ink; g.beginPath(); g.ellipse(x, ey, rx, ry, 0, 0, 7); g.fill();
+      g.fillStyle = '#ffffff'; g.beginPath(); g.ellipse(x + 4, ey - 8, 5.5, 6.5, 0, 0, 7); g.fill();
+      g.beginPath(); g.arc(x - 5, ey + 9, 2.6, 0, 7); g.fill(); g.fillStyle = ink;
+    };
+    if (blink || mood === 'sleep') { closedLid(L); closedLid(R); }
+    else if (mood === 'laugh' || mood === 'happycry') { happyLid(L); happyLid(R); }
+    else { eye(L); eye(R); }
+    // cheeks + tears
+    if (happy || mood === 'soft') { g.fillStyle = 'rgba(255,110,130,.33)'; g.beginPath(); g.ellipse(62, 150, 19, 11, 0, 0, 7); g.ellipse(194, 150, 19, 11, 0, 0, 7); g.fill(); }
+    if (mood === 'cry' || mood === 'happycry') { g.fillStyle = 'rgba(90,176,255,.9)'; for (const x of [L + 8, R + 8]) { g.beginPath(); g.moveTo(x - 5, ey + 16); g.quadraticCurveTo(x - 7, ey + 52, x, ey + 62); g.quadraticCurveTo(x + 7, ey + 52, x + 5, ey + 16); g.fill(); } }
+    // mouth
+    g.fillStyle = ink; g.strokeStyle = ink; g.lineWidth = 9;
+    const tongue = (cx, cy, w) => { g.fillStyle = '#e8505e'; g.beginPath(); g.ellipse(cx, cy, w, w * 0.45, 0, 0, 7); g.fill(); g.fillStyle = ink; };
+    const cx = 128;
+    if (mood === 'sleep') { g.beginPath(); g.ellipse(cx, 172, 8, 10, 0, 0, 7); g.fill(); }
+    else if (mood === 'sing') { const h = 14 + mouth * 7; g.beginPath(); g.ellipse(cx, 172, 15 + mouth * 3, h, 0, 0, 7); g.fill(); }
+    else if (mood === 'surprised') { const h = 14 + mouth * 6; g.beginPath(); g.ellipse(cx, 178, 13 + mouth * 2, h, 0, 0, 7); g.fill(); }
+    else if (happy) {
+      if (mouth === 0) { g.beginPath(); g.arc(cx, 132, 46, 0.22 * Math.PI, 0.78 * Math.PI); g.stroke(); }
+      else { const h = mouth === 1 ? 26 : 44; g.beginPath(); g.moveTo(cx - 40, 160); g.quadraticCurveTo(cx, 166, cx + 40, 160); g.quadraticCurveTo(cx + 34, 160 + h, cx, 162 + h); g.quadraticCurveTo(cx - 34, 160 + h, cx - 40, 160); g.closePath(); g.fill(); if (mouth === 2) tongue(cx, 162 + h * 0.72, 18); }
+    }
+    else if (sad) {
+      if (mouth === 0) { g.beginPath(); g.arc(cx, 212, 34, 1.27 * Math.PI, 1.73 * Math.PI); g.stroke(); }
+      else { const h = mouth === 1 ? 11 : 19; g.beginPath(); g.ellipse(cx, 186, 17 + mouth * 3, h, 0, 0, 7); g.fill(); g.lineWidth = 7; g.beginPath(); g.moveTo(cx - 30, 194); g.lineTo(cx - 20, 188); g.moveTo(cx + 30, 194); g.lineTo(cx + 20, 188); g.stroke(); }
+    }
+    else if (mood === 'angry') {
+      if (mouth === 0) { g.beginPath(); g.arc(cx, 206, 30, 1.22 * Math.PI, 1.78 * Math.PI); g.stroke(); }
+      else { g.beginPath(); g.ellipse(cx, 184, 20, 8 + mouth * 6, 0, 0, 7); g.fill(); }
+    }
+    else { // neutral
+      if (mouth === 0) { g.beginPath(); g.moveTo(cx - 22, 172); g.quadraticCurveTo(cx, 175, cx + 22, 172); g.stroke(); }
+      else { const h = mouth === 1 ? 12 : 20; g.beginPath(); g.ellipse(cx, 174, 18 + mouth * 3, h, 0, 0, 7); g.fill(); if (mouth === 2) tongue(cx, 174 + h * 0.5, 10); }
+    }
+  });
+  face2Cache[key] = t; return t;
+}
+function face2(av, mood, mouth = 0, blink = false) {
+  const k = mood + mouth + blink; if (av.userData.f2 === k) return; av.userData.f2 = k;
+  av.userData.face.material.map = face2Tex(mood, mouth, blink); av.userData.face.material.needsUpdate = true;
+}
+function normMood(m) { if (m === 'talk') return ['neutral', 1]; if (m === 'talksad') return ['sad', 1]; return [m || 'neutral', 0]; }
 // ---------------------------------------------------------------- actors
 function makeActor(spec) {
   if (spec.type === 'dog') { const d = dog({ color: spec.color || 0xd8a060, collar: spec.collar }); scene.add(d); d.userData.isDog = true; return d; }
@@ -334,8 +403,8 @@ window.setupBeat = async (beat, dur) => {
   if (nx > 0) {
     const pool = [0, 1, 2, 3, 4, 5, 0, 1, 2, 3].map((i, j) => j < 6 ? { ...KIDS[(i + 2) % 6], face: 'smile' } : { ...ADULTS.parents[i], face: 'smile' });
     const extraFace = b.extrasFace || 'smile';
-    if (ST.seats) { const free = ST.seats.filter((k) => !actors.some((A) => A.c.spot === k)); free.slice(0, nx).forEach((k, i) => { const sp = ST.spots[k]; const a = avatar({ ...pool[i % 6], face: extraFace }); seat(a, sp.p[0], sp.p[2], sp.ry); a.position.y = sp.p[1] - 0.05; if (setName === 'cafeteria') { const t = prop('tray'); t.position.set(sp.p[0], 3.25, sp.p[2] + 2.0); scene.add(t); } updaters.push((t) => pose(a, { sit: true, headY: Math.sin(t * 1.3 + i) * 0.25 })); }); }
-    else if (ST.extra) ST.extra.slice(0, nx).forEach(([x, z], i) => { const a = avatar({ ...pool[i % 10], face: extraFace }); if (i % 3 === 0) a.scale.setScalar(0.85); a.position.set(x, ST.extraY || 0, z); a.rotation.y = Math.random() * 6; scene.add(a); updaters.push((t) => pose(a, { headY: Math.sin(t * 1.1 + i) * 0.3 })); });
+    if (ST.seats) { const free = ST.seats.filter((k) => !actors.some((A) => A.c.spot === k)); free.slice(0, nx).forEach((k, i) => { const sp = ST.spots[k]; const a = avatar({ ...pool[i % 6], face: extraFace }); face2(a, normMood(extraFace)[0]); seat(a, sp.p[0], sp.p[2], sp.ry); a.position.y = sp.p[1] - 0.05; if (setName === 'cafeteria') { const t = prop('tray'); t.position.set(sp.p[0], 3.25, sp.p[2] + 2.0); scene.add(t); } updaters.push((t) => pose(a, { sit: true, headY: Math.sin(t * 1.3 + i) * 0.25 })); }); }
+    else if (ST.extra) ST.extra.slice(0, nx).forEach(([x, z], i) => { const a = avatar({ ...pool[i % 10], face: extraFace }); face2(a, normMood(extraFace)[0]); if (i % 3 === 0) a.scale.setScalar(0.85); a.position.set(x, ST.extraY || 0, z); a.rotation.y = Math.random() * 6; scene.add(a); updaters.push((t) => pose(a, { headY: Math.sin(t * 1.1 + i) * 0.3 })); });
   }
   if (ST.crowd && b.crowdFace) ST.crowd.forEach((p) => setFace(p, b.crowdFace));
   if (ST.crowd && b.crowdDo === 'clap') updaters.push((t) => ST.crowd.forEach((p, i) => { const c = Math.sin(t * 18 + i) > 0; pose(p, { sit: true, armL: c ? 'hug' : 'forward', armR: c ? 'hug' : 'forward' }); }));
@@ -350,8 +419,12 @@ window.setupBeat = async (beat, dur) => {
   if (fx.includes('confetti')) { const c0 = actors[0] ? actors[0].base.clone() : V(0, 0, 0); updaters.push(confetti(600, c0)); }
   if (fx.includes('stars')) { const m = new THREE.InstancedMesh(new THREE.BoxGeometry(0.4, 0.4, 0.4), new THREE.MeshBasicMaterial({ color: 0xfff6d0 }), 300); const d = new THREE.Object3D(); for (let i = 0; i < 300; i++) { d.position.set(Math.random() * 300 - 150, 40 + Math.random() * 60, -80 - Math.random() * 60); d.updateMatrix(); m.setMatrixAt(i, d.matrix); } scene.add(m); }
   // fill + key light so faces always read
-  const fill = new THREE.DirectionalLight(0xfff0e0, b.time === 'night' ? 0.35 : 0.45); scene.add(fill); scene.add(fill.target);
-  if ((b.time === 'night' || b.time === 'dusk') && actors[0]) { const kl = new THREE.PointLight(0xffd8a8, 30, 16); kl.position.copy(actors[0].base).add(V(2, 8, 4)); scene.add(kl); }
+  const fill = new THREE.DirectionalLight(0xfff0e0, b.time === 'night' ? 0.6 : 0.5); scene.add(fill); scene.add(fill.target);
+  if ((b.time === 'night' || b.time === 'dusk') && actors[0]) { actors.slice(0, 2).forEach((A) => { const kl = new THREE.PointLight(0xffd8a8, 55, 18); kl.position.copy(A.base).add(V(2, 8, 4)); scene.add(kl); }); }
+  // rim light for separation
+  const rim = new THREE.DirectionalLight(b.time === 'night' ? 0xa8c0ff : 0xffe2c0, b.time === 'night' ? 1.4 : 0.9); scene.add(rim); scene.add(rim.target);
+  actors.forEach((A) => { A.blinkSeed = Math.random(); });
+  const mouthAt = (t) => { const e = b._mouth; if (!e) return -1; const k = Math.floor((t - (b._mouthOff || 0)) * 30); return k >= 0 && k < e.length ? e[k] : 0; };
   // ---------------- per-frame
   const walkDir = V(ST.walk[0], 0, ST.walk[1]);
   current = (t) => {
@@ -359,6 +432,7 @@ window.setupBeat = async (beat, dur) => {
     updaters.forEach((u) => u(t));
     actors.forEach((A, i) => {
       const { av, c } = A; const act = A.pairDo && !c.do ? A.pairDo : (c.do || 'stand');
+      const lip = (c.do === 'talk' || c.do === 'sing' || c.do === 'cry') && b._mouth ? mouthAt(t) : -1;
       const face = A.spec.face || 'neutral';
       if (av.userData.isDog) {
         let walk; if (act === 'walk' || act === 'walk_in' || act === 'run') { const sp = act === 'run' ? 6 : 3; const off = act === 'walk_in' ? -(1 - ease(Math.min(1, p / 0.7))) * 8 : (t - DUR / 2) * sp; av.position.copy(A.base).addScaledVector(walkDir, off); av.rotation.y = R2(walkDir.x, walkDir.z); walk = t * (act === 'run' ? 22 : 12); if (act === 'walk_in' && p > 0.7) walk = undefined; }
@@ -374,7 +448,7 @@ window.setupBeat = async (beat, dur) => {
       if (c.facing === 'left') av.rotation.y = A.ry + Math.PI / 2; else if (c.facing === 'right') av.rotation.y = A.ry - Math.PI / 2; else if (c.facing === 'back') av.rotation.y = A.ry + Math.PI;
       else if (typeof c.facing === 'number' && actors[c.facing]) { const o = actors[c.facing].base; av.rotation.y = R2(o.x - A.base.x, o.z - A.base.z); }
       else if (A.faceTo) { av.rotation.y = R2(A.faceTo.base.x - A.base.x, A.faceTo.base.z - A.base.z); }
-      if (A.sp.mode === 'lie') { setFace(av, act === 'talk' ? (Math.floor(t * 8) % 2 ? 'talk' : face) : face); return; }
+      if (A.sp.mode === 'lie') { const [m0, o0] = normMood(act === 'sleep' ? 'sleep' : face); face2(av, m0, act === 'talk' ? (lip >= 0 ? lip : (Math.floor(t * 8) % 2)) : o0, blinkAt(A, t)); return; }
       // actions
       if (act === 'walk' || act === 'run' || act === 'walk_in' || act === 'walk_out') {
         const sp = act === 'run' ? 7 : 3; let off, moving = true;
@@ -386,12 +460,15 @@ window.setupBeat = async (beat, dur) => {
         ps.walk = moving ? t * (act === 'run' ? 13 : 6) : undefined; ps.amp = act === 'run' ? 0.9 : 0.45;
         if (A.hold) ps.armL = 'hold'; if (A.holdUp) ps.armR = 'hold';
       }
-      if (act === 'cry') { ps.headX = 0.32; pos.y += Math.abs(Math.sin(t * 9)) * 0.04; setFace(av, Math.floor(t * 2) % 3 ? 'cry' : 'sad'); }
-      else if (act === 'talk') { setFace(av, Math.floor(t * 8) % 2 ? (['sad', 'cry', 'neutral'].includes(face) ? 'talksad' : 'talk') : face); ps.headY = Math.sin(t * 1.7) * 0.12; }
-      else if (act === 'sing') { setFace(av, 'sing'); av.userData.head.rotation.z = Math.sin(t * 2.5) * 0.1; }
-      else if (act === 'laugh') { setFace(av, 'laugh'); pos.y += Math.abs(Math.sin(t * 12)) * 0.12; }
-      else if (act === 'sleep') { setFace(av, 'sleep'); ps.headX = 0.3; }
-      else setFace(av, face);
+      let [mood, mouth] = normMood(face);
+      if (act === 'cry') { ps.headX = 0.32; pos.y += Math.abs(Math.sin(t * 9)) * 0.04; mood = 'cry'; mouth = lip >= 0 ? lip : 0; }
+      else if (act === 'talk') { mouth = lip >= 0 ? lip : (Math.floor(t * 8) % 2); ps.headY = Math.sin(t * 1.7) * 0.12; ps.headX = (ps.headX || 0) + (lip > 0 ? 0.03 : 0); }
+      else if (act === 'sing') { mood = 'sing'; mouth = lip >= 0 ? Math.max(1, lip) : 1 + (Math.sin(t * 5) > 0 ? 1 : 0); }
+      else if (act === 'laugh') { mood = 'laugh'; mouth = 2; pos.y += Math.abs(Math.sin(t * 12)) * 0.12; }
+      else if (act === 'sleep') { mood = 'sleep'; ps.headX = 0.3; }
+      else if (act === 'cheer' && HAPPY.has(mood)) mouth = 2;
+      if (mood === 'laugh') mouth = Math.max(mouth, 2);
+      face2(av, mood, mouth, blinkAt(A, t));
       if (act === 'wave') ps.armR = 'up';
       if (act === 'cheer') { ps.armL = 'up'; ps.armR = 'up'; pos.y += Math.abs(Math.sin(t * 7)) * 0.5; }
       if (act === 'clap') { const cl = Math.sin(t * 16 + i) > 0; ps.armL = cl ? 'hug' : 'forward'; ps.armR = cl ? 'hug' : 'forward'; }
@@ -408,6 +485,9 @@ window.setupBeat = async (beat, dur) => {
       if (act === 'stand' || act === 'sit') ps.headY = Math.sin(t * 0.9 + i) * 0.06;
       if (c.headX !== undefined) ps.headX = c.headX;
       pose(av, ps);
+      if (act === 'sing') av.userData.head.rotation.z = Math.sin(t * 2.5) * 0.1;
+      av.userData.head.position.y = 4.7 + Math.sin(t * 2.3 + i * 1.7) * 0.035;
+      if (!ps.walk && act !== 'clap' && act !== 'cheer' && act !== 'hug' && act !== 'wave' && !A.hold && !A.holdUp) { av.userData.arms[0].rotation.z += Math.sin(t * 1.4 + i) * 0.025; av.userData.arms[1].rotation.z -= Math.sin(t * 1.4 + i + 1) * 0.025; }
       if (A.sp.mode !== 'seat') av.position.copy(pos);
       else if (act === 'cry' || act === 'laugh') av.position.y = A.baseSeatY + (pos.y - A.base.y);
     });
@@ -415,7 +495,7 @@ window.setupBeat = async (beat, dur) => {
     const cam = String(b.cam || 'wide'); const [mode, arg] = cam.split(':');
     const who = (n) => actors[Math.min(actors.length - 1, Math.max(0, n | 0))];
     const W2 = ST.wide;
-    if (mode === 'close' && actors.length) { const A = who(arg); if (A.av.userData.isDog) dogCam(t, A); else faceCam(t, A.av, { d0: Math.max(4.2, 4.7 * A.s), d1: Math.max(3.6, 4.0 * A.s), up: A.sp.mode === 'seat' ? 0.8 : 0.3 * A.s, look: -0.25 * A.s, yaw: A.sp.mode === 'lie' ? 0 : (b.angle || 0) }); if (A.sp.mode === 'lie') lieCam(t, A, 6); }
+    if (mode === 'close' && actors.length) { const A = who(arg); if (A.av.userData.isDog) dogCam(t, A); else faceCam(t, A.av, { d0: Math.max(4.2, 4.7 * A.s), d1: Math.max(3.6, 4.0 * A.s), up: A.sp.mode === 'seat' ? 0.6 : 0.3 * A.s, look: -0.25 * A.s, yaw: A.sp.mode === 'lie' ? 0 : (b.angle !== undefined ? b.angle : (A.sp.mode === 'seat' && ST.seats ? 0.42 : 0)) }); if (A.sp.mode === 'lie') lieCam(t, A, 6); }
     else if (mode === 'medium' && actors.length) { const A = who(arg); if (A.av.userData.isDog) dogCam(t, A, 9); else faceCam(t, A.av, { d0: 9.0 * A.s, d1: 7.8 * A.s, up: 0.5, look: -1.5 * A.s, yaw: b.angle || 0 }); if (A.sp.mode === 'lie') lieCam(t, A, 9); }
     else if (mode === 'low' && actors.length) { const A = who(arg); const h = headOf(A.av); const y = A.av.rotation.y; const d = V(Math.sin(y), 0, Math.cos(y)); camera.position.copy(h).addScaledVector(d, lerp(9.5, 8.5, ease(p)) * A.s); camera.position.y = A.av.position.y + 1.0 * A.s; camera.lookAt(h.x, h.y + 0.6 * A.s, h.z); }
     else if (mode === 'back' && actors.length) { const A = who(arg); const h = headOf(A.av); const y = A.av.rotation.y; const d = V(Math.sin(y), 0, Math.cos(y)); camera.position.copy(h).addScaledVector(d, -lerp(4.2, 3.6, ease(p))).add(V(Math.cos(y) * 1.2, 0.9, -Math.sin(y) * 1.2)); camera.lookAt(h.clone().addScaledVector(d, 8).add(V(0, -1.2, 0))); }
@@ -424,6 +504,8 @@ window.setupBeat = async (beat, dur) => {
     else if (mode === 'high') { const c0 = actors.length ? actors.reduce((v, A) => v.add(A.av.position), V(0, 0, 0)).multiplyScalar(1 / actors.length) : V(...(W2 ? W2.la : [0, 0, 0])); const dir = W2 ? V(W2.a[0] - c0.x, 0, W2.a[2] - c0.z).normalize() : V(0, 0, 1); camera.position.copy(c0).addScaledVector(dir, lerp(7, 5.5, ease(p))).add(V(0, lerp(17, 15, ease(p)), 0)); camera.lookAt(c0.x, c0.y + 1.5, c0.z); }
     else if (mode === 'pan' && W2) { const side = V(-(W2.la[2] - W2.a[2]), 0, W2.la[0] - W2.a[0]).normalize(); const off = lerp(-5, 5, ease(p)); camera.position.set(W2.b[0], W2.b[1], W2.b[2]).addScaledVector(side, off); camera.lookAt(V(...W2.la).addScaledVector(side, off * 0.8)); }
     else if (W2) { lookCam(t, W2.a, W2.b, W2.la, W2.lb); }
+    if (['close', 'medium', 'two', 'low', 'back'].includes(mode)) { camera.position.x += Math.sin(t * 1.3) * 0.045; camera.position.y += Math.sin(t * 1.7 + 1) * 0.035; camera.rotateZ(Math.sin(t * 0.9) * 0.004); }
+    if (actors.length) { const c0 = actors.reduce((v, A) => v.add(A.av.position), V(0, 0, 0)).multiplyScalar(1 / actors.length).add(V(0, 3.5, 0)); const away = c0.clone().sub(camera.position); away.y = 0; away.normalize(); rim.position.copy(c0).addScaledVector(away, 9).add(V(0, 6, 0)); rim.target.position.copy(c0); }
     if (ST.bounds) { const [x0, x1, z0, z1] = ST.bounds; camera.position.x = clamp(camera.position.x, x0, x1); camera.position.z = clamp(camera.position.z, z0, z1); camera.position.y = Math.min(camera.position.y, 13.2); }
     camera.position.y = Math.max(camera.position.y, 0.8);
     fill.position.copy(camera.position).add(V(0, 4, 0)); fill.target.position.copy(camera.position).add(camera.getWorldDirection(V(0, 0, 0)).multiplyScalar(10));
@@ -431,5 +513,6 @@ window.setupBeat = async (beat, dur) => {
   actors.forEach((A) => { A.baseSeatY = A.av.position.y; });
   return true;
 };
+function blinkAt(A, t) { const per = 2.6 + A.blinkSeed * 2.4; return ((t + A.blinkSeed * 7) % per) < 0.13; }
 function dogCam(t, A, d = 5) { const h = headOf(A.av); const y = A.av.rotation.y; const dir = V(Math.sin(y), 0, Math.cos(y)); camera.position.copy(h).addScaledVector(dir, lerp(d, d * 0.85, ease(t / DUR))).add(V(0, 0.8, 0)); camera.lookAt(h.x, h.y - 0.3, h.z); }
 function lieCam(t, A, d) { const h = headOf(A.av); const k = lerp(1, 0.9, ease(t / DUR)); camera.position.copy(h).add(V(d * 0.28 * k, d * 0.82 * k, d * 0.5 * k)); camera.lookAt(h.x, h.y - 0.3, h.z + 0.4); }

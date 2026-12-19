@@ -2,7 +2,7 @@
 # One-time setup on a fresh machine (about 1-2 minutes). Safe to run again.
 set -e
 cd "$(dirname "$0")"
-python3 -c "import kokoro_onnx, soundfile, scipy, playwright" 2>/dev/null || pip install --break-system-packages -q kokoro-onnx soundfile scipy playwright numpy pillow
+python3 -c "import kokoro_onnx, soundfile, scipy, playwright, cv2" 2>/dev/null || pip install --break-system-packages -q kokoro-onnx soundfile scipy playwright numpy pillow opencv-python-headless
 mkdir -p models
 B=https://github.com/thewh1teagle/kokoro-onnx/releases/download/model-files-v1.0
 [ -s models/kokoro-v1.0.onnx ] || curl -sSL -o models/kokoro-v1.0.onnx $B/kokoro-v1.0.onnx

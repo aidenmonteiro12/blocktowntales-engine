@@ -17,7 +17,7 @@ Each part is narrated in first person by the story's main character, with short 
 
 ## What makes a part work
 
-- **Length:** 6–10 lines per part, each line under about 20 words. Total length is 22–40 seconds.
+- **Length:** 6–10 lines per part, each line under about 20 words. Total length is 22–40 seconds. In monetization mode, the rules are different: see the "Monetization mode" section below.
 - **The first 2 seconds decide everything.** Line 1 is the "In this town, everyone…" hook over a busy, happy shot. Line 2, "Except for me.", is a close-up of the sad main character.
 - Show, don't tell: one clear image per line. Mix wide shots, close-ups and two-shots. Use an `insert` shot (a note, phone or drawing) at most once per part. It works well for the emotional reveal.
 - **Part 1** builds to a specific moment of surprise or worry: "…and every light in the house was off." / "…then someone put their tray down next to mine."
@@ -32,7 +32,8 @@ Each part is narrated in first person by the story's main character, with short 
   "id": "s3_ava",                      // lowercase, digits, _ ; unique
   "title": "Ava's birthday",
   "label": "ava's story",              // small label shown in the video
-  "narrator": "af_kore",               // voice of the main character
+  "narrator": "af_kore",               // voice of the main character; a blend works too: "af_kore:0.7+af_nova:0.3"
+  "narrator_age": "child",             // child | teen | adult | elder: shapes the narrator's pitch
   "key": 3,                            // music key shift, -6..7, vary it per story
   "hook1": "she didn't tell\nanyone it was\nher birthday",
   "hook2": "every light in\nthe house was off",
@@ -44,9 +45,10 @@ Each part is narrated in first person by the story's main character, with short 
 }
 ```
 
-**LINE**: `{"text": "...", "voice": "af_sky" (optional, other speaker), "speed": 1.0, "pause": 0.4, "beat": BEAT}`
+**LINE**: `{"text": "...", "voice": "af_sky" (optional, other speaker), "age": "child" (for that speaker), "speed": 1.0, "pause": 0.4, "beat": BEAT}`
 
-- `speed` is 0.9–1.1. Use 0.95 for sad lines.
+- `speed` is 0.9–1.1. If you leave it out, it's set from the shot's mood: sad lines are slower, happy lines a touch faster.
+- `age` shapes another speaker's voice. Always set it for kids (`child`) and old people (`elder`).
 - `pause` is the silence after the line, 0.3–0.8 seconds. Use a longer pause after big moments.
 
 **BEAT** (one shot, shown while the line plays):
@@ -139,6 +141,9 @@ Each part is narrated in first person by the story's main character, with short 
 - **props** (placed): `[{"kind": "cake", "at": "table"}]`, or `at` a spot name. Kinds are the same as held props, plus cake and tray.
 - **fx:** rain, snow, notes (music notes over cast 0), zzz, hearts (between cast 0 and 1), confetti, stars (night sky)
 - **bubble:** `{"who": 0, "text": "Thank you!"}`, a speech bubble with at most 18 characters.
+- **grade** (optional): `warm`, `cool`, `night` or `neutral`. It's picked automatically from faces and weather: sad shots go cool, happy or confetti shots go warm.
+
+**Lip-sync:** every cast member with `"do": "talk"` (or `sing` / `cry`) moves their mouth to the actual audio of that line. Give the speaking character `do: talk` on dialogue lines and on narration lines where they are telling the story to camera. Everyone blinks and breathes on their own.
 
 ### Camera (`cam`)
 
@@ -155,6 +160,8 @@ Each part is narrated in first person by the story's main character, with short 
 Use `close` for "Except for me." and for reactions, and `wide` or `two` for payoffs.
 
 ### Voices
+
+Blending two voices makes a unique character: `"af_bella:0.6+af_heart:0.4"`. Give every new main character their own blend, so no two stories sound alike.
 
 | main characters (narrator) | other speakers |
 |---|---|
@@ -176,6 +183,17 @@ Already used as narrators:
 - af_kore (Ava)
 
 Reuse a voice only for the same character.
+
+## Monetization mode (TikTok Creator Rewards)
+
+When `state.json` → `monetize.active` is true, every part must run **at least 62 seconds**, because Creator Rewards only pays on videos of 60 seconds or more.
+- Write **14–22 lines per part**: more scenes and more dialogue, not padding.
+- Keep the first 2 seconds just as strong.
+- Pace part 1 as setup, a complication and the cliffhanger. Pace part 2 as the turn, the dialogue scene and the payoff.
+
+`make.py` refuses to finish a part under 62 seconds, and `postq.py assign` refuses to queue one. If a part comes up short, add a scene. Don't slow the speech down.
+
+Rewards also depend on originality, watch time and search value. So every story must be a brand-new premise, and `caption1` should include a natural searchable phrase, such as "sad story", "birthday surprise" or "new kid at school".
 
 ## Making it
 

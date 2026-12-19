@@ -6,49 +6,56 @@
    "part": 2,
    "asset": "6b26da66adf5c90541bed0bb",
    "dueAt": "2026-12-22T20:00:00-05:00",
-   "caption": "He's not a stray. He's mine. Show us your dog in the comments 🐶 #inthistown #sadstory #storytime #blocktown"
+   "caption": "He's not a stray. He's mine. Show us your dog in the comments 🐶 #inthistown #sadstory #storytime #blocktown",
+   "seconds": null
   },
   {
    "story": "s2_sophie",
    "part": 1,
    "asset": "6b26da779006684a26b2c19e",
    "dueAt": "2026-12-23T12:00:00-05:00",
-   "caption": "She hasn't said a word in class since third grade. Part 2 at 5 PM. 👇 #inthistown #sadstory #storytime #blocktown"
+   "caption": "She hasn't said a word in class since third grade. Part 2 at 5 PM. 👇 #inthistown #sadstory #storytime #blocktown",
+   "seconds": null
   },
   {
    "story": "s2_sophie",
    "part": 2,
    "asset": "6b26df3c437a3cfb8ff81cff",
    "dueAt": "2026-12-23T17:00:00-05:00",
-   "caption": "The sun always comes back. Tag someone who believed in you first. #inthistown #sadstory #storytime #blocktown"
+   "caption": "The sun always comes back. Tag someone who believed in you first. #inthistown #sadstory #storytime #blocktown",
+   "seconds": null
   },
   {
    "story": "s2_jayden",
    "part": 1,
    "asset": "6b26df607d05501a253b8dc8",
    "dueAt": "2026-12-23T20:00:00-05:00",
-   "caption": "Season 2 finale. What does Jayden want to be? Guess in the comments 👇 Part 2 tomorrow at noon. #inthistown #sadstory #storytime #blocktown"
+   "caption": "Season 2 finale. What does Jayden want to be? Guess in the comments 👇 Part 2 tomorrow at noon. #inthistown #sadstory #storytime #blocktown",
+   "seconds": null
   },
   {
    "story": "s2_jayden",
    "part": 2,
    "asset": "6b26df6b437a3cfb8ff81d23",
    "dueAt": "2026-12-24T12:00:00-05:00",
-   "caption": "For the kids in the hallway chairs. What do YOU want to be? 👇 #inthistown #sadstory #storytime #blocktown"
+   "caption": "For the kids in the hallway chairs. What do YOU want to be? 👇 #inthistown #sadstory #storytime #blocktown",
+   "seconds": null
   },
   {
    "story": "s3_ava",
    "part": 1,
-   "asset": "6b26e923cbd8112721675e48",
+   "asset": "6b26edd77d05501a253b999f",
    "dueAt": "2026-12-24T17:00:00-05:00",
-   "caption": "She didn't tell anyone it was her birthday 👇 Part 2 at 8 PM. #inthistown #sadstory #storytime #blocktown"
+   "caption": "She didn't tell anyone it was her birthday 👇 Part 2 at 8 PM. #inthistown #sadstory #storytime #blocktown",
+   "seconds": 26.6
   },
   {
    "story": "s3_ava",
    "part": 2,
-   "asset": "6b26e9583bc763acbf4797f9",
+   "asset": "6b26ede03bc763acbf479b95",
    "dueAt": "2026-12-24T20:00:00-05:00",
-   "caption": "Tag someone who made your birthday special 🎂 #inthistown #sadstory #storytime #blocktown"
+   "caption": "Tag someone who made your birthday special 🎂 #inthistown #sadstory #storytime #blocktown",
+   "seconds": 22.0
   }
  ],
  "posted": [
@@ -93,5 +100,12 @@
    "note": "queued or sent before the daily task"
   }
  ],
- "runs": []
+ "runs": [],
+ "monetize": {
+  "active": false,
+  "min_seconds": 60,
+  "followers_needed": 10000,
+  "views_30d_needed": 100000,
+  "note": "Daily run checks Windsor each day. When followers >= 10,000 AND views in the last 30 days >= 100,000, run `python3 postq.py monetize-on` and `python3 postq.py drop-short`, and tell the user to apply in TikTok Studio > Creator Rewards Program. The user can also switch it on by asking."
+ }
 }

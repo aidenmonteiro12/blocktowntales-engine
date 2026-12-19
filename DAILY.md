@@ -32,6 +32,18 @@ You are running the user's TikTok series "In this town" (account blocktowntales0
    - If 10 are already scheduled, stop. The free Buffer plan caps it at 10.
 3. Note any post with status `error` (with Buffer's error text) and any post sent more than 30 minutes before its dueAt. Report them; don't retry, edit or delete anything.
 
+## 1b. Monetization check (TikTok Creator Rewards)
+Run `python3 postq.py monetize`. If `active` is false:
+1. Use Windsor to read the account's current follower count and total video views over the last 30 days. Call `get_fields` first and use a 30-day range.
+2. If followers ≥ 10,000 **and** 30-day views ≥ 100,000:
+   1. Run `python3 postq.py monetize-on`, then `python3 postq.py drop-short`. From now on, only videos of 60 seconds or more get posted.
+   2. Tell the user, **prominently**, that the account now qualifies. They must apply themselves: TikTok app → Profile → ☰ → TikTok Studio → Creator Rewards Program. You can't apply for them.
+
+   Videos that are already scheduled in Buffer stay as they are; don't edit or delete them.
+3. If the user has said in the repo (a `MONETIZE_ON` file) that they joined, treat it as active too.
+
+If `active` is true: make every new story in long format (see STORY_GUIDE.md, "Monetization mode"), and never create a Buffer post for a ready item without `seconds` ≥ 60.
+
 ## 2. Make new stories (when the backlog is low)
 Let R be the number of items left in `postq.py ready`. While R < 6, make one more story, up to **2 stories per run**:
 
@@ -43,7 +55,7 @@ Let R be the number of items left in `postq.py ready`. While R < 6, make one mor
    - Id: `s3_<name>`. After 15 stories in s3, use `s4_`, and so on.
 2. **Write `stories/<id>.json`** following STORY_GUIDE.md exactly. Include a `theme` line.
 3. **Preview** with `python3 make.py stories/<id>.json --stills`, then look at `out/<id>/sheet1.png` and `sheet2.png` with the Read tool. Fix every bad shot (a hidden or cut-off face, an off-frame subject, a dark or empty frame, a mismatch with the line) by changing spots, the camera or the cast. Re-run `--stills` until all shots read clearly. Allow at most 4 preview rounds; if a shot still won't work, replace it with a simpler one.
-4. **Render** with `python3 make.py stories/<id>.json`. It takes about 6–10 minutes; run it in the background and poll. Check `out/<id>/result.json`: both parts should be 18–45 seconds. Look at the final sheets once more.
+4. **Render** with `python3 make.py stories/<id>.json`. In monetization mode, it exits with "TOO SHORT" if a part is under 62 seconds; add a scene and run again. It takes about 6–10 minutes; run it in the background and poll. Check `out/<id>/result.json`: both parts should be 18–45 seconds (62–100 in monetization mode). Look at the final sheets once more.
 5. **Upload both videos to Buffer.**
    1. Run `mkdir -p /mnt/user-data/outputs && cp out/<id>/part1.mp4 /mnt/user-data/outputs/<id>_part1.mp4`, and the same for part 2.
    2. Run `sync`, then `sha256sum` on each file, as separate commands.

@@ -6,6 +6,9 @@
              writes final captions (with the "Part 2 at ..." line and hashtags) into the ready list
     python3 postq.py ready                          # JSON list of posts waiting to be created in Buffer, oldest first
     python3 postq.py posted <asset_id> <buffer_post_id>   # move one item from ready to posted
+    python3 postq.py monetize                       # show monetization mode
+    python3 postq.py monetize-on                    # switch to monetization mode (only 60s+ videos get posted)
+    python3 postq.py drop-short                     # in monetization mode: remove ready items shorter than 60s
     python3 postq.py reslot <after_iso>             # if ready items' times are stale (in the past / too soon):
           -> re-times every ready item to consecutive slots after <after_iso> (or 2h from now, whichever is later)
              and fixes the "Part 2 at ..." wording
@@ -53,8 +56,14 @@ def assign(sid, a1, a2):
     base1 = re.sub(r"\s*Part 2[^.👇]*\.?", "", st["caption1"]).strip()
     c1 = base1 + " " + when(t2, t1) + TAGS
     c2 = st["caption2"].strip() + TAGS
-    s["ready"] += [{"story": sid, "part": 1, "asset": a1, "dueAt": t1.isoformat(), "caption": c1},
-                   {"story": sid, "part": 2, "asset": a2, "dueAt": t2.isoformat(), "caption": c2}]
+    secs = [None, None]
+    try:
+        res = json.load(open(f"{HERE}/out/{sid}/result.json")); secs = [p["seconds"] for p in res["parts"]]
+    except Exception: pass
+    if s.get("monetize", {}).get("active") and not all(x and x >= 60 for x in secs):
+        print("REFUSED: monetization mode is on and these parts are not both 60s+ (", secs, ")"); sys.exit(3)
+    s["ready"] += [{"story": sid, "part": 1, "asset": a1, "dueAt": t1.isoformat(), "caption": c1, "seconds": secs[0]},
+                   {"story": sid, "part": 2, "asset": a2, "dueAt": t2.isoformat(), "caption": c2, "seconds": secs[1]}]
     s["last_slot"] = t2.isoformat()
     idx = json.load(open(f"{HERE}/stories/index.json"))
     if not any(e["id"] == sid for e in idx):
@@ -80,6 +89,13 @@ def main():
     cmd = sys.argv[1] if len(sys.argv) > 1 else "status"
     if cmd == "assign": assign(*sys.argv[2:5])
     elif cmd == "reslot": reslot(sys.argv[2])
+    elif cmd == "monetize": print(json.dumps(load().get("monetize", {}), indent=1))
+    elif cmd == "monetize-on":
+        s = load(); m = s.setdefault("monetize", {}); m["active"] = True; m["since"] = datetime.now(TZ).isoformat(); save(s); print("monetization mode ON")
+    elif cmd == "drop-short":
+        s = load(); keep, gone = [], []
+        for r in s["ready"]: (keep if (r.get("seconds") or 0) >= 60 else gone).append(r)
+        s["ready"] = keep; s.setdefault("dropped", []).extend(gone); save(s); print(f"dropped {len(gone)} short items, kept {len(keep)}")
     elif cmd == "ready": print(json.dumps(load()["ready"], indent=1, ensure_ascii=False))
     elif cmd == "posted":
         s = load(); a, pid = sys.argv[2], sys.argv[3]
