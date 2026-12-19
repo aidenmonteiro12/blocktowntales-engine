@@ -64,5 +64,17 @@
   "title": "Jayden's future",
   "theme": "doesn't know what he wants to be; decides to become a nurse",
   "narrator": "am_michael"
+ },
+ {
+  "id": "s3_ava",
+  "title": "Ava's birthday",
+  "theme": "",
+  "narrator": "af_kore",
+  "characters": [
+   "ava",
+   "grandma"
+  ],
+  "part1_at": "2026-12-24T17:00:00-05:00",
+  "made": "2026-12-19"
  }
 ]

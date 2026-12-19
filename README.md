@@ -4,7 +4,7 @@ Makes the "In this town" TikTok series. Every story is a small JSON file, and on
 
 - `setup.sh`: installs what's needed on a fresh Linux machine (Python packages and the voice models)
 - `make.py`: renders a story (use `--stills` for a quick preview sheet)
-- `queue.py`: assigns posting times and captions; state is kept in `state.json`
+- `postq.py`: assigns posting times and captions; state is kept in `state.json`
 - `STORY_GUIDE.md`: the story format and content rules
 - `DAILY.md`: what the daily scheduled run does
 - `stories/`: every story that has been made, plus `index.json`

@@ -12,13 +12,13 @@ You are running the user's TikTok series "In this town" (account blocktowntales0
 1. Attach the repo with push access: call `add_repo` (owner `aidenmonteiro12`, repo `blocktowntales-engine`, access `push`). Then clone it with the command it gives you, into `/home/claude/engine` (or the working directory).
 2. Run `bash setup.sh`. It must print `setup ok`.
 3. Run `git config user.name "BlockTown daily"` and `git config user.email "daily@blocktown.local"`.
-4. Read `STORY_GUIDE.md` in full. Run `python3 queue.py status`.
+4. Read `STORY_GUIDE.md` in full. Run `python3 postq.py status`.
 
 ## 1. Check Buffer and fill the queue
 1. Call `get_account` to get the current time. Then call `list_posts` for the channel with status scheduled, error, sending and sent (`first: 50`, sorted by dueAt descending).
-2. For every item in `python3 queue.py ready`, in order:
-   - If a Buffer post on this channel already uses its asset id: run `python3 queue.py posted <asset> <that post id>` and move on.
-   - If its `dueAt` is less than 30 minutes from now, or in the past, the times are stale. Run `python3 queue.py reslot <dueAt of the latest scheduled Buffer post, or now>`, report it, and start this step again.
+2. For every item in `python3 postq.py ready`, in order:
+   - If a Buffer post on this channel already uses its asset id: run `python3 postq.py posted <asset> <that post id>` and move on.
+   - If its `dueAt` is less than 30 minutes from now, or in the past, the times are stale. Run `python3 postq.py reslot <dueAt of the latest scheduled Buffer post, or now>`, report it, and start this step again.
    - If fewer than 10 posts on the channel are `scheduled`, create the post with `create_post`:
      - channelId: the TikTok channel
      - schedulingType: `"automatic"`
@@ -28,12 +28,12 @@ You are running the user's TikTok series "In this town" (account blocktowntales0
      - assets: `[{"video": {"id": "<asset>"}}]`
      - metadata: `{"tiktok": {"isAiGenerated": true}}`
 
-     Then run `python3 queue.py posted <asset> <new post id>`.
+     Then run `python3 postq.py posted <asset> <new post id>`.
    - If 10 are already scheduled, stop. The free Buffer plan caps it at 10.
 3. Note any post with status `error` (with Buffer's error text) and any post sent more than 30 minutes before its dueAt. Report them; don't retry, edit or delete anything.
 
 ## 2. Make new stories (when the backlog is low)
-Let R be the number of items left in `queue.py ready`. While R < 6, make one more story, up to **2 stories per run**:
+Let R be the number of items left in `postq.py ready`. While R < 6, make one more story, up to **2 stories per run**:
 
 1. **Pick a premise.**
    - Read `stories/index.json` and don't repeat a premise.
@@ -49,7 +49,7 @@ Let R be the number of items left in `queue.py ready`. While R < 6, make one mor
    2. Run `sync`, then `sha256sum` on each file, as separate commands.
    3. Call `upload_client_file` with organizationId and `file: "file-sha256:<sha>:/mnt/user-data/outputs/<id>_part1.mp4"`.
    4. Retry an interrupted upload up to 3 times. If it still fails, report it and stop making stories.
-6. **Assign the slots:** `python3 queue.py assign <id> <asset1> <asset2>`. This writes the final captions with "Part 2 at …" and the hashtags.
+6. **Assign the slots:** `python3 postq.py assign <id> <asset1> <asset2>`. This writes the final captions with "Part 2 at …" and the hashtags.
 7. **Save the work:** `git add -A && git commit -m "story <id>" && git push`.
 
 After making stories, go through step 1.2 again so new items get queued if there's room.

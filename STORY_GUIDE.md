@@ -23,7 +23,7 @@ Each part is narrated in first person by the story's main character, with short 
 - **Part 1** builds to a specific moment of surprise or worry: "…and every light in the house was off." / "…then someone put their tray down next to mine."
 - **Part 2** has 1–3 lines of dialogue from another character, a physical payoff (a hug, cheering, a crowd, confetti) and the callback line at the end.
 - **hook1 / hook2** are the title cards shown for the first 2.8 seconds. Use 2–3 short lines separated by `\n`, each 18 characters or fewer, all lowercase, in a curiosity-gap style: "she didn't tell\nanyone it was\nher birthday".
-- **caption1 / caption2** are the TikTok captions. Each is one sentence plus a question or call to comment, and may include an emoji. Do **not** put posting times or hashtags in them; `queue.py` adds those.
+- **caption1 / caption2** are the TikTok captions. Each is one sentence plus a question or call to comment, and may include an emoji. Do **not** put posting times or hashtags in them; `postq.py` adds those.
 
 ## Story file format (`stories/<id>.json`)
 

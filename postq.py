@@ -1,12 +1,12 @@
 """Posting queue for the daily run. State lives in state.json (committed to the repo).
 
-    python3 queue.py status                         # next slot, ready list
-    python3 queue.py assign <story_id> <asset1> <asset2>
+    python3 postq.py status                         # next slot, ready list
+    python3 postq.py assign <story_id> <asset1> <asset2>
           -> gives the story's two parts the next two free slots (12 PM, 5 PM, 8 PM Eastern),
              writes final captions (with the "Part 2 at ..." line and hashtags) into the ready list
-    python3 queue.py ready                          # JSON list of posts waiting to be created in Buffer, oldest first
-    python3 queue.py posted <asset_id> <buffer_post_id>   # move one item from ready to posted
-    python3 queue.py reslot <after_iso>             # if ready items' times are stale (in the past / too soon):
+    python3 postq.py ready                          # JSON list of posts waiting to be created in Buffer, oldest first
+    python3 postq.py posted <asset_id> <buffer_post_id>   # move one item from ready to posted
+    python3 postq.py reslot <after_iso>             # if ready items' times are stale (in the past / too soon):
           -> re-times every ready item to consecutive slots after <after_iso> (or 2h from now, whichever is later)
              and fixes the "Part 2 at ..." wording
 """

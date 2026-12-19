@@ -1,5 +1,5 @@
 {
- "last_slot": "2026-12-24T12:00:00-05:00",
+ "last_slot": "2026-12-24T20:00:00-05:00",
  "ready": [
   {
    "story": "s2_biscuit",
@@ -35,6 +35,20 @@
    "asset": "6b26df6b437a3cfb8ff81d23",
    "dueAt": "2026-12-24T12:00:00-05:00",
    "caption": "For the kids in the hallway chairs. What do YOU want to be? 👇 #inthistown #sadstory #storytime #blocktown"
+  },
+  {
+   "story": "s3_ava",
+   "part": 1,
+   "asset": "6b26e923cbd8112721675e48",
+   "dueAt": "2026-12-24T17:00:00-05:00",
+   "caption": "She didn't tell anyone it was her birthday. Part 2 at 8 PM 👇 Part 2 at 8 PM. #inthistown #sadstory #storytime #blocktown"
+  },
+  {
+   "story": "s3_ava",
+   "part": 2,
+   "asset": "6b26e9583bc763acbf4797f9",
+   "dueAt": "2026-12-24T20:00:00-05:00",
+   "caption": "Tag someone who made your birthday special 🎂 #inthistown #sadstory #storytime #blocktown"
   }
  ],
  "posted": [
