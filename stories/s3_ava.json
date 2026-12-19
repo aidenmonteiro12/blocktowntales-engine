@@ -6,8 +6,8 @@
  "key": 3,
  "hook1": "she didn't tell\nanyone it was\nher birthday",
  "hook2": "every light in\nthe house was off",
- "caption1": "She didn't tell anyone it was her birthday. Part 2 at 8 PM \ud83d\udc47",
- "caption2": "Tag someone who made your birthday special \ud83c\udf82",
+ "caption1": "She didn't tell anyone it was her birthday 👇",
+ "caption2": "Tag someone who made your birthday special 🎂",
  "characters": {
   "ava": {
    "base": "kid4",
@@ -443,5 +443,6 @@
     }
    ]
   }
- ]
+ ],
+ "theme": "forgotten birthday; grandma and classmates throw a surprise party"
 }

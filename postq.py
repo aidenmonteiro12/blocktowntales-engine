@@ -50,7 +50,8 @@ def assign(sid, a1, a2):
     now = datetime.now(TZ) + timedelta(hours=2)
     last = datetime.fromisoformat(s["last_slot"])
     t1 = next_slot(max(last, now)); t2 = next_slot(t1)
-    c1 = st["caption1"].strip() + " " + when(t2, t1) + TAGS
+    base1 = re.sub(r"\s*Part 2[^.👇]*\.?", "", st["caption1"]).strip()
+    c1 = base1 + " " + when(t2, t1) + TAGS
     c2 = st["caption2"].strip() + TAGS
     s["ready"] += [{"story": sid, "part": 1, "asset": a1, "dueAt": t1.isoformat(), "caption": c1},
                    {"story": sid, "part": 2, "asset": a2, "dueAt": t2.isoformat(), "caption": c2}]
