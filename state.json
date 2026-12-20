@@ -118,7 +118,16 @@
    "post": "6b273c3d544619e160d868ce"
   }
  ],
- "runs": [],
+ "runs": [
+  {
+   "date": "2026-12-19",
+   "stories_made": [
+    "s3_gus"
+   ],
+   "posts_created": 0,
+   "problems": "Buffer at 10/10 scheduled, so no new posts queued (marked s2_biscuit p2 and s2_sophie p1 as already in Buffer). Post 6b26cc1f425e7504c44ff832 (s1_harlow p2, due 2026-12-20 12 PM) is scheduled but shows a Buffer error: 'Social Network may be having some troubles'. upload_client_file unavailable in scheduled runs; used upload_asset + PUT instead. No comments in last 2 days. Followers 3, below monetization threshold."
+  }
+ ],
  "monetize": {
   "active": false,
   "min_seconds": 60,
