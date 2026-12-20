@@ -1,0 +1,412 @@
+{
+ "id": "s3_gus",
+ "title": "Gus's Christmas",
+ "label": "gus's story",
+ "narrator": "am_echo:0.7+am_fenrir:0.3",
+ "narrator_age": "adult",
+ "key": -2,
+ "hook1": "he works alone\nevery christmas",
+ "hook2": "the bell over\nthe door kept\nringing",
+ "caption1": "He keeps the corner store open every Christmas, all alone. Have you ever worked on a holiday? 👇",
+ "caption2": "Tag someone who's always there for you 🎁",
+ "theme": "corner store owner works alone on Christmas; the whole street brings Christmas to his store",
+ "characters": {
+  "gus": {
+   "base": "adult2",
+   "shirt": "#2e7d5b",
+   "pants": "#3a3a48",
+   "skin": "#c68e62",
+   "hair": "short",
+   "hairColor": "#3a2a1a",
+   "face": "neutral"
+  }
+ },
+ "parts": [
+  {
+   "lines": [
+    {
+     "text": "In this town, everyone opens presents together on Christmas morning.",
+     "pause": 0.3,
+     "speed": 1.0,
+     "beat": {
+      "set": "living",
+      "time": "morning",
+      "tree": true,
+      "cast": [
+       {
+        "who": "kid0",
+        "spot": "A",
+        "do": "cheer",
+        "face": "laugh",
+        "prop": "gift"
+       },
+       {
+        "who": "kid3",
+        "spot": "B",
+        "do": "cheer",
+        "face": "laugh"
+       },
+       {
+        "who": "adult1",
+        "spot": "couch1",
+        "face": "smile",
+        "do": "clap"
+       },
+       {
+        "who": "adult3",
+        "spot": "couch2",
+        "face": "laugh"
+       }
+      ],
+      "cam": "wide"
+     }
+    },
+    {
+     "text": "Except for me.",
+     "pause": 0.6,
+     "speed": 0.95,
+     "beat": {
+      "set": "store",
+      "time": "morning",
+      "sign": "Gus's Corner Store",
+      "cast": [
+       {
+        "who": "gus",
+        "spot": "counter",
+        "face": "sad"
+       }
+      ],
+      "cam": "close:0"
+     }
+    },
+    {
+     "text": "I run the corner store. On Christmas, somebody has to sell the milk and the batteries.",
+     "pause": 0.4,
+     "beat": {
+      "set": "store",
+      "time": "morning",
+      "sign": "Gus's Corner Store",
+      "cast": [
+       {
+        "who": "gus",
+        "spot": "counter",
+        "face": "soft",
+        "do": "talk"
+       }
+      ],
+      "cam": "medium:0"
+     }
+    },
+    {
+     "text": "My family lives far away. The plane tickets cost too much this year.",
+     "pause": 0.5,
+     "beat": {
+      "set": "insert",
+      "kind": "phone",
+      "from": "Mom",
+      "text": [
+       "Merry Christmas, Gus! We miss you.",
+       ">Miss you too. Next year, I promise."
+      ]
+     }
+    },
+    {
+     "text": "So I keep the lights on and the coffee warm. Just in case.",
+     "pause": 0.4,
+     "beat": {
+      "set": "store",
+      "time": "morning",
+      "sign": "Gus's Corner Store",
+      "cast": [
+       {
+        "who": "gus",
+        "spot": "counter",
+        "face": "soft",
+        "do": "talk"
+       }
+      ],
+      "cam": "medium:0"
+     }
+    },
+    {
+     "text": "But nobody comes in on Christmas. Not even the regulars.",
+     "pause": 0.5,
+     "beat": {
+      "set": "store",
+      "time": "morning",
+      "sign": "Gus's Corner Store",
+      "cast": [
+       {
+        "who": "gus",
+        "spot": "counter",
+        "face": "sad",
+        "do": "look_down"
+       }
+      ],
+      "cam": "close:0"
+     }
+    },
+    {
+     "text": "Just before noon, the bell over the door rang.",
+     "pause": 0.4,
+     "speed": 0.95,
+     "beat": {
+      "set": "store",
+      "time": "day",
+      "sign": "Gus's Corner Store",
+      "cast": [
+       {
+        "who": "gus",
+        "spot": "counter",
+        "face": "surprised",
+        "do": "look_up"
+       }
+      ],
+      "cam": "medium:0"
+     }
+    },
+    {
+     "text": "Then it rang again. And again. And again.",
+     "pause": 0.8,
+     "speed": 0.95,
+     "beat": {
+      "set": "store",
+      "time": "day",
+      "sign": "Gus's Corner Store",
+      "cast": [
+       {
+        "who": "gus",
+        "spot": "counter",
+        "face": "surprised"
+       }
+      ],
+      "cam": "close:0"
+     }
+    }
+   ]
+  },
+  {
+   "lines": [
+    {
+     "text": "It was Mr. Ruiz and Biscuit. And half the street behind them.",
+     "pause": 0.4,
+     "beat": {
+      "set": "store",
+      "time": "day",
+      "sign": "Gus's Corner Store",
+      "cast": [
+       {
+        "who": "ruiz",
+        "spot": "A",
+        "do": "wave",
+        "face": "smile"
+       },
+       {
+        "who": "biscuit",
+        "spot": "A",
+        "do": "happy"
+       },
+       {
+        "who": "lily",
+        "spot": "B",
+        "do": "wave",
+        "face": "laugh"
+       },
+       {
+        "who": "gus",
+        "spot": "counter",
+        "face": "surprised"
+       }
+      ],
+      "cam": "wide"
+     }
+    },
+    {
+     "text": "Merry Christmas, Gus! You never close, so we came to you.",
+     "voice": "am_onyx",
+     "age": "elder",
+     "pause": 0.4,
+     "beat": {
+      "set": "store",
+      "time": "day",
+      "sign": "Gus's Corner Store",
+      "cast": [
+       {
+        "who": "ruiz",
+        "spot": "A",
+        "do": "talk",
+        "face": "smile"
+       }
+      ],
+      "cam": "close:0"
+     }
+    },
+    {
+     "text": "Lily made me a card. She drew me behind the counter, smiling.",
+     "pause": 0.5,
+     "beat": {
+      "set": "store",
+      "time": "day",
+      "sign": "Gus's Corner Store",
+      "cast": [
+       {
+        "who": "lily",
+        "spot": "B",
+        "do": "give",
+        "face": "smile",
+        "prop": "card"
+       }
+      ],
+      "cam": "medium:0"
+     }
+    },
+    {
+     "text": "Everyone brought something. Cocoa, cookies, and a whole pie.",
+     "pause": 0.3,
+     "beat": {
+      "set": "store",
+      "time": "day",
+      "sign": "Gus's Corner Store",
+      "cast": [
+       {
+        "who": "jayden",
+        "spot": "B",
+        "face": "smile",
+        "prop": "gift"
+       },
+       {
+        "who": "mom",
+        "spot": "B",
+        "face": "smile",
+        "prop": "gift"
+       },
+       {
+        "who": "gus",
+        "spot": "counter",
+        "face": "laugh"
+       }
+      ],
+      "cam": "two:0,1"
+     }
+    },
+    {
+     "text": "Gus, you're family. And families open presents together.",
+     "voice": "af_sky",
+     "age": "child",
+     "pause": 0.4,
+     "beat": {
+      "set": "store",
+      "time": "day",
+      "sign": "Gus's Corner Store",
+      "cast": [
+       {
+        "who": "lily",
+        "spot": "B",
+        "do": "talk",
+        "face": "smile",
+        "prop": "gift"
+       }
+      ],
+      "cam": "close:0"
+     }
+    },
+    {
+     "text": "Inside was a little sign. It said, Our Gus.",
+     "pause": 0.6,
+     "speed": 0.95,
+     "beat": {
+      "set": "insert",
+      "kind": "sign",
+      "text": [
+       "OUR GUS"
+      ]
+     }
+    },
+    {
+     "text": "For one hour, my little store was the warmest place in town.",
+     "pause": 0.4,
+     "beat": {
+      "set": "store",
+      "time": "day",
+      "sign": "Gus's Corner Store",
+      "cast": [
+       {
+        "who": "gus",
+        "spot": "B",
+        "face": "laugh",
+        "do": "laugh"
+       },
+       {
+        "who": "ruiz",
+        "spot": "A",
+        "face": "laugh",
+        "do": "laugh"
+       },
+       {
+        "who": "lily",
+        "spot": "A",
+        "do": "jump",
+        "face": "laugh"
+       }
+      ],
+      "fx": [
+       "hearts"
+      ],
+      "cam": "wide"
+     }
+    },
+    {
+     "text": "In this town, everyone opens presents together on Christmas morning. Now, so do I.",
+     "pause": 0.4,
+     "speed": 0.95,
+     "beat": {
+      "set": "store",
+      "time": "day",
+      "sign": "Gus's Corner Store",
+      "cast": [
+       {
+        "who": "gus",
+        "spot": "B",
+        "do": "cheer",
+        "face": "laugh"
+       },
+       {
+        "who": "ruiz",
+        "spot": "A",
+        "do": "clap",
+        "face": "smile"
+       },
+       {
+        "who": "lily",
+        "spot": "A",
+        "do": "cheer",
+        "face": "laugh"
+       },
+       {
+        "who": "mom",
+        "spot": "B",
+        "do": "clap",
+        "face": "smile"
+       },
+       {
+        "who": "jayden",
+        "spot": "B",
+        "do": "cheer",
+        "face": "laugh"
+       },
+       {
+        "who": "biscuit",
+        "spot": "A",
+        "do": "happy"
+       }
+      ],
+      "fx": [
+       "confetti"
+      ],
+      "cam": "two:1,0"
+     }
+    }
+   ]
+  }
+ ]
+}

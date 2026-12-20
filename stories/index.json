@@ -76,5 +76,16 @@
   ],
   "part1_at": "2026-12-24T17:00:00-05:00",
   "made": "2026-12-19"
+ },
+ {
+  "id": "s3_gus",
+  "title": "Gus's Christmas",
+  "theme": "corner store owner works alone on Christmas; the whole street brings Christmas to his store",
+  "narrator": "am_echo:0.7+am_fenrir:0.3",
+  "characters": [
+   "gus"
+  ],
+  "part1_at": "2026-12-25T12:00:00-05:00",
+  "made": "2026-12-19"
  }
 ]

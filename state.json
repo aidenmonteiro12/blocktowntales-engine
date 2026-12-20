@@ -1,22 +1,6 @@
 {
- "last_slot": "2026-12-24T20:00:00-05:00",
+ "last_slot": "2026-12-25T17:00:00-05:00",
  "ready": [
-  {
-   "story": "s2_biscuit",
-   "part": 2,
-   "asset": "6b26da66adf5c90541bed0bb",
-   "dueAt": "2026-12-22T20:00:00-05:00",
-   "caption": "He's not a stray. He's mine. Show us your dog in the comments 🐶 #inthistown #sadstory #storytime #blocktown",
-   "seconds": null
-  },
-  {
-   "story": "s2_sophie",
-   "part": 1,
-   "asset": "6b26da779006684a26b2c19e",
-   "dueAt": "2026-12-23T12:00:00-05:00",
-   "caption": "She hasn't said a word in class since third grade. Part 2 at 5 PM on my page 👉 #inthistown #sadstory #storytime #blocktown",
-   "seconds": null
-  },
   {
    "story": "s2_sophie",
    "part": 2,
@@ -56,6 +40,22 @@
    "dueAt": "2026-12-24T20:00:00-05:00",
    "caption": "Tag someone who made your birthday special 🎂 #inthistown #sadstory #storytime #blocktown",
    "seconds": 22.0
+  },
+  {
+   "story": "s3_gus",
+   "part": 1,
+   "asset": "6b275463437a3cfb8ff87460",
+   "dueAt": "2026-12-25T12:00:00-05:00",
+   "caption": "He keeps the corner store open every Christmas, all alone. Have you ever worked on a holiday? 👇 Part 2 at 5 PM on my page 👉 #inthistown #sadstory #storytime #blocktown",
+   "seconds": 33.6
+  },
+  {
+   "story": "s3_gus",
+   "part": 2,
+   "asset": "6b2754643bc763acbf47e70f",
+   "dueAt": "2026-12-25T17:00:00-05:00",
+   "caption": "Tag someone who's always there for you 🎁 #inthistown #sadstory #storytime #blocktown",
+   "seconds": 32.1
   }
  ],
  "posted": [
@@ -98,6 +98,24 @@
   {
    "asset": "6b26da264068b6b35bd316a8",
    "note": "queued or sent before the daily task"
+  },
+  {
+   "story": "s2_biscuit",
+   "part": 2,
+   "asset": "6b26da66adf5c90541bed0bb",
+   "dueAt": "2026-12-22T20:00:00-05:00",
+   "caption": "He's not a stray. He's mine. Show us your dog in the comments 🐶 #inthistown #sadstory #storytime #blocktown",
+   "seconds": null,
+   "post": "6b273c38425e7504c475ad3a"
+  },
+  {
+   "story": "s2_sophie",
+   "part": 1,
+   "asset": "6b26da779006684a26b2c19e",
+   "dueAt": "2026-12-23T12:00:00-05:00",
+   "caption": "She hasn't said a word in class since third grade. Part 2 at 5 PM on my page 👉 #inthistown #sadstory #storytime #blocktown",
+   "seconds": null,
+   "post": "6b273c3d544619e160d868ce"
   }
  ],
  "runs": [],
