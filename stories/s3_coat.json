@@ -1,0 +1,484 @@
+{
+ "id": "s3_coat",
+ "title": "Marcus's coat",
+ "label": "marcus's story",
+ "narrator": "am_puck",
+ "narrator_age": "teen",
+ "key": 1,
+ "hook1": "why he never\nwears a coat",
+ "hook2": "there was a note\nin the pocket",
+ "caption1": "He tells everyone he just runs hot. Why do you think he has no coat? 👇",
+ "caption2": "Tag a friend who notices the little things 🧥",
+ "theme": "funny kid gave his winter coat to his little brother and hides that he's cold; the friend he once sat with leaves him one, and the school starts a coat share",
+ "characters": {
+  "marcus_coat": {
+   "base": "marcus",
+   "coat": "#2f6fd0"
+  },
+  "theo": {
+   "base": "marcus",
+   "small": true,
+   "shirt": "#7ab648",
+   "coat": "#e08a2a",
+   "face": "smile"
+  },
+  "theo_nocoat": {
+   "base": "marcus",
+   "small": true,
+   "shirt": "#7ab648",
+   "face": "sad"
+  },
+  "danny_coat": {
+   "base": "danny",
+   "coat": "#8a3ab0"
+  },
+  "mia_coat": {
+   "base": "mia",
+   "coat": "#2a9d8f"
+  },
+  "k1": {
+   "base": "kid0",
+   "coat": "#c0392b",
+   "beanie": "#f2f2f2"
+  },
+  "k2": {
+   "base": "kid2",
+   "coat": "#2a9d8f"
+  },
+  "k3": {
+   "base": "kid3",
+   "coat": "#e0a0c0"
+  },
+  "lily_coat": {
+   "base": "lily",
+   "coat": "#f0c040"
+  },
+  "jayden_coat": {
+   "base": "jayden",
+   "coat": "#3a4a6a"
+  }
+ },
+ "parts": [
+  {
+   "lines": [
+    {
+     "text": "In this town, everyone bundles up when it snows.",
+     "pause": 0.3,
+     "speed": 1.0,
+     "beat": {
+      "set": "school",
+      "time": "day",
+      "weather": "snow",
+      "fx": [
+       "snow"
+      ],
+      "cast": [
+       {
+        "who": "k1",
+        "spot": "A",
+        "face": "laugh",
+        "do": "wave"
+       },
+       {
+        "who": "k2",
+        "spot": "B",
+        "face": "laugh",
+        "do": "cheer"
+       },
+       {
+        "who": "k3",
+        "spot": "C",
+        "face": "laugh",
+        "do": "jump"
+       },
+       {
+        "who": "jayden_coat",
+        "spot": "E",
+        "face": "smile",
+        "do": "wave"
+       },
+       {
+        "who": "lily_coat",
+        "spot": "D",
+        "face": "laugh",
+        "do": "jump"
+       }
+      ],
+      "cam": "two:0,1"
+     }
+    },
+    {
+     "text": "Except for me.",
+     "pause": 0.6,
+     "speed": 0.95,
+     "beat": {
+      "set": "school",
+      "time": "day",
+      "weather": "snow",
+      "fx": [
+       "snow"
+      ],
+      "cast": [
+       {
+        "who": "marcus",
+        "spot": "C",
+        "face": "sad",
+        "do": "shiver"
+       }
+      ],
+      "cam": "close:0"
+     }
+    },
+    {
+     "text": "I tell everybody I just run hot. It always gets a laugh.",
+     "pause": 0.4,
+     "beat": {
+      "set": "hallway",
+      "cast": [
+       {
+        "who": "marcus",
+        "spot": "A",
+        "face": "laugh",
+        "do": "talk"
+       },
+       {
+        "who": "kid0",
+        "spot": "B",
+        "face": "laugh",
+        "do": "laugh"
+       },
+       {
+        "who": "kid3",
+        "spot": "C",
+        "face": "laugh",
+        "do": "laugh"
+       }
+      ],
+      "cam": "two:0,1"
+     }
+    },
+    {
+     "text": "The truth is, my little brother Theo outgrew his coat.",
+     "pause": 0.4,
+     "beat": {
+      "set": "living",
+      "time": "morning",
+      "cast": [
+       {
+        "who": "theo_nocoat",
+        "spot": "B",
+        "face": "sad",
+        "do": "look_down"
+       },
+       {
+        "who": "marcus",
+        "spot": "A",
+        "face": "soft",
+        "facing": 0
+       }
+      ],
+      "cam": "medium:0"
+     }
+    },
+    {
+     "text": "So I gave him mine, and I told him I didn't need it.",
+     "pause": 0.5,
+     "beat": {
+      "set": "living",
+      "time": "morning",
+      "cast": [
+       {
+        "who": "theo",
+        "spot": "B",
+        "face": "laugh",
+        "do": "jump"
+       },
+       {
+        "who": "marcus",
+        "spot": "B",
+        "face": "soft",
+        "do": "talk"
+       }
+      ],
+      "cam": "two:0,1"
+     }
+    },
+    {
+     "text": "Every morning, I run to school so nobody sees me shiver.",
+     "pause": 0.4,
+     "beat": {
+      "set": "street",
+      "time": "morning",
+      "weather": "snow",
+      "fx": [
+       "snow"
+      ],
+      "cast": [
+       {
+        "who": "marcus",
+        "spot": "A",
+        "face": "sad",
+        "do": "run"
+       }
+      ],
+      "cam": "follow:0"
+     }
+    },
+    {
+     "text": "But my friend Danny sees everything.",
+     "pause": 0.5,
+     "beat": {
+      "set": "school",
+      "time": "morning",
+      "weather": "snow",
+      "fx": [
+       "snow"
+      ],
+      "cast": [
+       {
+        "who": "danny_coat",
+        "spot": "A",
+        "face": "sad",
+        "do": "stand"
+       },
+       {
+        "who": "marcus",
+        "spot": "B",
+        "face": "sad",
+        "do": "shiver"
+       }
+      ],
+      "cam": "two:0,1"
+     }
+    },
+    {
+     "text": "Then on Friday, I opened my locker. And something was inside.",
+     "pause": 0.8,
+     "speed": 0.95,
+     "beat": {
+      "set": "hallway",
+      "cast": [
+       {
+        "who": "marcus",
+        "spot": "A",
+        "face": "surprised",
+        "do": "look_up"
+       }
+      ],
+      "cam": "close:0"
+     }
+    }
+   ]
+  },
+  {
+   "lines": [
+    {
+     "text": "It was a coat. A big blue one, with a note in the pocket.",
+     "pause": 0.4,
+     "beat": {
+      "set": "hallway",
+      "cast": [
+       {
+        "who": "marcus_coat",
+        "spot": "A",
+        "face": "surprised",
+        "do": "hold",
+        "prop": "letter"
+       }
+      ],
+      "cam": "medium:0"
+     }
+    },
+    {
+     "text": "You sat with me when I was new. Now it's my turn.",
+     "pause": 0.6,
+     "voice": "am_liam",
+     "age": "teen",
+     "speed": 0.95,
+     "beat": {
+      "set": "insert",
+      "kind": "note",
+      "text": [
+       "You sat with me",
+       "when I was new.",
+       "Now it's my turn.",
+       "- Danny"
+      ]
+     }
+    },
+    {
+     "text": "I found Danny at lunch. I tried to make a joke, but nothing came out.",
+     "pause": 0.4,
+     "beat": {
+      "set": "cafeteria",
+      "cast": [
+       {
+        "who": "marcus_coat",
+        "spot": "seat2",
+        "face": "talksad",
+        "do": "talk"
+       },
+       {
+        "who": "danny",
+        "spot": "seat3",
+        "face": "soft"
+       }
+      ],
+      "extras": 4,
+      "cam": "two:0,1"
+     }
+    },
+    {
+     "text": "You don't have to be funny with me. Just be warm.",
+     "pause": 0.6,
+     "voice": "am_liam",
+     "age": "teen",
+     "beat": {
+      "set": "cafeteria",
+      "cast": [
+       {
+        "who": "danny",
+        "spot": "seat3",
+        "face": "soft",
+        "do": "talk"
+       },
+       {
+        "who": "marcus_coat",
+        "spot": "seat2",
+        "face": "soft"
+       }
+      ],
+      "extras": 4,
+      "cam": "close:0"
+     }
+    },
+    {
+     "text": "By Monday, Ms. Harlow had started a coat share, right there in the hallway.",
+     "pause": 0.4,
+     "beat": {
+      "set": "hallway",
+      "sign": "COAT SHARE",
+      "cast": [
+       {
+        "who": "harlow",
+        "spot": "C",
+        "face": "smile",
+        "do": "talk"
+       },
+       {
+        "who": "k2",
+        "spot": "A",
+        "face": "smile"
+       },
+       {
+        "who": "k3",
+        "spot": "B",
+        "face": "laugh",
+        "do": "wave"
+       }
+      ],
+      "cam": "wide"
+     }
+    },
+    {
+     "text": "Take one, leave one. Nobody had to ask, and nobody had to explain.",
+     "pause": 0.5,
+     "beat": {
+      "set": "hallway",
+      "sign": "COAT SHARE",
+      "cast": [
+       {
+        "who": "mia_coat",
+        "spot": "B",
+        "face": "laugh",
+        "do": "jump"
+       },
+       {
+        "who": "harlow",
+        "spot": "A",
+        "face": "soft",
+        "do": "clap"
+       }
+      ],
+      "cam": "two:0,1"
+     }
+    },
+    {
+     "text": "Marcus! Now we both have one!",
+     "pause": 0.4,
+     "voice": "am_echo:0.5+af_river:0.5",
+     "age": "child",
+     "beat": {
+      "set": "street",
+      "time": "day",
+      "weather": "snow",
+      "fx": [
+       "snow"
+      ],
+      "cast": [
+       {
+        "who": "theo",
+        "spot": "B",
+        "face": "laugh",
+        "do": "talk"
+       },
+       {
+        "who": "marcus_coat",
+        "spot": "C",
+        "face": "laugh",
+        "do": "laugh"
+       }
+      ],
+      "cam": "two:0,1"
+     }
+    },
+    {
+     "text": "In this town, everyone bundles up when it snows. Now, so do I.",
+     "speed": 0.95,
+     "beat": {
+      "set": "school",
+      "time": "day",
+      "weather": "snow",
+      "fx": [
+       "snow",
+       "confetti"
+      ],
+      "cast": [
+       {
+        "who": "marcus_coat",
+        "spot": "C",
+        "face": "laugh",
+        "do": "talk"
+       },
+       {
+        "who": "danny_coat",
+        "spot": "A",
+        "face": "laugh",
+        "do": "cheer"
+       },
+       {
+        "who": "theo",
+        "spot": "B",
+        "face": "laugh",
+        "do": "jump"
+       },
+       {
+        "who": "k1",
+        "spot": "D",
+        "face": "laugh",
+        "do": "wave"
+       },
+       {
+        "who": "jayden_coat",
+        "spot": "E",
+        "face": "laugh",
+        "do": "cheer"
+       }
+      ],
+      "cam": "two:1,2"
+     }
+    }
+   ]
+  }
+ ]
+}

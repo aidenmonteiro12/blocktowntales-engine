@@ -1,30 +1,6 @@
 {
- "last_slot": "2026-12-25T17:00:00-05:00",
+ "last_slot": "2026-12-26T12:00:00-05:00",
  "ready": [
-  {
-   "story": "s2_sophie",
-   "part": 2,
-   "asset": "6b26df3c437a3cfb8ff81cff",
-   "dueAt": "2026-12-23T17:00:00-05:00",
-   "caption": "The sun always comes back. Tag someone who believed in you first. #inthistown #sadstory #storytime #blocktown",
-   "seconds": null
-  },
-  {
-   "story": "s2_jayden",
-   "part": 1,
-   "asset": "6b26df607d05501a253b8dc8",
-   "dueAt": "2026-12-23T20:00:00-05:00",
-   "caption": "Season 2 finale. What does Jayden want to be? Guess in the comments 👇 Part 2 tomorrow at noon on my page 👉 #inthistown #sadstory #storytime #blocktown",
-   "seconds": null
-  },
-  {
-   "story": "s2_jayden",
-   "part": 2,
-   "asset": "6b26df6b437a3cfb8ff81d23",
-   "dueAt": "2026-12-24T12:00:00-05:00",
-   "caption": "For the kids in the hallway chairs. What do YOU want to be? 👇 #inthistown #sadstory #storytime #blocktown",
-   "seconds": null
-  },
   {
    "story": "s3_ava",
    "part": 1,
@@ -56,6 +32,22 @@
    "dueAt": "2026-12-25T17:00:00-05:00",
    "caption": "Tag someone who's always there for you 🎁 #inthistown #sadstory #storytime #blocktown",
    "seconds": 32.1
+  },
+  {
+   "story": "s3_coat",
+   "part": 1,
+   "asset": "6b28a43d543423896f2198cf",
+   "dueAt": "2026-12-25T20:00:00-05:00",
+   "caption": "He tells everyone he just runs hot. Why do you think he has no coat? 👇 Part 2 tomorrow at noon on my page 👉 #inthistown #sadstory #storytime #blocktown",
+   "seconds": 27.5
+  },
+  {
+   "story": "s3_coat",
+   "part": 2,
+   "asset": "6b28a43dbe1551a467d4dab3",
+   "dueAt": "2026-12-26T12:00:00-05:00",
+   "caption": "Tag a friend who notices the little things 🧥 #inthistown #sadstory #storytime #blocktown",
+   "seconds": 31.0
   }
  ],
  "posted": [
@@ -116,6 +108,33 @@
    "caption": "She hasn't said a word in class since third grade. Part 2 at 5 PM on my page 👉 #inthistown #sadstory #storytime #blocktown",
    "seconds": null,
    "post": "6b273c3d544619e160d868ce"
+  },
+  {
+   "story": "s2_sophie",
+   "part": 2,
+   "asset": "6b26df3c437a3cfb8ff81cff",
+   "dueAt": "2026-12-23T17:00:00-05:00",
+   "caption": "The sun always comes back. Tag someone who believed in you first. #inthistown #sadstory #storytime #blocktown",
+   "seconds": null,
+   "post": "6b288db01ade8fa540dcd0c5"
+  },
+  {
+   "story": "s2_jayden",
+   "part": 1,
+   "asset": "6b26df607d05501a253b8dc8",
+   "dueAt": "2026-12-23T20:00:00-05:00",
+   "caption": "Season 2 finale. What does Jayden want to be? Guess in the comments 👇 Part 2 tomorrow at noon on my page 👉 #inthistown #sadstory #storytime #blocktown",
+   "seconds": null,
+   "post": "6b288db1e5e3a1422b4314da"
+  },
+  {
+   "story": "s2_jayden",
+   "part": 2,
+   "asset": "6b26df6b437a3cfb8ff81d23",
+   "dueAt": "2026-12-24T12:00:00-05:00",
+   "caption": "For the kids in the hallway chairs. What do YOU want to be? 👇 #inthistown #sadstory #storytime #blocktown",
+   "seconds": null,
+   "post": "6b288db1544619e16054a774"
   }
  ],
  "runs": [
@@ -126,6 +145,14 @@
    ],
    "posts_created": 0,
    "problems": "Buffer at 10/10 scheduled, so no new posts queued (marked s2_biscuit p2 and s2_sophie p1 as already in Buffer). Post 6b26cc1f425e7504c44ff832 (s1_harlow p2, due 2026-12-20 12 PM) is scheduled but shows a Buffer error: 'Social Network may be having some troubles'. upload_client_file unavailable in scheduled runs; used upload_asset + PUT instead. No comments in last 2 days. Followers 3, below monetization threshold."
+  },
+  {
+   "date": "2026-12-20",
+   "stories_made": [
+    "s3_coat"
+   ],
+   "posts_created": 0,
+   "problems": "Buffer at 10/10 scheduled, so no new posts queued (marked s2_sophie p2, s2_jayden p1 and p2 as already in Buffer; they were created outside this run around 9:23 PM). s1_harlow p2, flagged yesterday, was sent fine. Used upload_asset + PUT for uploads. No comments in the last 7 days. Followers 3, below monetization threshold."
   }
  ],
  "monetize": {

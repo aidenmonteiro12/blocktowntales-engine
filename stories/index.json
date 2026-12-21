@@ -87,5 +87,25 @@
   ],
   "part1_at": "2026-12-25T12:00:00-05:00",
   "made": "2026-12-19"
+ },
+ {
+  "id": "s3_coat",
+  "title": "Marcus's coat",
+  "theme": "funny kid gave his winter coat to his little brother and hides that he's cold; the friend he once sat with leaves him one, and the school starts a coat share",
+  "narrator": "am_puck",
+  "characters": [
+   "marcus_coat",
+   "theo",
+   "theo_nocoat",
+   "danny_coat",
+   "mia_coat",
+   "k1",
+   "k2",
+   "k3",
+   "lily_coat",
+   "jayden_coat"
+  ],
+  "part1_at": "2026-12-25T20:00:00-05:00",
+  "made": "2026-12-20"
  }
 ]
