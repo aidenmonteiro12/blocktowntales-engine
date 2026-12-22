@@ -124,5 +124,22 @@
   ],
   "part1_at": "2026-12-26T17:00:00-05:00",
   "made": "2026-12-21"
+ },
+ {
+  "id": "s3_pepper",
+  "title": "June's dog",
+  "theme": "teen's dog runs off in a snowstorm; Mr. Ruiz and Biscuit find her and the whole street comes out to help",
+  "narrator": "af_river:0.6+af_nova:0.4",
+  "characters": [
+   "june",
+   "pepper",
+   "rex",
+   "ruiz_coat",
+   "neighbor",
+   "n2",
+   "n3"
+  ],
+  "part1_at": "2026-12-27T12:00:00-05:00",
+  "made": "2026-12-21"
  }
 ]

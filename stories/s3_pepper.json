@@ -1,0 +1,466 @@
+{
+ "id": "s3_pepper",
+ "title": "June's dog",
+ "label": "june's story",
+ "narrator": "af_river:0.6+af_nova:0.4",
+ "narrator_age": "teen",
+ "key": 4,
+ "hook1": "her dog ran off\nin the snow",
+ "hook2": "a text from a\nnumber she\ndidn't know",
+ "caption1": "Her dog ran off in a snowstorm and didn't come home. Have you ever lost a pet? 👇",
+ "caption2": "Tag a neighbor who would search for your dog 🐶",
+ "theme": "teen's dog runs off in a snowstorm; Mr. Ruiz and Biscuit find her and the whole street comes out to help",
+ "characters": {
+  "june": {
+   "base": "kid1",
+   "shirt": "#d94f70",
+   "pants": "#333340",
+   "skin": "#c68e62",
+   "hair": "long",
+   "hairColor": "#2a1a10",
+   "small": false,
+   "coat": "#7a3fb0",
+   "beanie": "#f2c14e",
+   "face": "neutral"
+  },
+  "pepper": {
+   "type": "dog",
+   "color": "#8c8c94",
+   "collar": false
+  },
+  "rex": {
+   "type": "dog",
+   "color": "#a0522d",
+   "collar": false
+  },
+  "ruiz_coat": {
+   "base": "ruiz",
+   "coat": "#5a4a3a"
+  },
+  "neighbor": {
+   "base": "adult3",
+   "coat": "#2a9d8f"
+  },
+  "n2": {
+   "base": "adult1",
+   "coat": "#c0392b"
+  },
+  "n3": {
+   "base": "kid0",
+   "coat": "#e0a0c0"
+  }
+ },
+ "parts": [
+  {
+   "lines": [
+    {
+     "text": "In this town, everyone has their dog home for the holidays.",
+     "pause": 0.3,
+     "beat": {
+      "set": "street",
+      "time": "dusk",
+      "weather": "snow",
+      "fx": [
+       "snow"
+      ],
+      "cast": [
+       {
+        "who": "ruiz_coat",
+        "spot": "B",
+        "face": "smile",
+        "do": "wave"
+       },
+       {
+        "who": "biscuit",
+        "spot": "B",
+        "do": "happy"
+       },
+       {
+        "who": "n2",
+        "spot": "D",
+        "face": "laugh",
+        "do": "walk"
+       },
+       {
+        "who": "rex",
+        "spot": "D",
+        "do": "happy"
+       }
+      ],
+      "cam": "two:0,1"
+     }
+    },
+    {
+     "text": "Except for me.",
+     "pause": 0.6,
+     "speed": 0.95,
+     "beat": {
+      "set": "street",
+      "time": "night",
+      "weather": "snow",
+      "fx": [
+       "snow"
+      ],
+      "cast": [
+       {
+        "who": "june",
+        "spot": "C",
+        "face": "sad",
+        "do": "look_down"
+       }
+      ],
+      "cam": "close:0"
+     }
+    },
+    {
+     "text": "My dog Pepper got scared of the snowplow and ran off down the street.",
+     "pause": 0.4,
+     "beat": {
+      "set": "street",
+      "time": "day",
+      "weather": "snow",
+      "fx": [
+       "snow"
+      ],
+      "cast": [
+       {
+        "who": "june",
+        "spot": "C",
+        "face": "surprised",
+        "do": "point"
+       },
+       {
+        "who": "pepper",
+        "spot": "C",
+        "do": "run"
+       }
+      ],
+      "cam": "two:0,1"
+     }
+    },
+    {
+     "text": "I called her name until my voice was gone.",
+     "pause": 0.5,
+     "speed": 0.95,
+     "beat": {
+      "set": "street",
+      "time": "dusk",
+      "weather": "snow",
+      "fx": [
+       "snow"
+      ],
+      "cast": [
+       {
+        "who": "june",
+        "spot": "C",
+        "face": "cry",
+        "do": "talk"
+       }
+      ],
+      "cam": "medium:0"
+     }
+    },
+    {
+     "text": "I put a poster on every pole on our street.",
+     "pause": 0.4,
+     "beat": {
+      "set": "street",
+      "time": "day",
+      "weather": "snow",
+      "fx": [
+       "snow"
+      ],
+      "cast": [
+       {
+        "who": "june",
+        "spot": "C",
+        "face": "sad",
+        "do": "give",
+        "prop": "paper"
+       }
+      ],
+      "cam": "medium:0"
+     }
+    },
+    {
+     "text": "That night, I held her blanket and watched the snow come down harder.",
+     "pause": 0.5,
+     "beat": {
+      "set": "bedroom",
+      "time": "night",
+      "cast": [
+       {
+        "who": "june",
+        "spot": "bedside",
+        "face": "cry",
+        "do": "hold",
+        "prop": "blanket"
+       }
+      ],
+      "cam": "close:0"
+     }
+    },
+    {
+     "text": "Then my phone buzzed. A number I didn't know.",
+     "pause": 0.5,
+     "beat": {
+      "set": "bedroom",
+      "time": "night",
+      "cast": [
+       {
+        "who": "june",
+        "spot": "bedside",
+        "face": "surprised",
+        "do": "hold",
+        "prop": "phone"
+       }
+      ],
+      "cam": "medium:0"
+     }
+    },
+    {
+     "text": "It said, I think I found your dog.",
+     "pause": 0.8,
+     "speed": 0.95,
+     "beat": {
+      "set": "insert",
+      "kind": "phone",
+      "from": "Unknown number",
+      "text": [
+       "I think I found",
+       "your dog.",
+       "Park bench."
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "lines": [
+    {
+     "text": "I ran all the way to the park, through the snow.",
+     "pause": 0.4,
+     "beat": {
+      "set": "park",
+      "time": "night",
+      "weather": "snow",
+      "fx": [
+       "snow"
+      ],
+      "cast": [
+       {
+        "who": "june",
+        "spot": "C",
+        "face": "sad",
+        "do": "run"
+       }
+      ],
+      "cam": "low:0"
+     }
+    },
+    {
+     "text": "Mr. Ruiz was on the bench, with Biscuit, and a bundle in his arms.",
+     "pause": 0.4,
+     "beat": {
+      "set": "park",
+      "time": "night",
+      "weather": "snow",
+      "fx": [
+       "snow"
+      ],
+      "cast": [
+       {
+        "who": "ruiz_coat",
+        "spot": "bench1",
+        "face": "soft",
+        "do": "hold",
+        "prop": "blanket"
+       },
+       {
+        "who": "biscuit",
+        "spot": "A",
+        "do": "sit"
+       }
+      ],
+      "cam": "wide"
+     }
+    },
+    {
+     "text": "Biscuit found her under the big tree. He wouldn't leave her side.",
+     "voice": "am_onyx",
+     "age": "elder",
+     "pause": 0.6,
+     "beat": {
+      "set": "park",
+      "time": "night",
+      "weather": "snow",
+      "fx": [
+       "snow"
+      ],
+      "cast": [
+       {
+        "who": "ruiz_coat",
+        "spot": "bench1",
+        "face": "soft",
+        "do": "talk",
+        "prop": "blanket"
+       },
+       {
+        "who": "june",
+        "spot": "A",
+        "face": "happycry"
+       }
+      ],
+      "cam": "close:0"
+     }
+    },
+    {
+     "text": "Pepper jumped out of the blanket, straight into my arms.",
+     "pause": 0.6,
+     "beat": {
+      "set": "park",
+      "time": "night",
+      "weather": "snow",
+      "fx": [
+       "snow"
+      ],
+      "cast": [
+       {
+        "who": "june",
+        "spot": "C",
+        "face": "happycry",
+        "do": "hold"
+       },
+       {
+        "who": "pepper",
+        "spot": "C",
+        "do": "jump"
+       }
+      ],
+      "cam": "two:0,1"
+     }
+    },
+    {
+     "text": "Then I heard voices. Half our street had come out to look for her too.",
+     "pause": 0.4,
+     "beat": {
+      "set": "park",
+      "time": "night",
+      "weather": "snow",
+      "fx": [
+       "snow"
+      ],
+      "cast": [
+       {
+        "who": "neighbor",
+        "spot": "A",
+        "face": "smile",
+        "do": "wave"
+       },
+       {
+        "who": "n2",
+        "spot": "B",
+        "face": "laugh",
+        "do": "cheer"
+       },
+       {
+        "who": "june",
+        "spot": "C",
+        "face": "happycry",
+        "do": "stand"
+       },
+       {
+        "who": "n3",
+        "spot": "D",
+        "face": "laugh",
+        "do": "jump"
+       },
+       {
+        "who": "ruiz_coat",
+        "spot": "E",
+        "face": "smile",
+        "do": "clap"
+       }
+      ],
+      "cam": "wide"
+     }
+    },
+    {
+     "text": "We saw your posters, sweetie. Nobody in this town gets left out in the cold.",
+     "voice": "af_bella",
+     "pause": 0.6,
+     "beat": {
+      "set": "park",
+      "time": "night",
+      "weather": "snow",
+      "fx": [
+       "snow"
+      ],
+      "cast": [
+       {
+        "who": "neighbor",
+        "spot": "B",
+        "face": "smile",
+        "do": "talk"
+       },
+       {
+        "who": "june",
+        "spot": "C",
+        "face": "happycry"
+       }
+      ],
+      "cam": "two:0,1"
+     }
+    },
+    {
+     "text": "Biscuit got the biggest treat in town that night. He earned it.",
+     "pause": 0.4,
+     "beat": {
+      "set": "kitchen",
+      "time": "night",
+      "cast": [
+       {
+        "who": "ruiz_coat",
+        "spot": "B",
+        "face": "laugh",
+        "do": "laugh"
+       },
+       {
+        "who": "biscuit",
+        "spot": "B",
+        "do": "happy"
+       }
+      ],
+      "cam": "two:0,1"
+     }
+    },
+    {
+     "text": "In this town, everyone has their dog home for the holidays. Now, so do I.",
+     "speed": 0.95,
+     "beat": {
+      "set": "living",
+      "time": "night",
+      "tree": true,
+      "fx": [
+       "hearts"
+      ],
+      "cast": [
+       {
+        "who": "june",
+        "spot": "couch2",
+        "face": "smile",
+        "do": "talk"
+       },
+       {
+        "who": "pepper",
+        "spot": "floor",
+        "do": "lie"
+       }
+      ],
+      "cam": "wide"
+     }
+    }
+   ]
+  }
+ ]
+}
