@@ -1,0 +1,429 @@
+{
+ "id": "s3_lilyday",
+ "title": "Lily days",
+ "label": "lily's story",
+ "narrator": "af_sky",
+ "narrator_age": "child",
+ "key": -2,
+ "hook1": "her big brother\nstopped having\ntime for her",
+ "hook2": "she slid a\ndrawing under\nhis door",
+ "caption1": "Her big brother is always too busy to play this winter break. Have you ever felt left out at home? 👇",
+ "caption2": "Tag the brother or sister who always shows up for you ❄️",
+ "theme": "little sister is lonely on winter break because her brother studies all day for nursing; her drawing under his door brings back snow-fort Saturdays",
+ "characters": {
+  "lily_coat": {
+   "base": "lily",
+   "coat": "#f0c040"
+  },
+  "jayden_coat": {
+   "base": "jayden",
+   "coat": "#3a4a6a"
+  },
+  "marcus_coat": {
+   "base": "marcus",
+   "coat": "#2f6fd0"
+  },
+  "danny_coat": {
+   "base": "danny",
+   "coat": "#8a3ab0"
+  },
+  "sophie_coat": {
+   "base": "sophie",
+   "coat": "#e07a5f"
+  },
+  "k1": {
+   "base": "kid0",
+   "coat": "#c0392b",
+   "beanie": "#f2f2f2"
+  },
+  "k2": {
+   "base": "kid2",
+   "coat": "#2a9d8f"
+  }
+ },
+ "parts": [
+  {
+   "lines": [
+    {
+     "text": "In this town, everyone has someone to play with on winter break.",
+     "pause": 0.3,
+     "beat": {
+      "set": "park",
+      "time": "day",
+      "weather": "snow",
+      "fx": [
+       "snow"
+      ],
+      "cast": [
+       {
+        "who": "k1",
+        "spot": "A",
+        "face": "laugh",
+        "do": "cheer"
+       },
+       {
+        "who": "k2",
+        "spot": "B",
+        "face": "laugh",
+        "do": "jump"
+       },
+       {
+        "who": "marcus_coat",
+        "spot": "C",
+        "face": "laugh",
+        "do": "laugh"
+       },
+       {
+        "who": "danny_coat",
+        "spot": "D",
+        "face": "smile",
+        "do": "wave"
+       }
+      ],
+      "cam": "two:0,1"
+     }
+    },
+    {
+     "text": "Except for me.",
+     "pause": 0.6,
+     "speed": 0.95,
+     "beat": {
+      "set": "living",
+      "time": "day",
+      "tree": true,
+      "cast": [
+       {
+        "who": "lily",
+        "spot": "couch1",
+        "face": "sad",
+        "do": "look_down"
+       }
+      ],
+      "cam": "close:0"
+     }
+    },
+    {
+     "text": "Every winter, my big brother Jayden built a snow fort with me.",
+     "pause": 0.4,
+     "beat": {
+      "set": "park",
+      "time": "day",
+      "weather": "snow",
+      "fx": [
+       "snow"
+      ],
+      "cast": [
+       {
+        "who": "jayden_coat",
+        "spot": "B",
+        "face": "laugh",
+        "do": "laugh"
+       },
+       {
+        "who": "lily_coat",
+        "spot": "C",
+        "face": "laugh",
+        "do": "jump"
+       }
+      ],
+      "cam": "two:0,1"
+     }
+    },
+    {
+     "text": "But now he's studying to be a nurse. He studies all day long.",
+     "pause": 0.4,
+     "beat": {
+      "set": "bedroom",
+      "time": "day",
+      "cast": [
+       {
+        "who": "jayden",
+        "spot": "bedside",
+        "face": "neutral",
+        "do": "look_down",
+        "prop": "book"
+       }
+      ],
+      "cam": "medium:0"
+     }
+    },
+    {
+     "text": "Not now, Lily. I have a big test after break.",
+     "voice": "am_michael",
+     "age": "teen",
+     "pause": 0.6,
+     "beat": {
+      "set": "bedroom",
+      "time": "day",
+      "cast": [
+       {
+        "who": "jayden",
+        "spot": "bedside",
+        "face": "talk",
+        "do": "talk",
+        "prop": "book"
+       }
+      ],
+      "cam": "medium:0"
+     }
+    },
+    {
+     "text": "So I played by myself. The house got really, really quiet.",
+     "pause": 0.5,
+     "beat": {
+      "set": "living",
+      "time": "dusk",
+      "tree": true,
+      "cast": [
+       {
+        "who": "lily",
+        "spot": "floor",
+        "face": "sad",
+        "do": "sit"
+       }
+      ],
+      "cam": "medium:0"
+     }
+    },
+    {
+     "text": "That night, I drew a picture and slid it under his door.",
+     "pause": 0.5,
+     "beat": {
+      "set": "bedroom",
+      "time": "night",
+      "cast": [
+       {
+        "who": "lily",
+        "spot": "desk",
+        "face": "soft",
+        "do": "look_down",
+        "prop": "paper"
+       }
+      ],
+      "cam": "medium:0"
+     }
+    },
+    {
+     "text": "Then I heard his door open. And footsteps stopped outside mine.",
+     "pause": 0.8,
+     "speed": 0.95,
+     "beat": {
+      "set": "bedroom",
+      "time": "night",
+      "cast": [
+       {
+        "who": "lily",
+        "spot": "bedside",
+        "face": "surprised",
+        "do": "look_up"
+       }
+      ],
+      "cam": "close:0"
+     }
+    }
+   ]
+  },
+  {
+   "lines": [
+    {
+     "text": "Jayden was standing in my doorway, holding my drawing.",
+     "pause": 0.4,
+     "beat": {
+      "set": "bedroom",
+      "time": "night",
+      "cast": [
+       {
+        "who": "jayden",
+        "spot": "A",
+        "face": "soft",
+        "do": "hold",
+        "prop": "paper"
+       }
+      ],
+      "cam": "medium:0"
+     }
+    },
+    {
+     "text": "It said, me and Jayden, snow fort. And at the bottom, I miss you.",
+     "pause": 0.7,
+     "speed": 0.95,
+     "beat": {
+      "set": "insert",
+      "kind": "drawing",
+      "text": [
+       "Me + Jayden",
+       "SNOW FORT",
+       "I miss you"
+      ]
+     }
+    },
+    {
+     "text": "Tomorrow, the books can wait. Wear your warmest coat, Lily-bug.",
+     "voice": "am_michael",
+     "age": "teen",
+     "pause": 0.6,
+     "beat": {
+      "set": "bedroom",
+      "time": "night",
+      "cast": [
+       {
+        "who": "jayden",
+        "spot": "A",
+        "face": "smile",
+        "do": "talk"
+       },
+       {
+        "who": "lily",
+        "spot": "bedside",
+        "face": "happycry"
+       }
+      ],
+      "cam": "close:0"
+     }
+    },
+    {
+     "text": "The next morning, we built the biggest snow fort in the whole park.",
+     "pause": 0.4,
+     "beat": {
+      "set": "park",
+      "time": "morning",
+      "weather": "snow",
+      "fx": [
+       "snow"
+      ],
+      "cast": [
+       {
+        "who": "jayden_coat",
+        "spot": "B",
+        "face": "laugh",
+        "do": "cheer"
+       },
+       {
+        "who": "lily_coat",
+        "spot": "C",
+        "face": "laugh",
+        "do": "jump"
+       }
+      ],
+      "cam": "wide"
+     }
+    },
+    {
+     "text": "Then Marcus showed up. Then Danny, then Sophie, then half the town.",
+     "pause": 0.4,
+     "beat": {
+      "set": "park",
+      "time": "morning",
+      "weather": "snow",
+      "fx": [
+       "snow"
+      ],
+      "cast": [
+       {
+        "who": "marcus_coat",
+        "spot": "A",
+        "face": "laugh",
+        "do": "wave"
+       },
+       {
+        "who": "danny_coat",
+        "spot": "B",
+        "face": "laugh",
+        "do": "cheer"
+       },
+       {
+        "who": "lily_coat",
+        "spot": "C",
+        "face": "laugh",
+        "do": "jump"
+       },
+       {
+        "who": "sophie_coat",
+        "spot": "D",
+        "face": "smile",
+        "do": "wave"
+       },
+       {
+        "who": "k1",
+        "spot": "E",
+        "face": "laugh",
+        "do": "cheer"
+       }
+      ],
+      "extras": 4,
+      "cam": "wide"
+     }
+    },
+    {
+     "text": "New rule. Saturdays are Lily days. No studying allowed.",
+     "voice": "am_michael",
+     "age": "teen",
+     "pause": 0.5,
+     "beat": {
+      "set": "park",
+      "time": "morning",
+      "weather": "snow",
+      "fx": [
+       "snow"
+      ],
+      "cast": [
+       {
+        "who": "jayden_coat",
+        "spot": "B",
+        "face": "laugh",
+        "do": "talk"
+       },
+       {
+        "who": "lily_coat",
+        "spot": "C",
+        "face": "laugh",
+        "do": "cheer"
+       }
+      ],
+      "cam": "two:0,1"
+     }
+    },
+    {
+     "text": "In this town, everyone has someone to play with on winter break. Now, so do I.",
+     "speed": 0.95,
+     "beat": {
+      "set": "park",
+      "time": "day",
+      "weather": "snow",
+      "fx": [
+       "snow",
+       "confetti"
+      ],
+      "cast": [
+       {
+        "who": "lily_coat",
+        "spot": "B",
+        "face": "laugh",
+        "do": "cheer"
+       },
+       {
+        "who": "jayden_coat",
+        "spot": "C",
+        "face": "laugh",
+        "do": "laugh"
+       },
+       {
+        "who": "marcus_coat",
+        "spot": "A",
+        "face": "laugh",
+        "do": "cheer"
+       },
+       {
+        "who": "sophie_coat",
+        "spot": "D",
+        "face": "laugh",
+        "do": "clap"
+       }
+      ],
+      "cam": "two:0,1"
+     }
+    }
+   ]
+  }
+ ]
+}
