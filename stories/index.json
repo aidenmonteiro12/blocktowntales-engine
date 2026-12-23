@@ -141,5 +141,16 @@
   ],
   "part1_at": "2026-12-27T12:00:00-05:00",
   "made": "2026-12-21"
+ },
+ {
+  "id": "s3_otis",
+  "title": "Mr. Otis",
+  "theme": "school custodian nobody notices watches teachers get thank-you cards; the whole school surprises him with a giant signed card in the auditorium",
+  "narrator": "bm_lewis:0.6+am_fenrir:0.4",
+  "characters": [
+   "otis"
+  ],
+  "part1_at": "2026-12-27T20:00:00-05:00",
+  "made": "2026-12-22"
  }
 ]

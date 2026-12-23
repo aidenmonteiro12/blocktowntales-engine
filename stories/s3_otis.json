@@ -1,0 +1,478 @@
+{
+ "id": "s3_otis",
+ "title": "Mr. Otis",
+ "label": "mr. otis's story",
+ "narrator": "bm_lewis:0.6+am_fenrir:0.4",
+ "narrator_age": "elder",
+ "key": 4,
+ "hook1": "nobody at school\nknows his name",
+ "hook2": "she called him\nto the auditorium",
+ "caption1": "He's kept the school warm for 22 years, and no kid knows his name. Who's the unsung hero at your school? 👇",
+ "caption2": "Tag a custodian, bus driver or cafeteria worker who deserves a thank-you 🧹",
+ "theme": "school custodian nobody notices watches teachers get thank-you cards; the whole school surprises him with a giant signed card in the auditorium",
+ "characters": {
+  "otis": {
+   "base": "adult4",
+   "shirt": "#4a6a8a",
+   "pants": "#2e3440",
+   "skin": "#8a5a3c",
+   "hair": "short",
+   "hairColor": "#c8c8c8",
+   "cap": "#2a4a7a",
+   "face": "neutral"
+  }
+ },
+ "parts": [
+  {
+   "lines": [
+    {
+     "text": "In this town, everyone gets a thank-you card before winter break.",
+     "pause": 0.3,
+     "speed": 1.0,
+     "beat": {
+      "set": "classroom",
+      "time": "day",
+      "board": [
+       "Happy Winter Break!"
+      ],
+      "extras": 8,
+      "extrasFace": "laugh",
+      "cast": [
+       {
+        "who": "harlow",
+        "spot": "front",
+        "face": "smile",
+        "do": "hold",
+        "prop": "card"
+       },
+       {
+        "who": "kid0",
+        "spot": "A",
+        "face": "laugh",
+        "do": "give",
+        "prop": "card"
+       },
+       {
+        "who": "kid3",
+        "spot": "B",
+        "face": "laugh",
+        "do": "clap"
+       }
+      ],
+      "cam": "wide"
+     }
+    },
+    {
+     "text": "Except for me.",
+     "pause": 0.6,
+     "speed": 0.95,
+     "beat": {
+      "set": "hallway",
+      "time": "day",
+      "cast": [
+       {
+        "who": "otis",
+        "spot": "A",
+        "face": "sad"
+       }
+      ],
+      "cam": "close:0"
+     }
+    },
+    {
+     "text": "I'm Mr. Otis. I've cleaned this school for twenty-two years.",
+     "pause": 0.4,
+     "beat": {
+      "set": "hallway",
+      "time": "day",
+      "cast": [
+       {
+        "who": "otis",
+        "spot": "A",
+        "face": "soft",
+        "do": "talk"
+       }
+      ],
+      "cam": "medium:0"
+     }
+    },
+    {
+     "text": "I fix the heaters before sunrise, so the classrooms are warm.",
+     "pause": 0.4,
+     "beat": {
+      "set": "school",
+      "time": "morning",
+      "weather": "snow",
+      "fx": [
+       "snow"
+      ],
+      "sign": "Blocktown Elementary",
+      "cast": [
+       {
+        "who": "otis",
+        "spot": "door",
+        "face": "soft",
+        "do": "talk"
+       }
+      ],
+      "cam": "medium:0"
+     }
+    },
+    {
+     "text": "Most kids walk right past me. I don't think they know my name.",
+     "pause": 0.5,
+     "beat": {
+      "set": "hallway",
+      "time": "day",
+      "cast": [
+       {
+        "who": "otis",
+        "spot": "C",
+        "face": "sad"
+       },
+       {
+        "who": "kid1",
+        "spot": "A",
+        "face": "laugh",
+        "do": "walk",
+        "facing": "right"
+       },
+       {
+        "who": "kid2",
+        "spot": "B",
+        "face": "smile",
+        "do": "walk",
+        "facing": "right"
+       }
+      ],
+      "cam": "medium:0"
+     }
+    },
+    {
+     "text": "Every year I sweep up the glitter from all those cards. None of them ever say Otis.",
+     "pause": 0.5,
+     "beat": {
+      "set": "classroom",
+      "time": "dusk",
+      "board": [
+       "Happy Winter Break!"
+      ],
+      "cast": [
+       {
+        "who": "otis",
+        "spot": "aisle",
+        "face": "sad",
+        "do": "look_down"
+       }
+      ],
+      "cam": "medium:0"
+     }
+    },
+    {
+     "text": "This year, on the very last day, Ms. Harlow came looking for me.",
+     "pause": 0.4,
+     "beat": {
+      "set": "hallway",
+      "time": "day",
+      "cast": [
+       {
+        "who": "otis",
+        "spot": "A",
+        "face": "surprised"
+       },
+       {
+        "who": "harlow",
+        "spot": "B",
+        "face": "neutral",
+        "do": "walk_in",
+        "facing": 0
+       }
+      ],
+      "cam": "two:0,1"
+     }
+    },
+    {
+     "text": "Mr. Otis, I need you in the auditorium. Right now.",
+     "voice": "af_sarah",
+     "pause": 0.5,
+     "beat": {
+      "set": "hallway",
+      "time": "day",
+      "cast": [
+       {
+        "who": "harlow",
+        "spot": "B",
+        "face": "neutral",
+        "do": "talk"
+       }
+      ],
+      "cam": "close:0"
+     }
+    },
+    {
+     "text": "I thought something was broken again.",
+     "pause": 0.8,
+     "speed": 0.95,
+     "beat": {
+      "set": "hallway",
+      "time": "day",
+      "cast": [
+       {
+        "who": "otis",
+        "spot": "A",
+        "face": "surprised",
+        "do": "look_up"
+       }
+      ],
+      "cam": "close:0"
+     }
+    }
+   ]
+  },
+  {
+   "lines": [
+    {
+     "text": "I opened the auditorium doors. Then all the lights came on.",
+     "pause": 0.4,
+     "beat": {
+      "set": "stage",
+      "sign": "Thank You, Mr. Otis!",
+      "crowdDo": "clap",
+      "crowdFace": "laugh",
+      "spotlight": false,
+      "cast": [
+       {
+        "who": "otis",
+        "spot": "aisle",
+        "face": "surprised"
+       }
+      ],
+      "cam": "medium:0"
+     }
+    },
+    {
+     "text": "The whole school was there. Every kid was holding up a card.",
+     "pause": 0.4,
+     "beat": {
+      "set": "stage",
+      "sign": "Thank You, Mr. Otis!",
+      "crowdDo": "clap",
+      "crowdFace": "laugh",
+      "spotlight": false,
+      "cast": [
+       {
+        "who": "lily",
+        "spot": "stage",
+        "face": "laugh",
+        "do": "cheer",
+        "prop": "card"
+       },
+       {
+        "who": "marcus",
+        "spot": "stageL",
+        "face": "laugh",
+        "do": "hold",
+        "prop": "sign",
+        "propText": "THANK YOU"
+       },
+       {
+        "who": "danny",
+        "spot": "stageR",
+        "face": "laugh",
+        "do": "cheer",
+        "prop": "card"
+       }
+      ],
+      "cam": "wide"
+     }
+    },
+    {
+     "text": "You keep our school warm every single morning. Now it's our turn!",
+     "voice": "am_puck",
+     "pause": 0.4,
+     "beat": {
+      "set": "stage",
+      "sign": "Thank You, Mr. Otis!",
+      "crowdDo": "clap",
+      "crowdFace": "laugh",
+      "spotlight": false,
+      "cast": [
+       {
+        "who": "marcus",
+        "spot": "stage",
+        "face": "laugh",
+        "do": "talk"
+       }
+      ],
+      "cam": "close:0"
+     }
+    },
+    {
+     "text": "Lily handed me the biggest card I have ever seen.",
+     "pause": 0.4,
+     "beat": {
+      "set": "stage",
+      "sign": "Thank You, Mr. Otis!",
+      "crowdDo": "clap",
+      "crowdFace": "laugh",
+      "spotlight": false,
+      "cast": [
+       {
+        "who": "lily",
+        "spot": "stage",
+        "face": "smile",
+        "do": "give",
+        "prop": "card"
+       },
+       {
+        "who": "otis",
+        "spot": "stage",
+        "face": "surprised"
+       }
+      ],
+      "cam": "two:0,1"
+     }
+    },
+    {
+     "text": "Inside, every kid in the school had signed their name.",
+     "pause": 0.6,
+     "speed": 0.95,
+     "beat": {
+      "set": "insert",
+      "kind": "letter",
+      "text": [
+       "Dear Mr. Otis,",
+       "Thank you for",
+       "the warm rooms",
+       "and my lost mitten!",
+       "Love, everyone"
+      ]
+     }
+    },
+    {
+     "text": "Thank you for everything nobody sees, Otis.",
+     "voice": "af_sarah",
+     "pause": 0.4,
+     "beat": {
+      "set": "stage",
+      "sign": "Thank You, Mr. Otis!",
+      "crowdDo": "clap",
+      "crowdFace": "laugh",
+      "spotlight": false,
+      "cast": [
+       {
+        "who": "harlow",
+        "spot": "stageL",
+        "face": "smile",
+        "do": "talk"
+       }
+      ],
+      "cam": "close:0"
+     }
+    },
+    {
+     "text": "I didn't know what to say. So I just held that card, and I cried.",
+     "pause": 0.6,
+     "beat": {
+      "set": "stage",
+      "sign": "Thank You, Mr. Otis!",
+      "crowdDo": "clap",
+      "crowdFace": "laugh",
+      "spotlight": false,
+      "cast": [
+       {
+        "who": "otis",
+        "spot": "stage",
+        "face": "happycry",
+        "do": "hold",
+        "prop": "card"
+       }
+      ],
+      "cam": "close:0"
+     }
+    },
+    {
+     "text": "Then the whole room started chanting my name.",
+     "pause": 0.4,
+     "beat": {
+      "set": "stage",
+      "sign": "Thank You, Mr. Otis!",
+      "crowdDo": "cheer",
+      "crowdFace": "laugh",
+      "spotlight": false,
+      "cast": [
+       {
+        "who": "otis",
+        "spot": "stage",
+        "face": "laugh",
+        "do": "laugh",
+        "prop": "card"
+       },
+       {
+        "who": "danny",
+        "spot": "stageR",
+        "face": "laugh",
+        "do": "cheer"
+       },
+       {
+        "who": "lily",
+        "spot": "stageL",
+        "face": "laugh",
+        "do": "jump"
+       }
+      ],
+      "cam": "wide"
+     }
+    },
+    {
+     "text": "In this town, everyone gets a thank-you card before winter break. Now, so do I.",
+     "pause": 0.4,
+     "speed": 0.95,
+     "beat": {
+      "set": "stage",
+      "sign": "Thank You, Mr. Otis!",
+      "crowdDo": "clap",
+      "crowdFace": "laugh",
+      "spotlight": false,
+      "fx": [
+       "confetti"
+      ],
+      "cast": [
+       {
+        "who": "otis",
+        "spot": "stage",
+        "face": "laugh",
+        "do": "cheer"
+       },
+       {
+        "who": "harlow",
+        "spot": "stageL",
+        "face": "smile",
+        "do": "clap"
+       },
+       {
+        "who": "lily",
+        "spot": "stageL",
+        "face": "laugh",
+        "do": "cheer"
+       },
+       {
+        "who": "marcus",
+        "spot": "stageR",
+        "face": "laugh",
+        "do": "cheer"
+       },
+       {
+        "who": "danny",
+        "spot": "stageR",
+        "face": "laugh",
+        "do": "clap"
+       }
+      ],
+      "cam": "two:0,1"
+     }
+    }
+   ]
+  }
+ ]
+}

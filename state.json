@@ -1,30 +1,6 @@
 {
- "last_slot": "2026-12-27T17:00:00-05:00",
+ "last_slot": "2026-12-28T12:00:00-05:00",
  "ready": [
-  {
-   "story": "s3_gus",
-   "part": 2,
-   "asset": "6b2754643bc763acbf47e70f",
-   "dueAt": "2026-12-25T17:00:00-05:00",
-   "caption": "Tag someone who's always there for you 🎁 #inthistown #sadstory #storytime #blocktown",
-   "seconds": 32.1
-  },
-  {
-   "story": "s3_coat",
-   "part": 1,
-   "asset": "6b28a43d543423896f2198cf",
-   "dueAt": "2026-12-25T20:00:00-05:00",
-   "caption": "He tells everyone he just runs hot. Why do you think he has no coat? 👇 Part 2 tomorrow at noon on my page 👉 #inthistown #sadstory #storytime #blocktown",
-   "seconds": 27.5
-  },
-  {
-   "story": "s3_coat",
-   "part": 2,
-   "asset": "6b28a43dbe1551a467d4dab3",
-   "dueAt": "2026-12-26T12:00:00-05:00",
-   "caption": "Tag a friend who notices the little things 🧥 #inthistown #sadstory #storytime #blocktown",
-   "seconds": 31.0
-  },
   {
    "story": "s3_lilyday",
    "part": 1,
@@ -56,6 +32,22 @@
    "dueAt": "2026-12-27T17:00:00-05:00",
    "caption": "Tag a neighbor who would search for your dog 🐶 #inthistown #sadstory #storytime #blocktown",
    "seconds": 33.3
+  },
+  {
+   "story": "s3_otis",
+   "part": 1,
+   "asset": "6b2b497702337ed9cf1707eb",
+   "dueAt": "2026-12-27T20:00:00-05:00",
+   "caption": "He's kept the school warm for 22 years, and no kid knows his name. Who's the unsung hero at your school? 👇 Part 2 tomorrow at noon on my page 👉 #inthistown #sadstory #storytime #blocktown",
+   "seconds": 37.9
+  },
+  {
+   "story": "s3_otis",
+   "part": 2,
+   "asset": "6b2b4977084b6bffa11dc73b",
+   "dueAt": "2026-12-28T12:00:00-05:00",
+   "caption": "Tag a custodian, bus driver or cafeteria worker who deserves a thank-you 🧹 #inthistown #sadstory #storytime #blocktown",
+   "seconds": 34.1
   }
  ],
  "posted": [
@@ -170,6 +162,33 @@
    "caption": "He keeps the corner store open every Christmas, all alone. Have you ever worked on a holiday? 👇 Part 2 at 5 PM on my page 👉 #inthistown #sadstory #storytime #blocktown",
    "seconds": 33.6,
    "post": "6b29f357b3b57be55d1740dc"
+  },
+  {
+   "story": "s3_gus",
+   "part": 2,
+   "asset": "6b2754643bc763acbf47e70f",
+   "dueAt": "2026-12-25T17:00:00-05:00",
+   "caption": "Tag someone who's always there for you 🎁 #inthistown #sadstory #storytime #blocktown",
+   "seconds": 32.1,
+   "post": "6b2b44ce26d3a0dbe5621daa"
+  },
+  {
+   "story": "s3_coat",
+   "part": 1,
+   "asset": "6b28a43d543423896f2198cf",
+   "dueAt": "2026-12-25T20:00:00-05:00",
+   "caption": "He tells everyone he just runs hot. Why do you think he has no coat? 👇 Part 2 tomorrow at noon on my page 👉 #inthistown #sadstory #storytime #blocktown",
+   "seconds": 27.5,
+   "post": "6b2b44d426d3a0dbe5621dbe"
+  },
+  {
+   "story": "s3_coat",
+   "part": 2,
+   "asset": "6b28a43dbe1551a467d4dab3",
+   "dueAt": "2026-12-26T12:00:00-05:00",
+   "caption": "Tag a friend who notices the little things 🧥 #inthistown #sadstory #storytime #blocktown",
+   "seconds": 31.0,
+   "post": "6b2b44d5c966e5f43c05a001"
   }
  ],
  "runs": [
