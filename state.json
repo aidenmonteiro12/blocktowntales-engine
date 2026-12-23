@@ -1,5 +1,5 @@
 {
- "last_slot": "2026-12-28T12:00:00-05:00",
+ "last_slot": "2026-12-28T20:00:00-05:00",
  "ready": [
   {
    "story": "s3_lilyday",
@@ -48,6 +48,22 @@
    "dueAt": "2026-12-28T12:00:00-05:00",
    "caption": "Tag a custodian, bus driver or cafeteria worker who deserves a thank-you 🧹 #inthistown #sadstory #storytime #blocktown",
    "seconds": 34.1
+  },
+  {
+   "story": "s3_snow",
+   "part": 1,
+   "asset": "6b2b4baaf2d93bcd6901f13c",
+   "dueAt": "2026-12-28T17:00:00-05:00",
+   "caption": "He moved from a town where it never snows, and spent his first snow day alone. Do you remember your first snow? 👇 Part 2 at 8 PM on my page 👉 #inthistown #sadstory #storytime #blocktown",
+   "seconds": 31.4
+  },
+  {
+   "story": "s3_snow",
+   "part": 2,
+   "asset": "6b2b4bab39293001c1635b1a",
+   "dueAt": "2026-12-28T20:00:00-05:00",
+   "caption": "Tag the friend who pulled you outside ❄️ #inthistown #sadstory #storytime #blocktown",
+   "seconds": 30.2
   }
  ],
  "posted": [

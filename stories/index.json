@@ -152,5 +152,21 @@
   ],
   "part1_at": "2026-12-27T20:00:00-05:00",
   "made": "2026-12-22"
+ },
+ {
+  "id": "s3_snow",
+  "title": "Danny's first snow",
+  "theme": "new kid from a warm town spends his first snow day alone at the window; Marcus and Lily throw snowballs at his window and pull him outside",
+  "narrator": "am_liam",
+  "characters": [
+   "danny_w",
+   "marcus_w",
+   "lily_w",
+   "k1",
+   "k2",
+   "dmom"
+  ],
+  "part1_at": "2026-12-28T17:00:00-05:00",
+  "made": "2026-12-22"
  }
 ]
