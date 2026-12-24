@@ -168,5 +168,24 @@
   ],
   "part1_at": "2026-12-28T17:00:00-05:00",
   "made": "2026-12-22"
+ },
+ {
+  "id": "s3_penny",
+  "title": "Mrs. Penny's countdown",
+  "theme": "retired choir teacher can't walk to the town square for the New Year's countdown; the choir and town bring the countdown and her favorite song to her front steps",
+  "narrator": "bf_emma:0.6+af_aoede:0.4",
+  "characters": [
+   "penny",
+   "penny_c",
+   "sophie_c",
+   "marcus_c",
+   "lily_c",
+   "harlow_c",
+   "ruiz_coat",
+   "k1",
+   "k2"
+  ],
+  "part1_at": "2026-12-29T12:00:00-05:00",
+  "made": "2026-12-23"
  }
 ]

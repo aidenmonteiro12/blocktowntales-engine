@@ -1,0 +1,501 @@
+{
+ "id": "s3_penny",
+ "title": "Mrs. Penny's countdown",
+ "label": "mrs. penny's story",
+ "narrator": "bf_emma:0.6+af_aoede:0.4",
+ "narrator_age": "elder",
+ "key": 6,
+ "hook1": "she led the choir\nfor 40 years.\nnot this one",
+ "hook2": "footsteps on\nher porch at\nmidnight",
+ "caption1": "She led the town's New Year's choir for 40 years, but this year she can't make it down the icy hill. Who do you count down with? 👇",
+ "caption2": "Tag someone you'd bring the party to 🎉",
+ "theme": "retired choir teacher can't walk to the town square for the New Year's countdown; the choir and town bring the countdown and her favorite song to her front steps",
+ "characters": {
+  "penny": {
+   "base": "adult2",
+   "shirt": "#8e3b5e",
+   "pants": "#3a3440",
+   "skin": "#f0c8a0",
+   "hair": "bun",
+   "hairColor": "#c4c4c8",
+   "glasses": true,
+   "face": "soft"
+  },
+  "penny_c": {
+   "base": "adult2",
+   "shirt": "#8e3b5e",
+   "pants": "#3a3440",
+   "skin": "#f0c8a0",
+   "hair": "bun",
+   "hairColor": "#c4c4c8",
+   "glasses": true,
+   "coat": "#b5485f",
+   "face": "soft"
+  },
+  "sophie_c": {
+   "base": "sophie",
+   "coat": "#3a8fc0"
+  },
+  "marcus_c": {
+   "base": "marcus",
+   "coat": "#2f6fd0"
+  },
+  "lily_c": {
+   "base": "lily",
+   "coat": "#f0c040"
+  },
+  "harlow_c": {
+   "base": "harlow",
+   "coat": "#6a5a8a"
+  },
+  "ruiz_coat": {
+   "base": "ruiz",
+   "coat": "#5a4a3a"
+  },
+  "k1": {
+   "base": "kid0",
+   "coat": "#c0392b",
+   "beanie": "#f2f2f2"
+  },
+  "k2": {
+   "base": "kid2",
+   "coat": "#2a9d8f"
+  }
+ },
+ "parts": [
+  {
+   "lines": [
+    {
+     "text": "In this town, everyone counts down to the new year together.",
+     "pause": 0.3,
+     "speed": 1.0,
+     "beat": {
+      "set": "street",
+      "time": "night",
+      "weather": "snow",
+      "fx": [
+       "snow"
+      ],
+      "cast": [
+       {
+        "who": "marcus_c",
+        "spot": "A",
+        "face": "laugh",
+        "do": "jump"
+       },
+       {
+        "who": "sophie_c",
+        "spot": "B",
+        "face": "laugh",
+        "do": "clap"
+       },
+       {
+        "who": "lily_c",
+        "spot": "C",
+        "face": "laugh",
+        "do": "jump"
+       }
+      ],
+      "cam": "wide",
+      "extras": 6,
+      "extrasFace": "laugh"
+     }
+    },
+    {
+     "text": "Except for me.",
+     "pause": 0.6,
+     "speed": 0.95,
+     "beat": {
+      "set": "living",
+      "time": "night",
+      "cast": [
+       {
+        "who": "penny",
+        "spot": "couch1",
+        "face": "sad",
+        "do": "look_down"
+       }
+      ],
+      "cam": "close:0"
+     }
+    },
+    {
+     "text": "For forty years, I led the town choir at midnight, right in the square.",
+     "pause": 0.4,
+     "beat": {
+      "set": "living",
+      "time": "night",
+      "photo": "Town Choir",
+      "cast": [
+       {
+        "who": "penny",
+        "spot": "couch1",
+        "face": "soft",
+        "do": "talk"
+       }
+      ],
+      "cam": "medium:0"
+     }
+    },
+    {
+     "text": "But this winter, my knees can't make it down that icy hill.",
+     "pause": 0.5,
+     "beat": {
+      "set": "living",
+      "time": "night",
+      "cast": [
+       {
+        "who": "penny",
+        "spot": "A",
+        "face": "sad",
+        "do": "talk"
+       }
+      ],
+      "cam": "close:0"
+     }
+    },
+    {
+     "text": "So I made a cup of tea and told myself, someone else will lead the song.",
+     "pause": 0.5,
+     "beat": {
+      "set": "kitchen",
+      "time": "night",
+      "cast": [
+       {
+        "who": "penny",
+        "spot": "table1",
+        "face": "sad"
+       }
+      ],
+      "cam": "close:0"
+     }
+    },
+    {
+     "text": "Far away, I could hear them warming up without me.",
+     "pause": 0.5,
+     "beat": {
+      "set": "street",
+      "time": "night",
+      "weather": "snow",
+      "fx": [
+       "snow",
+       "notes"
+      ],
+      "cast": [
+       {
+        "who": "sophie_c",
+        "spot": "B",
+        "face": "sing",
+        "do": "sing"
+       },
+       {
+        "who": "harlow_c",
+        "spot": "C",
+        "face": "smile",
+        "do": "sing"
+       },
+       {
+        "who": "k2",
+        "spot": "A",
+        "face": "smile",
+        "do": "sing"
+       }
+      ],
+      "cam": "wide",
+      "extras": 6,
+      "extrasFace": "smile"
+     }
+    },
+    {
+     "text": "I turned off the lamp and got ready for bed.",
+     "pause": 0.5,
+     "speed": 0.95,
+     "beat": {
+      "set": "bedroom",
+      "time": "night",
+      "cast": [
+       {
+        "who": "penny",
+        "spot": "bedside",
+        "face": "sad",
+        "do": "look_down"
+       }
+      ],
+      "cam": "medium:0"
+     }
+    },
+    {
+     "text": "Then, at ten minutes to midnight, I heard footsteps on my porch.",
+     "pause": 0.5,
+     "beat": {
+      "set": "bedroom",
+      "time": "night",
+      "cast": [
+       {
+        "who": "penny",
+        "spot": "bedside",
+        "face": "surprised",
+        "do": "look_up"
+       }
+      ],
+      "cam": "close:0"
+     }
+    },
+    {
+     "text": "Lots of footsteps.",
+     "pause": 0.8,
+     "speed": 0.95,
+     "beat": {
+      "set": "bedroom",
+      "time": "night",
+      "cast": [
+       {
+        "who": "penny",
+        "spot": "bedside",
+        "face": "surprised"
+       }
+      ],
+      "cam": "medium:0"
+     }
+    }
+   ]
+  },
+  {
+   "lines": [
+    {
+     "text": "I opened the door, and there was my whole choir, standing in the snow.",
+     "pause": 0.4,
+     "beat": {
+      "set": "street",
+      "time": "night",
+      "weather": "snow",
+      "fx": [
+       "snow"
+      ],
+      "cast": [
+       {
+        "who": "sophie_c",
+        "spot": "B",
+        "face": "smile",
+        "do": "stand"
+       },
+       {
+        "who": "lily_c",
+        "spot": "A",
+        "face": "laugh",
+        "do": "jump"
+       },
+       {
+        "who": "ruiz_coat",
+        "spot": "C",
+        "face": "smile",
+        "do": "stand"
+       }
+      ],
+      "cam": "wide",
+      "extras": 6,
+      "extrasFace": "smile"
+     }
+    },
+    {
+     "text": "Mrs. Penny, you taught us every song. We can't sing without you.",
+     "voice": "af_jessica",
+     "age": "child",
+     "pause": 0.4,
+     "beat": {
+      "set": "street",
+      "time": "night",
+      "weather": "snow",
+      "fx": [
+       "snow"
+      ],
+      "cast": [
+       {
+        "who": "sophie_c",
+        "spot": "B",
+        "face": "talk",
+        "do": "talk"
+       }
+      ],
+      "cam": "close:0"
+     }
+    },
+    {
+     "text": "If she can't get to the square, we bring the square to her!",
+     "voice": "am_onyx",
+     "age": "elder",
+     "pause": 0.4,
+     "beat": {
+      "set": "street",
+      "time": "night",
+      "weather": "snow",
+      "fx": [
+       "snow"
+      ],
+      "cast": [
+       {
+        "who": "ruiz_coat",
+        "spot": "C",
+        "face": "laugh",
+        "do": "talk"
+       }
+      ],
+      "cam": "close:0"
+     }
+    },
+    {
+     "text": "They sang my favorite song, right there on my front steps.",
+     "pause": 0.4,
+     "beat": {
+      "set": "street",
+      "time": "night",
+      "weather": "snow",
+      "fx": [
+       "notes"
+      ],
+      "cast": [
+       {
+        "who": "sophie_c",
+        "spot": "B",
+        "face": "sing",
+        "do": "sing"
+       },
+       {
+        "who": "penny_c",
+        "spot": "B",
+        "face": "happycry",
+        "do": "stand"
+       }
+      ],
+      "cam": "two:0,1"
+     }
+    },
+    {
+     "text": "And for the first time all winter, I sang too.",
+     "pause": 0.5,
+     "beat": {
+      "set": "street",
+      "time": "night",
+      "weather": "snow",
+      "fx": [
+       "snow",
+       "notes"
+      ],
+      "cast": [
+       {
+        "who": "penny_c",
+        "spot": "A",
+        "face": "sing",
+        "do": "sing"
+       }
+      ],
+      "cam": "close:0"
+     }
+    },
+    {
+     "text": "The whole street counted down with me. Three, two, one!",
+     "pause": 0.4,
+     "beat": {
+      "set": "street",
+      "time": "night",
+      "weather": "snow",
+      "fx": [
+       "snow"
+      ],
+      "cast": [
+       {
+        "who": "penny_c",
+        "spot": "B",
+        "face": "laugh",
+        "do": "jump"
+       },
+       {
+        "who": "marcus_c",
+        "spot": "A",
+        "face": "laugh",
+        "do": "clap"
+       },
+       {
+        "who": "lily_c",
+        "spot": "C",
+        "face": "laugh",
+        "do": "jump"
+       }
+      ],
+      "cam": "wide",
+      "extras": 6,
+      "extrasFace": "laugh"
+     }
+    },
+    {
+     "text": "Happy New Year, Mrs. Penny!",
+     "voice": "af_sky",
+     "age": "child",
+     "pause": 0.4,
+     "beat": {
+      "set": "street",
+      "time": "night",
+      "weather": "snow",
+      "fx": [
+       "snow",
+       "hearts"
+      ],
+      "cast": [
+       {
+        "who": "lily_c",
+        "spot": "A",
+        "face": "laugh",
+        "do": "talk"
+       },
+       {
+        "who": "penny_c",
+        "spot": "B",
+        "face": "happycry",
+        "do": "stand"
+       }
+      ],
+      "cam": "two:0,1"
+     }
+    },
+    {
+     "text": "In this town, everyone counts down to the new year together. Now, so do I.",
+     "pause": 0.4,
+     "speed": 0.95,
+     "beat": {
+      "set": "street",
+      "time": "night",
+      "weather": "snow",
+      "fx": [
+       "snow",
+       "confetti",
+       "stars"
+      ],
+      "cast": [
+       {
+        "who": "penny_c",
+        "spot": "B",
+        "face": "laugh",
+        "do": "jump"
+       },
+       {
+        "who": "sophie_c",
+        "spot": "A",
+        "face": "laugh",
+        "do": "clap"
+       },
+       {
+        "who": "ruiz_coat",
+        "spot": "C",
+        "face": "laugh",
+        "do": "clap"
+       }
+      ],
+      "cam": "wide",
+      "extras": 6,
+      "extrasFace": "laugh"
+     }
+    }
+   ]
+  }
+ ]
+}
