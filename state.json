@@ -2,30 +2,6 @@
  "last_slot": "2026-12-29T17:00:00-05:00",
  "ready": [
   {
-   "story": "s3_pepper",
-   "part": 2,
-   "asset": "6b29fada622f07c97f56005a",
-   "dueAt": "2026-12-27T17:00:00-05:00",
-   "caption": "Tag a neighbor who would search for your dog 🐶 #inthistown #sadstory #storytime #blocktown",
-   "seconds": 33.3
-  },
-  {
-   "story": "s3_otis",
-   "part": 1,
-   "asset": "6b2b497702337ed9cf1707eb",
-   "dueAt": "2026-12-27T20:00:00-05:00",
-   "caption": "He's kept the school warm for 22 years, and no kid knows his name. Who's the unsung hero at your school? 👇 Part 2 tomorrow at noon on my page 👉 #inthistown #sadstory #storytime #blocktown",
-   "seconds": 37.9
-  },
-  {
-   "story": "s3_otis",
-   "part": 2,
-   "asset": "6b2b4977084b6bffa11dc73b",
-   "dueAt": "2026-12-28T12:00:00-05:00",
-   "caption": "Tag a custodian, bus driver or cafeteria worker who deserves a thank-you 🧹 #inthistown #sadstory #storytime #blocktown",
-   "seconds": 34.1
-  },
-  {
    "story": "s3_snow",
    "part": 1,
    "asset": "6b2b4baaf2d93bcd6901f13c",
@@ -224,6 +200,33 @@
    "caption": "Her dog ran off in a snowstorm and didn't come home. Have you ever lost a pet? 👇 Part 2 at 5 PM on my page 👉 #inthistown #sadstory #storytime #blocktown",
    "seconds": 28.2,
    "post": "6b2c9662f3f624c49fb6cecb"
+  },
+  {
+   "story": "s3_pepper",
+   "part": 2,
+   "asset": "6b29fada622f07c97f56005a",
+   "dueAt": "2026-12-27T17:00:00-05:00",
+   "caption": "Tag a neighbor who would search for your dog 🐶 #inthistown #sadstory #storytime #blocktown",
+   "seconds": 33.3,
+   "post": "6b2de7cf9150bd720a17e918"
+  },
+  {
+   "story": "s3_otis",
+   "part": 1,
+   "asset": "6b2b497702337ed9cf1707eb",
+   "dueAt": "2026-12-27T20:00:00-05:00",
+   "caption": "He's kept the school warm for 22 years, and no kid knows his name. Who's the unsung hero at your school? 👇 Part 2 tomorrow at noon on my page 👉 #inthistown #sadstory #storytime #blocktown",
+   "seconds": 37.9,
+   "post": "6b2de7d420526577bb300e3f"
+  },
+  {
+   "story": "s3_otis",
+   "part": 2,
+   "asset": "6b2b4977084b6bffa11dc73b",
+   "dueAt": "2026-12-28T12:00:00-05:00",
+   "caption": "Tag a custodian, bus driver or cafeteria worker who deserves a thank-you 🧹 #inthistown #sadstory #storytime #blocktown",
+   "seconds": 34.1,
+   "post": "6b2de7d91444d0e1aa23617a"
   }
  ],
  "runs": [
