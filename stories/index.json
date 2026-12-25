@@ -187,5 +187,22 @@
   ],
   "part1_at": "2026-12-29T12:00:00-05:00",
   "made": "2026-12-23"
+ },
+ {
+  "id": "s3_eli",
+  "title": "Eli's cocoa stand",
+  "theme": "boy runs a hot cocoa stand in the snow to buy his overworked mom a thank-you cake; nobody stops until Mr. Ruiz and Biscuit bring the whole street",
+  "narrator": "bm_fable:0.55+am_echo:0.45",
+  "characters": [
+   "eli",
+   "elimom",
+   "walker1",
+   "walker2",
+   "jayden_coat",
+   "lily_coat",
+   "marcus_coat"
+  ],
+  "part1_at": "2026-12-29T20:00:00-05:00",
+  "made": "2026-12-24"
  }
 ]

@@ -1,0 +1,586 @@
+{
+ "id": "s3_eli",
+ "title": "Eli's cocoa stand",
+ "label": "eli's story",
+ "narrator": "bm_fable:0.55+am_echo:0.45",
+ "narrator_age": "child",
+ "key": -2,
+ "hook1": "nobody stopped\nat his cocoa\nstand",
+ "hook2": "the crossing\nguard walked\naway",
+ "caption1": "He sold hot cocoa in the snow to buy his mom a surprise, but nobody stopped. Would you have bought a cup? 👇",
+ "caption2": "Tag a mom who works too hard ☕",
+ "theme": "boy runs a hot cocoa stand in the snow to buy his overworked mom a thank-you cake; nobody stops until Mr. Ruiz and Biscuit bring the whole street",
+ "characters": {
+  "eli": {
+   "base": "kid3",
+   "shirt": "#e0a020",
+   "pants": "#2f3a55",
+   "skin": "#b8835a",
+   "hair": "short",
+   "hairColor": "#1e140c",
+   "small": false,
+   "coat": "#2e6fb5",
+   "beanie": "#d94f3a",
+   "face": "neutral"
+  },
+  "elimom": {
+   "base": "adult2",
+   "shirt": "#7fb7a8",
+   "pants": "#333340",
+   "skin": "#b8835a",
+   "hair": "bun",
+   "hairColor": "#1e140c",
+   "face": "neutral"
+  },
+  "walker1": {
+   "base": "adult1",
+   "coat": "#5a4a3a"
+  },
+  "walker2": {
+   "base": "adult4",
+   "coat": "#8e3b5a"
+  },
+  "jayden_coat": {
+   "base": "jayden",
+   "coat": "#3a5a40"
+  },
+  "lily_coat": {
+   "base": "lily",
+   "coat": "#e07aa8"
+  },
+  "marcus_coat": {
+   "base": "marcus",
+   "coat": "#c0392b"
+  }
+ },
+ "parts": [
+  {
+   "lines": [
+    {
+     "text": "In this town, everyone hurries inside when it snows.",
+     "pause": 0.3,
+     "beat": {
+      "set": "street",
+      "time": "day",
+      "weather": "snow",
+      "fx": [
+       "snow"
+      ],
+      "cast": [
+       {
+        "who": "walker1",
+        "spot": "C",
+        "face": "smile",
+        "do": "walk"
+       },
+       {
+        "who": "walker2",
+        "spot": "C",
+        "face": "laugh",
+        "do": "walk"
+       }
+      ],
+      "extras": 8,
+      "cam": "wide"
+     }
+    },
+    {
+     "text": "Except for me.",
+     "pause": 0.6,
+     "speed": 0.95,
+     "beat": {
+      "set": "street",
+      "time": "day",
+      "weather": "snow",
+      "fx": [
+       "snow"
+      ],
+      "cast": [
+       {
+        "who": "eli",
+        "spot": "C",
+        "face": "sad",
+        "do": "shiver"
+       }
+      ],
+      "cam": "close:0"
+     }
+    },
+    {
+     "text": "I set up a hot cocoa stand on the corner. Fifty cents a cup.",
+     "pause": 0.4,
+     "beat": {
+      "set": "street",
+      "time": "day",
+      "weather": "snow",
+      "fx": [
+       "snow"
+      ],
+      "cast": [
+       {
+        "who": "eli",
+        "spot": "C",
+        "face": "soft",
+        "do": "hold",
+        "prop": "sign",
+        "propText": "COCOA 50¢"
+       }
+      ],
+      "cam": "medium:0"
+     }
+    },
+    {
+     "text": "My mom works double shifts at the diner. She hasn't had a day off all month.",
+     "pause": 0.5,
+     "beat": {
+      "set": "kitchen",
+      "time": "night",
+      "cast": [
+       {
+        "who": "elimom",
+        "spot": "table1",
+        "face": "sleep",
+        "do": "sleep"
+       }
+      ],
+      "cam": "medium:0",
+      "fx": [
+       "zzz"
+      ]
+     }
+    },
+    {
+     "text": "I wanted to buy her a real cake from the bakery. Just to say thank you.",
+     "pause": 0.5,
+     "beat": {
+      "set": "insert",
+      "kind": "note",
+      "text": [
+       "Mom's cake fund",
+       "Goal: $12",
+       "So far: $0"
+      ]
+     }
+    },
+    {
+     "text": "But people just hurried past. Nobody even looked.",
+     "pause": 0.5,
+     "beat": {
+      "set": "street",
+      "time": "dusk",
+      "weather": "snow",
+      "fx": [
+       "snow"
+      ],
+      "cast": [
+       {
+        "who": "eli",
+        "spot": "C",
+        "face": "sad",
+        "do": "hold",
+        "prop": "sign",
+        "propText": "COCOA 50¢"
+       },
+       {
+        "who": "walker1",
+        "spot": "B",
+        "face": "neutral",
+        "do": "walk",
+        "facing": "left"
+       },
+       {
+        "who": "walker2",
+        "spot": "D",
+        "face": "neutral",
+        "do": "walk",
+        "facing": "right"
+       }
+      ],
+      "cam": "wide"
+     }
+    },
+    {
+     "text": "By dark, my jar had a dollar fifty in it. My cocoa was going cold.",
+     "pause": 0.6,
+     "speed": 0.95,
+     "beat": {
+      "set": "street",
+      "time": "night",
+      "weather": "snow",
+      "fx": [
+       "snow"
+      ],
+      "cast": [
+       {
+        "who": "eli",
+        "spot": "C",
+        "face": "cry",
+        "do": "hold",
+        "prop": "jar",
+        "headX": 0.2
+       }
+      ],
+      "cam": "close:0"
+     }
+    },
+    {
+     "text": "Then the crossing guard stopped and read my sign.",
+     "pause": 0.4,
+     "beat": {
+      "set": "street",
+      "time": "night",
+      "weather": "snow",
+      "fx": [
+       "snow"
+      ],
+      "cast": [
+       {
+        "who": "ruiz_vest",
+        "spot": "B",
+        "face": "neutral",
+        "do": "stand"
+       },
+       {
+        "who": "eli",
+        "spot": "C",
+        "face": "surprised",
+        "do": "hold",
+        "prop": "sign",
+        "propText": "COCOA 50¢"
+       }
+      ],
+      "cam": "two:0,1"
+     }
+    },
+    {
+     "text": "He didn't buy a cup. He just turned around and walked away, fast.",
+     "pause": 0.8,
+     "speed": 0.95,
+     "beat": {
+      "set": "street",
+      "time": "night",
+      "weather": "snow",
+      "fx": [
+       "snow"
+      ],
+      "cast": [
+       {
+        "who": "eli",
+        "spot": "C",
+        "face": "sad",
+        "do": "look_down"
+       },
+       {
+        "who": "ruiz_vest",
+        "spot": "D",
+        "face": "neutral",
+        "do": "walk",
+        "facing": "right"
+       }
+      ],
+      "cam": "two:0,1"
+     }
+    }
+   ]
+  },
+  {
+   "lines": [
+    {
+     "text": "I started packing up. Then I heard barking down the street.",
+     "pause": 0.4,
+     "beat": {
+      "set": "street",
+      "time": "night",
+      "weather": "snow",
+      "fx": [
+       "snow"
+      ],
+      "cast": [
+       {
+        "who": "eli",
+        "spot": "C",
+        "face": "surprised",
+        "do": "look_up",
+        "facing": "right"
+       }
+      ],
+      "cam": "medium:0"
+     }
+    },
+    {
+     "text": "Biscuit came running, and Mr. Ruiz was right behind him.",
+     "pause": 0.4,
+     "beat": {
+      "set": "street",
+      "time": "night",
+      "weather": "snow",
+      "fx": [
+       "snow"
+      ],
+      "cast": [
+       {
+        "who": "ruiz_vest",
+        "spot": "C",
+        "face": "smile",
+        "do": "wave"
+       },
+       {
+        "who": "biscuit",
+        "spot": "C",
+        "do": "run"
+       }
+      ],
+      "cam": "two:0,1"
+     }
+    },
+    {
+     "text": "Eli! I told a few people about the best cocoa in town.",
+     "voice": "am_onyx",
+     "age": "elder",
+     "pause": 0.5,
+     "beat": {
+      "set": "street",
+      "time": "night",
+      "weather": "snow",
+      "fx": [
+       "snow"
+      ],
+      "cast": [
+       {
+        "who": "ruiz_vest",
+        "spot": "B",
+        "face": "talk",
+        "do": "talk"
+       },
+       {
+        "who": "eli",
+        "spot": "C",
+        "face": "surprised"
+       }
+      ],
+      "cam": "two:0,1"
+     }
+    },
+    {
+     "text": "Behind him, there was a line all the way down the block.",
+     "pause": 0.5,
+     "beat": {
+      "set": "street",
+      "time": "night",
+      "weather": "snow",
+      "fx": [
+       "snow"
+      ],
+      "cast": [
+       {
+        "who": "jayden_coat",
+        "spot": "B",
+        "face": "smile",
+        "do": "wave"
+       },
+       {
+        "who": "lily_coat",
+        "spot": "C",
+        "face": "laugh",
+        "do": "jump"
+       },
+       {
+        "who": "marcus_coat",
+        "spot": "C",
+        "face": "laugh",
+        "do": "cheer"
+       },
+       {
+        "who": "walker2",
+        "spot": "D",
+        "face": "smile",
+        "do": "wave"
+       }
+      ],
+      "extras": 6,
+      "extrasFace": "smile",
+      "cam": "wide"
+     }
+    },
+    {
+     "text": "Two cups, please! Actually, make it four. Keep the change!",
+     "voice": "am_puck",
+     "age": "child",
+     "pause": 0.4,
+     "beat": {
+      "set": "street",
+      "time": "night",
+      "weather": "snow",
+      "fx": [
+       "snow"
+      ],
+      "cast": [
+       {
+        "who": "marcus_coat",
+        "spot": "C",
+        "face": "talk",
+        "do": "talk",
+        "facing": 1
+       },
+       {
+        "who": "eli",
+        "spot": "C",
+        "face": "laugh",
+        "facing": 0
+       }
+      ],
+      "cam": "two:0,1"
+     }
+    },
+    {
+     "text": "By the time the snow stopped, my jar was full to the top.",
+     "pause": 0.6,
+     "beat": {
+      "set": "street",
+      "time": "night",
+      "fx": [
+       "stars"
+      ],
+      "cast": [
+       {
+        "who": "eli",
+        "spot": "C",
+        "face": "happycry",
+        "do": "hold",
+        "prop": "jar"
+       }
+      ],
+      "cam": "close:0"
+     }
+    },
+    {
+     "text": "The next morning, Mom came home from her night shift.",
+     "pause": 0.4,
+     "beat": {
+      "set": "kitchen",
+      "time": "morning",
+      "cast": [
+       {
+        "who": "elimom",
+        "spot": "B",
+        "face": "surprised",
+        "do": "walk_in"
+       }
+      ],
+      "props": [
+       {
+        "kind": "cake",
+        "at": "table"
+       }
+      ],
+      "cam": "medium:0"
+     }
+    },
+    {
+     "text": "Eli... you did all this for me?",
+     "voice": "af_bella",
+     "pause": 0.6,
+     "beat": {
+      "set": "kitchen",
+      "time": "morning",
+      "cast": [
+       {
+        "who": "elimom",
+        "spot": "B",
+        "face": "happycry",
+        "do": "talk"
+       }
+      ],
+      "props": [
+       {
+        "kind": "cake",
+        "at": "table"
+       }
+      ],
+      "cam": "close:0"
+     }
+    },
+    {
+     "text": "Thank you, Mom. For everything.",
+     "pause": 0.7,
+     "beat": {
+      "set": "kitchen",
+      "time": "morning",
+      "fx": [
+       "hearts"
+      ],
+      "cast": [
+       {
+        "who": "elimom",
+        "spot": "B",
+        "face": "happycry",
+        "do": "hug",
+        "with": 1
+       },
+       {
+        "who": "eli",
+        "spot": "B",
+        "face": "happycry",
+        "do": "hug",
+        "with": 0
+       }
+      ],
+      "props": [
+       {
+        "kind": "cake",
+        "at": "table"
+       }
+      ],
+      "cam": "two:0,1"
+     }
+    },
+    {
+     "text": "In this town, everyone hurries inside when it snows. Except the night they all came out for me.",
+     "speed": 0.95,
+     "beat": {
+      "set": "street",
+      "time": "night",
+      "weather": "snow",
+      "fx": [
+       "snow"
+      ],
+      "cast": [
+       {
+        "who": "eli",
+        "spot": "C",
+        "face": "laugh",
+        "do": "cheer"
+       },
+       {
+        "who": "ruiz_vest",
+        "spot": "B",
+        "face": "smile",
+        "do": "clap"
+       },
+       {
+        "who": "biscuit",
+        "spot": "B",
+        "do": "happy"
+       },
+       {
+        "who": "lily_coat",
+        "spot": "D",
+        "face": "laugh",
+        "do": "cheer"
+       },
+       {
+        "who": "marcus_coat",
+        "spot": "D",
+        "face": "laugh",
+        "do": "clap"
+       }
+      ],
+      "extras": 5,
+      "extrasFace": "smile",
+      "cam": "wide"
+     }
+    }
+   ]
+  }
+ ]
+}

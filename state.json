@@ -1,5 +1,5 @@
 {
- "last_slot": "2026-12-29T17:00:00-05:00",
+ "last_slot": "2026-12-30T12:00:00-05:00",
  "ready": [
   {
    "story": "s3_snow",
@@ -32,6 +32,22 @@
    "dueAt": "2026-12-29T17:00:00-05:00",
    "caption": "Tag someone you'd bring the party to 🎉 #inthistown #sadstory #storytime #blocktown",
    "seconds": 27.3
+  },
+  {
+   "story": "s3_eli",
+   "part": 1,
+   "asset": "6b2dec48ba3fcb910bbb587c",
+   "dueAt": "2026-12-29T20:00:00-05:00",
+   "caption": "He sold hot cocoa in the snow to buy his mom a surprise, but nobody stopped. Would you have bought a cup? 👇 Part 2 tomorrow at noon on my page 👉 #inthistown #sadstory #storytime #blocktown",
+   "seconds": 37.3
+  },
+  {
+   "story": "s3_eli",
+   "part": 2,
+   "asset": "6b2dec497a06cb8c397f678e",
+   "dueAt": "2026-12-30T12:00:00-05:00",
+   "caption": "Tag a mom who works too hard ☕ #inthistown #sadstory #storytime #blocktown",
+   "seconds": 36.8
   }
  ],
  "posted": [
