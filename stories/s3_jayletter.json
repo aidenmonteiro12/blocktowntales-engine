@@ -1,0 +1,469 @@
+{
+ "id": "s3_jayletter",
+ "title": "Jayden's letter",
+ "label": "jayden's story",
+ "narrator": "am_michael",
+ "narrator_age": "teen",
+ "key": 5,
+ "hook1": "everyone got\ntheir letter\nexcept him",
+ "hook2": "thin letters\nusually mean\nno",
+ "caption1": "Everyone got their college letter before New Year's except him. Have you ever waited on news this big? 👇",
+ "caption2": "Tag the person who'd open the scary letter for you 💌",
+ "theme": "Jayden waits on his one nursing-school application while all his friends get letters; on the last day of the year a thin envelope comes and Lily opens it for him: he's in",
+ "characters": {
+  "jayden_coat": {
+   "base": "jayden",
+   "coat": "#3a5a40"
+  },
+  "marcus_coat": {
+   "base": "marcus",
+   "coat": "#c0392b"
+  },
+  "sophie_coat": {
+   "base": "sophie",
+   "coat": "#5a7ac0"
+  },
+  "k1": {
+   "base": "kid0",
+   "coat": "#8a3ab0",
+   "beanie": "#f2f2f2"
+  },
+  "k2": {
+   "base": "kid3",
+   "coat": "#e0a020"
+  }
+ },
+ "parts": [
+  {
+   "lines": [
+    {
+     "text": "In this town, everyone got their college letter before New Year's.",
+     "pause": 0.3,
+     "beat": {
+      "set": "school",
+      "time": "day",
+      "cast": [
+       {
+        "who": "k1",
+        "spot": "B",
+        "face": "laugh",
+        "do": "cheer",
+        "prop": "letter"
+       },
+       {
+        "who": "k2",
+        "spot": "C",
+        "face": "laugh",
+        "do": "jump",
+        "prop": "letter"
+       }
+      ],
+      "cam": "wide",
+      "extras": 8,
+      "extrasFace": "smile",
+      "weather": "snow",
+      "fx": [
+       "snow"
+      ]
+     }
+    },
+    {
+     "text": "Except for me.",
+     "pause": 0.6,
+     "speed": 0.95,
+     "beat": {
+      "set": "school",
+      "time": "day",
+      "cast": [
+       {
+        "who": "jayden_coat",
+        "spot": "C",
+        "face": "sad",
+        "do": "look_down"
+       }
+      ],
+      "cam": "close:0",
+      "weather": "snow",
+      "fx": [
+       "snow"
+      ]
+     }
+    },
+    {
+     "text": "I applied to one nursing program. Just one. The one right here in town.",
+     "pause": 0.4,
+     "beat": {
+      "set": "hospital_hall",
+      "time": "day",
+      "cast": [
+       {
+        "who": "jayden_coat",
+        "spot": "A",
+        "face": "soft",
+        "do": "look_up"
+       }
+      ],
+      "cam": "medium:0"
+     }
+    },
+    {
+     "text": "Ever since Mom was in the hospital, I knew what I wanted to be.",
+     "pause": 0.5,
+     "beat": {
+      "set": "hospital",
+      "time": "day",
+      "cast": [
+       {
+        "who": "mom",
+        "spot": "bed",
+        "face": "soft"
+       },
+       {
+        "who": "jayden",
+        "spot": "bedside",
+        "face": "soft"
+       }
+      ],
+      "cam": "two:0,1"
+     }
+    },
+    {
+     "text": "Marcus got into his school. Sophie got in too.",
+     "pause": 0.4,
+     "beat": {
+      "set": "school",
+      "time": "day",
+      "cast": [
+       {
+        "who": "marcus_coat",
+        "spot": "B",
+        "face": "laugh",
+        "do": "cheer",
+        "prop": "letter"
+       },
+       {
+        "who": "sophie_coat",
+        "spot": "C",
+        "face": "smile",
+        "do": "hold",
+        "prop": "letter"
+       }
+      ],
+      "cam": "two:0,1",
+      "weather": "snow",
+      "fx": [
+       "snow"
+      ]
+     }
+    },
+    {
+     "text": "Every day I checked the mail. Every day, nothing.",
+     "pause": 0.5,
+     "beat": {
+      "set": "street",
+      "time": "day",
+      "cast": [
+       {
+        "who": "jayden_coat",
+        "spot": "C",
+        "face": "sad",
+        "do": "sad_walk"
+       }
+      ],
+      "cam": "medium:0",
+      "weather": "snow",
+      "fx": [
+       "snow"
+      ]
+     }
+    },
+    {
+     "text": "Lily hid a good luck note under my pillow.",
+     "pause": 0.5,
+     "beat": {
+      "set": "insert",
+      "kind": "note",
+      "text": [
+       "Jayden will be",
+       "the BEST nurse",
+       "EVER!!",
+       "love, Lily"
+      ]
+     }
+    },
+    {
+     "text": "On the last day of the year, a letter finally came.",
+     "pause": 0.4,
+     "beat": {
+      "set": "living",
+      "time": "day",
+      "cast": [
+       {
+        "who": "jayden",
+        "spot": "A",
+        "face": "surprised",
+        "do": "hold",
+        "prop": "letter"
+       }
+      ],
+      "cam": "medium:0",
+      "tree": true
+     }
+    },
+    {
+     "text": "It was thin. Really thin. And thin letters usually mean no.",
+     "pause": 0.8,
+     "speed": 0.95,
+     "beat": {
+      "set": "living",
+      "time": "day",
+      "cast": [
+       {
+        "who": "jayden",
+        "spot": "A",
+        "face": "sad",
+        "do": "hold",
+        "prop": "letter",
+        "headX": 0.2
+       }
+      ],
+      "cam": "close:0",
+      "tree": true
+     }
+    }
+   ]
+  },
+  {
+   "lines": [
+    {
+     "text": "I couldn't open it. My hands wouldn't stop shaking.",
+     "pause": 0.4,
+     "beat": {
+      "set": "living",
+      "time": "day",
+      "cast": [
+       {
+        "who": "jayden",
+        "spot": "couch1",
+        "face": "sad",
+        "do": "hold",
+        "prop": "letter"
+       }
+      ],
+      "cam": "close:0",
+      "tree": true
+     }
+    },
+    {
+     "text": "Then Lily climbed onto the couch next to me.",
+     "pause": 0.4,
+     "beat": {
+      "set": "living",
+      "time": "day",
+      "cast": [
+       {
+        "who": "jayden",
+        "spot": "couch1",
+        "face": "sad"
+       },
+       {
+        "who": "lily",
+        "spot": "couch2",
+        "face": "soft"
+       }
+      ],
+      "cam": "two:0,1",
+      "tree": true
+     }
+    },
+    {
+     "text": "I'll open it. You close your eyes.",
+     "voice": "af_sky",
+     "age": "child",
+     "pause": 0.5,
+     "beat": {
+      "set": "living",
+      "time": "day",
+      "cast": [
+       {
+        "who": "lily",
+        "spot": "couch2",
+        "face": "talk",
+        "do": "talk",
+        "prop": "letter"
+       }
+      ],
+      "cam": "close:0",
+      "tree": true
+     }
+    },
+    {
+     "text": "She read it slowly, sounding out every word.",
+     "pause": 0.4,
+     "beat": {
+      "set": "living",
+      "time": "day",
+      "cast": [
+       {
+        "who": "jayden",
+        "spot": "couch1",
+        "face": "sleep"
+       },
+       {
+        "who": "lily",
+        "spot": "couch2",
+        "face": "neutral",
+        "do": "hold",
+        "prop": "letter"
+       }
+      ],
+      "cam": "two:0,1",
+      "tree": true
+     }
+    },
+    {
+     "text": "Dear Jayden... we are happy to welcome you!",
+     "voice": "af_sky",
+     "age": "child",
+     "pause": 0.6,
+     "beat": {
+      "set": "living",
+      "time": "day",
+      "cast": [
+       {
+        "who": "lily",
+        "spot": "couch2",
+        "face": "laugh",
+        "do": "talk",
+        "prop": "letter"
+       }
+      ],
+      "cam": "close:0",
+      "tree": true
+     }
+    },
+    {
+     "text": "Mom came running in from the kitchen.",
+     "pause": 0.3,
+     "beat": {
+      "set": "living",
+      "time": "day",
+      "cast": [
+       {
+        "who": "mom",
+        "spot": "C",
+        "face": "surprised",
+        "do": "run"
+       }
+      ],
+      "cam": "medium:0",
+      "tree": true
+     }
+    },
+    {
+     "text": "My boy is going to be a nurse!",
+     "voice": "af_heart",
+     "pause": 0.5,
+     "beat": {
+      "set": "living",
+      "time": "day",
+      "cast": [
+       {
+        "who": "mom",
+        "spot": "C",
+        "face": "happycry",
+        "do": "talk"
+       },
+       {
+        "who": "jayden",
+        "spot": "C",
+        "face": "happycry"
+       }
+      ],
+      "cam": "two:0,1",
+      "tree": true
+     }
+    },
+    {
+     "text": "Then the doorbell rang. It was Nurse Rosa. She wrote my recommendation.",
+     "pause": 0.5,
+     "beat": {
+      "set": "living",
+      "time": "day",
+      "cast": [
+       {
+        "who": "rosa",
+        "spot": "door",
+        "face": "smile",
+        "do": "wave"
+       }
+      ],
+      "cam": "medium:0",
+      "tree": true
+     }
+    },
+    {
+     "text": "At midnight, we all counted down together. Lily yelled the loudest.",
+     "pause": 0.6,
+     "beat": {
+      "set": "living",
+      "time": "night",
+      "cast": [
+       {
+        "who": "jayden",
+        "spot": "C",
+        "face": "laugh",
+        "do": "cheer"
+       },
+       {
+        "who": "lily",
+        "spot": "C",
+        "face": "laugh",
+        "do": "jump"
+       },
+       {
+        "who": "mom",
+        "spot": "B",
+        "face": "laugh",
+        "do": "clap"
+       },
+       {
+        "who": "rosa",
+        "spot": "B",
+        "face": "smile",
+        "do": "clap"
+       }
+      ],
+      "cam": "wide",
+      "tree": true,
+      "fx": [
+       "confetti"
+      ]
+     }
+    },
+    {
+     "text": "In this town, everyone got their letter. Now, so did I.",
+     "speed": 0.95,
+     "beat": {
+      "set": "living",
+      "time": "night",
+      "cast": [
+       {
+        "who": "jayden",
+        "spot": "C",
+        "face": "laugh",
+        "do": "hold",
+        "prop": "letter"
+       }
+      ],
+      "cam": "low:0",
+      "tree": true,
+      "fx": [
+       "confetti"
+      ]
+     }
+    }
+   ]
+  }
+ ]
+}

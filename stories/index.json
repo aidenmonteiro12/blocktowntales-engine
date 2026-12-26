@@ -204,5 +204,19 @@
   ],
   "part1_at": "2026-12-29T20:00:00-05:00",
   "made": "2026-12-24"
+ },
+ {
+  "id": "s3_hector",
+  "title": "Hector's bedtime story",
+  "theme": "dad who never learned to read makes up bedtime stories from the pictures; his little daughter finds out and teaches him, and he reads aloud at Family Reading Night",
+  "narrator": "am_eric:0.55+bm_george:0.45",
+  "characters": [
+   "hector",
+   "lucia",
+   "otherdad",
+   "otherkid"
+  ],
+  "part1_at": "2026-12-30T17:00:00-05:00",
+  "made": "2026-12-25"
  }
 ]

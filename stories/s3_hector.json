@@ -1,0 +1,456 @@
+{
+ "id": "s3_hector",
+ "title": "Hector's bedtime story",
+ "label": "hector's story",
+ "narrator": "am_eric:0.55+bm_george:0.45",
+ "narrator_age": "adult",
+ "key": 2,
+ "hook1": "he's been faking\nthe bedtime\nstory for years",
+ "hook2": "she knew his\nsecret",
+ "caption1": "He never learned to read, so he made up every bedtime story from the pictures. Did someone ever teach you something big? 👇",
+ "caption2": "Tag someone who never gave up on you 📖",
+ "theme": "dad who never learned to read makes up bedtime stories from the pictures; his little daughter finds out and teaches him, and he reads aloud at Family Reading Night",
+ "characters": {
+  "hector": {
+   "base": "adult1",
+   "shirt": "#4a6f8f",
+   "pants": "#3a3a48",
+   "skin": "#c68e62",
+   "hair": "short",
+   "hairColor": "#1e140c",
+   "face": "neutral"
+  },
+  "lucia": {
+   "base": "kid4",
+   "shirt": "#f2a03a",
+   "pants": "#5a3a6a",
+   "skin": "#c68e62",
+   "hair": "long",
+   "hairColor": "#1e140c",
+   "small": true,
+   "dress": true,
+   "face": "smile"
+  },
+  "otherdad": {
+   "base": "adult3",
+   "shirt": "#7a9a5a"
+  },
+  "otherkid": {
+   "base": "kid1",
+   "shirt": "#6a8ad0",
+   "small": true
+  }
+ },
+ "parts": [
+  {
+   "lines": [
+    {
+     "text": "In this town, every dad reads a bedtime story.",
+     "pause": 0.3,
+     "beat": {
+      "set": "bedroom",
+      "time": "night",
+      "cast": [
+       {
+        "who": "otherkid",
+        "spot": "bed",
+        "face": "laugh"
+       },
+       {
+        "who": "otherdad",
+        "spot": "A",
+        "face": "smile",
+        "do": "talk",
+        "prop": "book"
+       }
+      ],
+      "cam": "medium:1"
+     }
+    },
+    {
+     "text": "Except for me.",
+     "pause": 0.6,
+     "speed": 0.95,
+     "beat": {
+      "set": "kitchen",
+      "time": "night",
+      "cast": [
+       {
+        "who": "hector",
+        "spot": "table1",
+        "face": "sad",
+        "do": "look_down"
+       }
+      ],
+      "cam": "close:0"
+     }
+    },
+    {
+     "text": "I never learned to read. Not really. I left school at twelve to work.",
+     "pause": 0.5,
+     "beat": {
+      "set": "kitchen",
+      "time": "night",
+      "cast": [
+       {
+        "who": "hector",
+        "spot": "table1",
+        "face": "sad",
+        "do": "hold",
+        "prop": "paper"
+       }
+      ],
+      "cam": "medium:0"
+     }
+    },
+    {
+     "text": "So every night, I make up the story from the pictures.",
+     "pause": 0.4,
+     "beat": {
+      "set": "bedroom",
+      "time": "night",
+      "cast": [
+       {
+        "who": "lucia",
+        "spot": "bed",
+        "face": "smile"
+       },
+       {
+        "who": "hector",
+        "spot": "bedside",
+        "face": "soft",
+        "do": "talk",
+        "prop": "book"
+       }
+      ],
+      "cam": "two:0,1"
+     }
+    },
+    {
+     "text": "Lucia never knew. She just laughed at all the funny parts.",
+     "pause": 0.5,
+     "beat": {
+      "set": "bedroom",
+      "time": "night",
+      "cast": [
+       {
+        "who": "lucia",
+        "spot": "bed",
+        "face": "laugh",
+        "do": "laugh"
+       }
+      ],
+      "cam": "close:0"
+     }
+    },
+    {
+     "text": "Then her teacher sent a note home.",
+     "pause": 0.5,
+     "beat": {
+      "set": "insert",
+      "kind": "note",
+      "text": [
+       "Reading Week!",
+       "Read along with",
+       "a grown-up",
+       "every night :)",
+       "- Ms. Harlow"
+      ]
+     }
+    },
+    {
+     "text": "That night, Lucia wanted to read along with me.",
+     "pause": 0.4,
+     "beat": {
+      "set": "bedroom",
+      "time": "night",
+      "cast": [
+       {
+        "who": "lucia",
+        "spot": "bed",
+        "face": "smile"
+       },
+       {
+        "who": "hector",
+        "spot": "bedside",
+        "face": "neutral",
+        "do": "hold",
+        "prop": "book"
+       }
+      ],
+      "cam": "two:0,1"
+     }
+    },
+    {
+     "text": "Daddy... that's not what it says.",
+     "voice": "af_alloy",
+     "age": "child",
+     "pause": 0.7,
+     "beat": {
+      "set": "bedroom",
+      "time": "night",
+      "cast": [
+       {
+        "who": "lucia",
+        "spot": "bed",
+        "face": "surprised",
+        "do": "talk"
+       }
+      ],
+      "cam": "close:0"
+     }
+    },
+    {
+     "text": "My face went hot. I closed the book and told her it was late.",
+     "pause": 0.8,
+     "speed": 0.95,
+     "beat": {
+      "set": "bedroom",
+      "time": "night",
+      "cast": [
+       {
+        "who": "hector",
+        "spot": "bedside",
+        "face": "sad",
+        "do": "look_down",
+        "prop": "book",
+        "headX": 0.3
+       }
+      ],
+      "cam": "close:0"
+     }
+    }
+   ]
+  },
+  {
+   "lines": [
+    {
+     "text": "I sat alone in the kitchen, sure she'd be ashamed of me.",
+     "pause": 0.5,
+     "speed": 0.95,
+     "beat": {
+      "set": "kitchen",
+      "time": "night",
+      "cast": [
+       {
+        "who": "hector",
+        "spot": "table1",
+        "face": "cry",
+        "do": "look_down"
+       }
+      ],
+      "cam": "medium:0"
+     }
+    },
+    {
+     "text": "Then I heard little footsteps. She was holding the book.",
+     "pause": 0.4,
+     "beat": {
+      "set": "kitchen",
+      "time": "night",
+      "cast": [
+       {
+        "who": "lucia",
+        "spot": "C",
+        "face": "soft",
+        "do": "hold",
+        "prop": "book"
+       },
+       {
+        "who": "hector",
+        "spot": "table1",
+        "face": "surprised"
+       }
+      ],
+      "cam": "medium:0"
+     }
+    },
+    {
+     "text": "Daddy, can I teach you? Ms. Harlow says anybody can learn.",
+     "voice": "af_alloy",
+     "age": "child",
+     "pause": 0.6,
+     "beat": {
+      "set": "kitchen",
+      "time": "night",
+      "cast": [
+       {
+        "who": "lucia",
+        "spot": "B",
+        "face": "talk",
+        "do": "talk",
+        "prop": "book"
+       }
+      ],
+      "cam": "close:0"
+     }
+    },
+    {
+     "text": "So every night, she taught me. One letter, one word at a time.",
+     "pause": 0.4,
+     "beat": {
+      "set": "bedroom",
+      "time": "night",
+      "cast": [
+       {
+        "who": "lucia",
+        "spot": "bed",
+        "face": "talk",
+        "do": "point"
+       },
+       {
+        "who": "hector",
+        "spot": "bedside",
+        "face": "smile",
+        "do": "hold",
+        "prop": "book"
+       }
+      ],
+      "cam": "two:0,1"
+     }
+    },
+    {
+     "text": "Some nights I wanted to quit. She never let me.",
+     "pause": 0.4,
+     "beat": {
+      "set": "kitchen",
+      "time": "night",
+      "cast": [
+       {
+        "who": "hector",
+        "spot": "table1",
+        "face": "talksad",
+        "do": "hold",
+        "prop": "paper"
+       },
+       {
+        "who": "lucia",
+        "spot": "table2",
+        "face": "laugh",
+        "do": "cheer"
+       }
+      ],
+      "cam": "two:0,1"
+     }
+    },
+    {
+     "text": "One morning, I left a note in her lunchbox. I wrote it all by myself.",
+     "pause": 0.6,
+     "beat": {
+      "set": "insert",
+      "kind": "note",
+      "text": [
+       "Lucia,",
+       "thank you for",
+       "teaching me.",
+       "I love you.",
+       "- Dad"
+      ]
+     }
+    },
+    {
+     "text": "At Family Reading Night, Ms. Harlow called my name.",
+     "pause": 0.4,
+     "beat": {
+      "set": "stage",
+      "time": "night",
+      "cast": [
+       {
+        "who": "hector",
+        "spot": "stage",
+        "face": "neutral",
+        "do": "hold",
+        "prop": "book"
+       },
+       {
+        "who": "harlow",
+        "spot": "stageL",
+        "face": "smile",
+        "do": "clap"
+       }
+      ],
+      "cam": "two:0,1",
+      "sign": "Reading Night",
+      "crowdFace": "smile"
+     }
+    },
+    {
+     "text": "My hands shook. Then I saw Lucia in the front row, reading along.",
+     "pause": 0.4,
+     "beat": {
+      "set": "stage",
+      "time": "night",
+      "sign": "Reading Night",
+      "crowdFace": "smile",
+      "cast": [
+       {
+        "who": "lucia",
+        "spot": "aisle",
+        "face": "laugh",
+        "do": "cheer",
+        "facing": "back"
+       }
+      ],
+      "cam": "close:0"
+     }
+    },
+    {
+     "text": "I read every single word. And the whole room clapped.",
+     "pause": 0.6,
+     "beat": {
+      "set": "stage",
+      "time": "night",
+      "cast": [
+       {
+        "who": "hector",
+        "spot": "stage",
+        "face": "happycry",
+        "do": "talk",
+        "prop": "book"
+       },
+       {
+        "who": "harlow",
+        "spot": "stageL",
+        "face": "laugh",
+        "do": "clap"
+       }
+      ],
+      "cam": "wide",
+      "crowdDo": "clap",
+      "crowdFace": "laugh",
+      "fx": [
+       "confetti"
+      ],
+      "sign": "Reading Night"
+     }
+    },
+    {
+     "text": "In this town, every dad reads a bedtime story. Now, so do I.",
+     "speed": 0.95,
+     "beat": {
+      "set": "bedroom",
+      "time": "night",
+      "cast": [
+       {
+        "who": "lucia",
+        "spot": "bed",
+        "face": "laugh"
+       },
+       {
+        "who": "hector",
+        "spot": "bedside",
+        "face": "laugh",
+        "do": "talk",
+        "prop": "book"
+       }
+      ],
+      "cam": "two:0,1",
+      "fx": [
+       "hearts"
+      ]
+     }
+    }
+   ]
+  }
+ ]
+}
