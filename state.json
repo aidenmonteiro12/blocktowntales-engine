@@ -1,5 +1,5 @@
 {
- "last_slot": "2026-12-30T20:00:00-05:00",
+ "last_slot": "2026-12-31T17:00:00-05:00",
  "ready": [
   {
    "story": "s3_penny",
@@ -40,6 +40,22 @@
    "dueAt": "2026-12-30T20:00:00-05:00",
    "caption": "Tag someone who never gave up on you 📖 #inthistown #sadstory #storytime #blocktown",
    "seconds": 41.0
+  },
+  {
+   "story": "s3_jayletter",
+   "part": 1,
+   "asset": "6b2f401cc070b81a60d38610",
+   "dueAt": "2026-12-31T12:00:00-05:00",
+   "caption": "Everyone got their college letter before New Year's except him. Have you ever waited on news this big? 👇 Part 2 at 5 PM on my page 👉 #inthistown #sadstory #storytime #blocktown",
+   "seconds": 36.2
+  },
+  {
+   "story": "s3_jayletter",
+   "part": 2,
+   "asset": "6b2f401c1d8c8e1d2d319f44",
+   "dueAt": "2026-12-31T17:00:00-05:00",
+   "caption": "Tag the person who'd open the scary letter for you 💌 #inthistown #sadstory #storytime #blocktown",
+   "seconds": 35.0
   }
  ],
  "posted": [
