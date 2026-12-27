@@ -1,5 +1,5 @@
 {
- "last_slot": "2027-01-01T12:00:00-05:00",
+ "last_slot": "2027-01-01T20:00:00-05:00",
  "ready": [
   {
    "story": "s3_hector",
@@ -48,6 +48,22 @@
    "dueAt": "2027-01-01T12:00:00-05:00",
    "caption": "Tag the people who made you feel like family 📸 #inthistown #sadstory #storytime #blocktown",
    "seconds": 31.6
+  },
+  {
+   "story": "s3_ruizgrand",
+   "part": 1,
+   "asset": "6b30916e90bc6698535733a3",
+   "dueAt": "2027-01-01T17:00:00-05:00",
+   "caption": "Mr. Ruiz walks every kid across the street, but on Grandparents Day nobody came for him. Who's your grandparent figure? 👇 Part 2 at 8 PM on my page 👉 #inthistown #sadstory #storytime #blocktown",
+   "seconds": 32.9
+  },
+  {
+   "story": "s3_ruizgrand",
+   "part": 2,
+   "asset": "6b30916e90bc6698535733a4",
+   "dueAt": "2027-01-01T20:00:00-05:00",
+   "caption": "Tag a grandparent, or someone who feels like one 💛 #inthistown #sadstory #storytime #blocktown",
+   "seconds": 33.3
   }
  ],
  "posted": [

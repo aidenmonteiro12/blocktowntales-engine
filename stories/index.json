@@ -247,5 +247,20 @@
   ],
   "part1_at": "2026-12-31T20:00:00-05:00",
   "made": "2026-12-26"
+ },
+ {
+  "id": "s3_ruizgrand",
+  "title": "Grandpa Ruiz",
+  "theme": "Mr. Ruiz, the crossing guard with no grandkids, watches Grandparents Day from the corner; a girl whose grandparents live far away asks him to be her grandpa and shows the class her drawing of him",
+  "narrator": "am_onyx",
+  "characters": [
+   "rae",
+   "gma",
+   "gpa",
+   "kidA",
+   "kidB"
+  ],
+  "part1_at": "2027-01-01T17:00:00-05:00",
+  "made": "2026-12-26"
  }
 ]
