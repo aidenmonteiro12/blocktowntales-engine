@@ -1,0 +1,527 @@
+{
+ "id": "s3_ruizgrand",
+ "title": "Grandpa Ruiz",
+ "label": "mr. ruiz's story",
+ "narrator": "am_onyx",
+ "narrator_age": "elder",
+ "key": 4,
+ "hook1": "he walks every\nkid to school\nbut has no one",
+ "hook2": "then she grabbed\nhis hand",
+ "caption1": "Mr. Ruiz walks every kid across the street, but on Grandparents Day nobody came for him. Who's your grandparent figure? 👇",
+ "caption2": "Tag a grandparent, or someone who feels like one 💛",
+ "theme": "Mr. Ruiz, the crossing guard with no grandkids, watches Grandparents Day from the corner; a girl whose grandparents live far away asks him to be her grandpa and shows the class her drawing of him",
+ "characters": {
+  "rae": {
+   "base": "kid3",
+   "shirt": "#8a5ad0",
+   "pants": "#34343f",
+   "skin": "#d9a77e",
+   "hair": "pigtails",
+   "hairColor": "#2a1a10",
+   "small": true,
+   "face": "neutral"
+  },
+  "gma": {
+   "base": "adult2",
+   "shirt": "#c07a9a",
+   "skin": "#eec49c",
+   "hair": "bun",
+   "hairColor": "#d8d8d8"
+  },
+  "gpa": {
+   "base": "adult3",
+   "shirt": "#7a6a4a",
+   "skin": "#b8835a",
+   "hair": "short",
+   "hairColor": "#cfcfcf"
+  },
+  "kidA": {
+   "base": "kid1",
+   "shirt": "#e07040",
+   "small": true
+  },
+  "kidB": {
+   "base": "kid5",
+   "shirt": "#40a0a0",
+   "small": true
+  }
+ },
+ "parts": [
+  {
+   "lines": [
+    {
+     "text": "In this town, everyone has grandkids.",
+     "pause": 0.3,
+     "beat": {
+      "set": "school",
+      "time": "morning",
+      "cast": [
+       {
+        "who": "gma",
+        "spot": "A",
+        "face": "laugh",
+        "do": "handhold",
+        "with": 1
+       },
+       {
+        "who": "kidA",
+        "spot": "A",
+        "face": "laugh"
+       },
+       {
+        "who": "gpa",
+        "spot": "B",
+        "face": "smile",
+        "do": "handhold",
+        "with": 3
+       },
+       {
+        "who": "kidB",
+        "spot": "B",
+        "face": "laugh",
+        "do": "cheer"
+       }
+      ],
+      "cam": "wide",
+      "sign": "Grandparents Day",
+      "extras": 4,
+      "weather": "snow"
+     }
+    },
+    {
+     "text": "Except for me.",
+     "pause": 0.6,
+     "speed": 0.95,
+     "beat": {
+      "set": "street",
+      "time": "morning",
+      "cast": [
+       {
+        "who": "ruiz_vest",
+        "spot": "A",
+        "face": "sad",
+        "do": "stand"
+       }
+      ],
+      "cam": "close:0",
+      "weather": "snow"
+     }
+    },
+    {
+     "text": "I've walked the kids across this street every morning for a year now.",
+     "pause": 0.4,
+     "beat": {
+      "set": "street",
+      "time": "morning",
+      "cast": [
+       {
+        "who": "ruiz_vest",
+        "spot": "road",
+        "face": "smile",
+        "do": "hold",
+        "prop": "sign",
+        "propText": "STOP"
+       },
+       {
+        "who": "kidA",
+        "spot": "B",
+        "face": "smile",
+        "do": "walk"
+       }
+      ],
+      "cam": "wide",
+      "weather": "snow"
+     }
+    },
+    {
+     "text": "Today was Grandparents Day. Every kid walked in holding someone's hand.",
+     "pause": 0.4,
+     "beat": {
+      "set": "school",
+      "time": "morning",
+      "cast": [
+       {
+        "who": "gma",
+        "spot": "A",
+        "face": "smile",
+        "do": "handhold",
+        "with": 1
+       },
+       {
+        "who": "kidA",
+        "spot": "A",
+        "face": "laugh"
+       },
+       {
+        "who": "gpa",
+        "spot": "B",
+        "face": "laugh",
+        "do": "handhold",
+        "with": 3
+       },
+       {
+        "who": "kidB",
+        "spot": "B",
+        "face": "smile"
+       }
+      ],
+      "cam": "two:0,1",
+      "sign": "Grandparents Day",
+      "extras": 3,
+      "weather": "snow"
+     }
+    },
+    {
+     "text": "Biscuit and I just watched from the corner.",
+     "pause": 0.5,
+     "beat": {
+      "set": "street",
+      "time": "morning",
+      "cast": [
+       {
+        "who": "ruiz_vest",
+        "spot": "A",
+        "face": "soft",
+        "do": "stand"
+       },
+       {
+        "who": "biscuit",
+        "spot": "B",
+        "face": "neutral",
+        "do": "sit"
+       }
+      ],
+      "cam": "two:0,1",
+      "weather": "snow"
+     }
+    },
+    {
+     "text": "I never had kids of my own. So, no grandkids either.",
+     "pause": 0.6,
+     "speed": 0.95,
+     "beat": {
+      "set": "street",
+      "time": "morning",
+      "cast": [
+       {
+        "who": "ruiz_vest",
+        "spot": "A",
+        "face": "sad",
+        "do": "look_down",
+        "headX": 0.3
+       }
+      ],
+      "cam": "close:0",
+      "weather": "snow"
+     }
+    },
+    {
+     "text": "Then I saw one little girl standing all alone by the door.",
+     "pause": 0.4,
+     "beat": {
+      "set": "school",
+      "time": "morning",
+      "cast": [
+       {
+        "who": "rae",
+        "spot": "door",
+        "face": "sad",
+        "do": "stand",
+        "prop": "backpack"
+       }
+      ],
+      "cam": "medium:0",
+      "sign": "Grandparents Day",
+      "weather": "snow"
+     }
+    },
+    {
+     "text": "Rae. She always says thank you when I walk her across.",
+     "pause": 0.5,
+     "beat": {
+      "set": "school",
+      "time": "morning",
+      "cast": [
+       {
+        "who": "rae",
+        "spot": "door",
+        "face": "sad",
+        "do": "look_down",
+        "prop": "backpack"
+       }
+      ],
+      "cam": "close:0",
+      "sign": "Grandparents Day",
+      "weather": "snow"
+     }
+    },
+    {
+     "text": "Then she marched right over to me... and grabbed my hand.",
+     "pause": 0.8,
+     "beat": {
+      "set": "street",
+      "time": "morning",
+      "cast": [
+       {
+        "who": "rae",
+        "spot": "A",
+        "face": "neutral",
+        "do": "handhold",
+        "with": 1,
+        "prop": "backpack"
+       },
+       {
+        "who": "ruiz_vest",
+        "spot": "A",
+        "face": "surprised"
+       }
+      ],
+      "cam": "two:0,1",
+      "weather": "snow"
+     }
+    }
+   ]
+  },
+  {
+   "lines": [
+    {
+     "text": "Mr. Ruiz, my grandma and grandpa live really, really far away.",
+     "voice": "af_river",
+     "age": "child",
+     "pause": 0.4,
+     "beat": {
+      "set": "street",
+      "time": "morning",
+      "cast": [
+       {
+        "who": "rae",
+        "spot": "A",
+        "face": "talksad",
+        "do": "talk",
+        "prop": "backpack"
+       }
+      ],
+      "cam": "close:0",
+      "weather": "snow"
+     }
+    },
+    {
+     "text": "Will you be my grandpa today?",
+     "voice": "af_river",
+     "age": "child",
+     "pause": 0.7,
+     "beat": {
+      "set": "street",
+      "time": "morning",
+      "cast": [
+       {
+        "who": "rae",
+        "spot": "A",
+        "face": "soft",
+        "do": "talk",
+        "prop": "backpack"
+       },
+       {
+        "who": "ruiz_vest",
+        "spot": "B",
+        "face": "surprised"
+       }
+      ],
+      "cam": "two:0,1",
+      "weather": "snow"
+     }
+    },
+    {
+     "text": "I couldn't say a word. I just nodded.",
+     "pause": 0.6,
+     "speed": 0.95,
+     "beat": {
+      "set": "street",
+      "time": "morning",
+      "cast": [
+       {
+        "who": "ruiz_vest",
+        "spot": "B",
+        "face": "happycry",
+        "do": "stand"
+       }
+      ],
+      "cam": "close:0",
+      "weather": "snow"
+     }
+    },
+    {
+     "text": "She walked me into her classroom like I was the most important man in town.",
+     "pause": 0.4,
+     "beat": {
+      "set": "classroom",
+      "time": "day",
+      "cast": [
+       {
+        "who": "rae",
+        "spot": "front",
+        "face": "laugh",
+        "do": "handhold",
+        "with": 1
+       },
+       {
+        "who": "ruiz_vest",
+        "spot": "front",
+        "face": "happycry",
+        "do": "handhold",
+        "with": 0
+       }
+      ],
+      "cam": "two:0,1",
+      "extras": 8,
+      "extrasFace": "smile",
+      "board": [
+       "Grandparents Day"
+      ]
+     }
+    },
+    {
+     "text": "Then she held up her drawing for the whole class.",
+     "pause": 0.4,
+     "beat": {
+      "set": "classroom",
+      "time": "day",
+      "cast": [
+       {
+        "who": "rae",
+        "spot": "front",
+        "face": "laugh",
+        "do": "hold",
+        "prop": "paper"
+       }
+      ],
+      "cam": "medium:0",
+      "extras": 8,
+      "extrasFace": "smile",
+      "board": [
+       "Grandparents Day"
+      ]
+     }
+    },
+    {
+     "text": "This is my Grandpa Ruiz. He keeps everybody safe!",
+     "voice": "af_river",
+     "age": "child",
+     "pause": 0.6,
+     "beat": {
+      "set": "insert",
+      "kind": "drawing",
+      "text": [
+       "My Grandpa Ruiz",
+       "and Biscuit",
+       "He keeps",
+       "everybody safe!"
+      ]
+     }
+    },
+    {
+     "text": "The whole class clapped. Biscuit barked like he was proud too.",
+     "pause": 0.6,
+     "beat": {
+      "set": "classroom",
+      "time": "day",
+      "cast": [
+       {
+        "who": "ruiz_vest",
+        "spot": "front",
+        "face": "happycry",
+        "do": "stand"
+       },
+       {
+        "who": "rae",
+        "spot": "A",
+        "face": "laugh",
+        "do": "cheer"
+       },
+       {
+        "who": "biscuit",
+        "spot": "B",
+        "face": "happy",
+        "do": "happy"
+       },
+       {
+        "who": "harlow",
+        "spot": "aisle",
+        "face": "laugh",
+        "do": "clap"
+       }
+      ],
+      "cam": "wide",
+      "extras": 8,
+      "extrasFace": "laugh",
+      "board": [
+       "Grandparents Day"
+      ],
+      "fx": [
+       "confetti"
+      ]
+     }
+    },
+    {
+     "text": "Now every morning, Rae holds my hand at the crosswalk.",
+     "pause": 0.5,
+     "beat": {
+      "set": "street",
+      "time": "morning",
+      "cast": [
+       {
+        "who": "rae",
+        "spot": "A",
+        "face": "laugh",
+        "do": "handhold",
+        "with": 1
+       },
+       {
+        "who": "ruiz_vest",
+        "spot": "A",
+        "face": "laugh",
+        "do": "handhold",
+        "with": 0
+       }
+      ],
+      "cam": "two:0,1",
+      "weather": "snow"
+     }
+    },
+    {
+     "text": "In this town, everyone has grandkids. Now, so do I.",
+     "speed": 0.95,
+     "beat": {
+      "set": "street",
+      "time": "morning",
+      "cast": [
+       {
+        "who": "ruiz_vest",
+        "spot": "A",
+        "face": "laugh",
+        "do": "wave"
+       },
+       {
+        "who": "rae",
+        "spot": "B",
+        "face": "laugh",
+        "do": "cheer"
+       },
+       {
+        "who": "biscuit",
+        "spot": "C",
+        "face": "happy",
+        "do": "jump"
+       }
+      ],
+      "cam": "wide",
+      "fx": [
+       "hearts"
+      ],
+      "weather": "snow"
+     }
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,492 @@
+{
+ "id": "s3_jonah",
+ "title": "Jonah's photo",
+ "label": "jonah's story",
+ "narrator": "am_echo:0.6+bm_daniel:0.4",
+ "narrator_age": "child",
+ "key": -2,
+ "hook1": "every photo in\ntheir house was\nfrom before me",
+ "hook2": "the box had\nmy name on it",
+ "caption1": "He came to live with a new family before Christmas, but every photo on their wall is from before him. Have you ever felt like the new one in the family? 👇",
+ "caption2": "Tag the people who made you feel like family 📸",
+ "theme": "boy who recently came to live with a new family isn't in any of their photos and keeps his bag packed; on New Year's Day they give him an empty frame for their first family photo together",
+ "characters": {
+  "jonah": {
+   "base": "kid2",
+   "shirt": "#2f8fd8",
+   "pants": "#34343f",
+   "skin": "#8a5a3c",
+   "hair": "short",
+   "hairColor": "#141010",
+   "face": "neutral"
+  },
+  "joy": {
+   "base": "adult2",
+   "shirt": "#d0607a",
+   "pants": "#3a3a48",
+   "skin": "#f0c8a0",
+   "hair": "long",
+   "hairColor": "#7a4a2a"
+  },
+  "sam": {
+   "base": "adult1",
+   "shirt": "#5a8a5a",
+   "pants": "#3a3a48",
+   "skin": "#f0c8a0",
+   "hair": "short",
+   "hairColor": "#5a3a20"
+  },
+  "tess": {
+   "base": "kid4",
+   "shirt": "#f2c04a",
+   "skin": "#f0c8a0",
+   "hair": "pigtails",
+   "hairColor": "#7a4a2a",
+   "small": true,
+   "dress": true,
+   "face": "smile"
+  }
+ },
+ "parts": [
+  {
+   "lines": [
+    {
+     "text": "In this town, every family has a photo on the wall.",
+     "pause": 0.3,
+     "beat": {
+      "set": "living",
+      "time": "day",
+      "cast": [
+       {
+        "who": "sam",
+        "spot": "couch1",
+        "face": "laugh",
+        "do": "laugh"
+       },
+       {
+        "who": "tess",
+        "spot": "couch2",
+        "face": "laugh",
+        "do": "cheer"
+       },
+       {
+        "who": "joy",
+        "spot": "C",
+        "face": "smile",
+        "do": "wave"
+       }
+      ],
+      "cam": "wide",
+      "photo": "Summer 2025",
+      "tree": true
+     }
+    },
+    {
+     "text": "Except for me.",
+     "pause": 0.6,
+     "speed": 0.95,
+     "beat": {
+      "set": "bedroom",
+      "time": "night",
+      "cast": [
+       {
+        "who": "jonah",
+        "spot": "bedside",
+        "face": "sad",
+        "do": "look_down"
+       }
+      ],
+      "cam": "close:0"
+     }
+    },
+    {
+     "text": "I came to live with the Moores two weeks before Christmas.",
+     "pause": 0.4,
+     "beat": {
+      "set": "street",
+      "time": "day",
+      "cast": [
+       {
+        "who": "jonah",
+        "spot": "A",
+        "face": "sad",
+        "do": "stand",
+        "prop": "backpack"
+       },
+       {
+        "who": "joy",
+        "spot": "B",
+        "face": "smile",
+        "do": "wave"
+       }
+      ],
+      "cam": "two:0,1",
+      "weather": "snow"
+     }
+    },
+    {
+     "text": "They're really nice. But every photo in their house is from before me.",
+     "pause": 0.5,
+     "beat": {
+      "set": "living",
+      "time": "day",
+      "cast": [
+       {
+        "who": "jonah",
+        "spot": "A",
+        "face": "sad",
+        "do": "look_up"
+       }
+      ],
+      "cam": "medium:0",
+      "photo": "Beach 2024",
+      "tree": true
+     }
+    },
+    {
+     "text": "So I keep my bag packed. Just in case.",
+     "pause": 0.6,
+     "beat": {
+      "set": "bedroom",
+      "time": "night",
+      "cast": [
+       {
+        "who": "jonah",
+        "spot": "bedside",
+        "face": "sad",
+        "do": "hold",
+        "prop": "backpack"
+       }
+      ],
+      "cam": "medium:0"
+     }
+    },
+    {
+     "text": "Family photo, everybody! It's a brand new year!",
+     "voice": "af_bella",
+     "pause": 0.4,
+     "beat": {
+      "set": "living",
+      "time": "day",
+      "cast": [
+       {
+        "who": "joy",
+        "spot": "C",
+        "face": "laugh",
+        "do": "talk"
+       },
+       {
+        "who": "tess",
+        "spot": "couch1",
+        "face": "laugh",
+        "do": "cheer"
+       },
+       {
+        "who": "sam",
+        "spot": "couch2",
+        "face": "smile"
+       }
+      ],
+      "cam": "medium:0",
+      "photo": "Summer 2025",
+      "tree": true
+     }
+    },
+    {
+     "text": "I said I'd hold the camera. That way, I couldn't mess it up.",
+     "pause": 0.5,
+     "beat": {
+      "set": "living",
+      "time": "day",
+      "cast": [
+       {
+        "who": "jonah",
+        "spot": "A",
+        "face": "talksad",
+        "do": "talk",
+        "prop": "phone"
+       }
+      ],
+      "cam": "medium:0",
+      "photo": "Summer 2025",
+      "tree": true
+     }
+    },
+    {
+     "text": "Joy looked at me for a long time. Then she went upstairs without a word.",
+     "pause": 0.6,
+     "speed": 0.95,
+     "beat": {
+      "set": "living",
+      "time": "day",
+      "cast": [
+       {
+        "who": "joy",
+        "spot": "C",
+        "face": "soft",
+        "do": "stand"
+       }
+      ],
+      "cam": "close:0",
+      "photo": "Summer 2025",
+      "tree": true
+     }
+    },
+    {
+     "text": "When she came back, she was holding a box. It had my name on it.",
+     "pause": 0.8,
+     "beat": {
+      "set": "living",
+      "time": "day",
+      "cast": [
+       {
+        "who": "jonah",
+        "spot": "A",
+        "face": "surprised",
+        "do": "stand"
+       }
+      ],
+      "cam": "close:0",
+      "photo": "Summer 2025",
+      "tree": true
+     }
+    }
+   ]
+  },
+  {
+   "lines": [
+    {
+     "text": "My hands shook when I opened it.",
+     "pause": 0.4,
+     "speed": 0.95,
+     "beat": {
+      "set": "living",
+      "time": "day",
+      "cast": [
+       {
+        "who": "jonah",
+        "spot": "couch1",
+        "face": "surprised",
+        "do": "hold",
+        "prop": "gift"
+       }
+      ],
+      "cam": "medium:0",
+      "photo": "Summer 2025",
+      "tree": true
+     }
+    },
+    {
+     "text": "Inside was an empty frame. And a note.",
+     "pause": 0.7,
+     "beat": {
+      "set": "insert",
+      "kind": "note",
+      "text": [
+       "Jonah,",
+       "this frame is for",
+       "our first photo.",
+       "The one with",
+       "ALL of us.",
+       "- Joy, Sam & Tess"
+      ]
+     }
+    },
+    {
+     "text": "Every photo in this house was missing someone. Not anymore.",
+     "voice": "am_fenrir",
+     "pause": 0.5,
+     "beat": {
+      "set": "living",
+      "time": "day",
+      "cast": [
+       {
+        "who": "sam",
+        "spot": "A",
+        "face": "soft",
+        "do": "talk"
+       },
+       {
+        "who": "jonah",
+        "spot": "A",
+        "face": "happycry"
+       }
+      ],
+      "cam": "two:0,1",
+      "photo": "Summer 2025",
+      "tree": true
+     }
+    },
+    {
+     "text": "You get to sit next to me!",
+     "voice": "af_nova",
+     "age": "child",
+     "pause": 0.4,
+     "beat": {
+      "set": "living",
+      "time": "day",
+      "cast": [
+       {
+        "who": "tess",
+        "spot": "C",
+        "face": "laugh",
+        "do": "cheer"
+       }
+      ],
+      "cam": "close:0",
+      "photo": "Summer 2025",
+      "tree": true
+     }
+    },
+    {
+     "text": "So we all squished together on the couch. Even me.",
+     "pause": 0.4,
+     "beat": {
+      "set": "living",
+      "time": "day",
+      "cast": [
+       {
+        "who": "jonah",
+        "spot": "couch1",
+        "face": "smile"
+       },
+       {
+        "who": "tess",
+        "spot": "couch2",
+        "face": "laugh",
+        "do": "cheer"
+       },
+       {
+        "who": "joy",
+        "spot": "A",
+        "face": "smile"
+       },
+       {
+        "who": "sam",
+        "spot": "B",
+        "face": "smile"
+       }
+      ],
+      "cam": "wide",
+      "photo": "Summer 2025",
+      "tree": true
+     }
+    },
+    {
+     "text": "Sam set the timer. Three... two... one...",
+     "pause": 0.4,
+     "beat": {
+      "set": "living",
+      "time": "day",
+      "cast": [
+       {
+        "who": "sam",
+        "spot": "C",
+        "face": "laugh",
+        "do": "point"
+       }
+      ],
+      "cam": "medium:0",
+      "photo": "Summer 2025",
+      "tree": true
+     }
+    },
+    {
+     "text": "Tess sneezed right when it flashed. We laughed so hard, we cried.",
+     "pause": 0.6,
+     "beat": {
+      "set": "living",
+      "time": "day",
+      "cast": [
+       {
+        "who": "jonah",
+        "spot": "couch1",
+        "face": "laugh",
+        "do": "laugh"
+       },
+       {
+        "who": "tess",
+        "spot": "couch2",
+        "face": "laugh",
+        "do": "laugh"
+       },
+       {
+        "who": "joy",
+        "spot": "A",
+        "face": "laugh",
+        "do": "laugh"
+       },
+       {
+        "who": "sam",
+        "spot": "B",
+        "face": "laugh",
+        "do": "laugh"
+       }
+      ],
+      "cam": "wide",
+      "photo": "Summer 2025",
+      "fx": [
+       "confetti"
+      ],
+      "tree": true
+     }
+    },
+    {
+     "text": "That night, I unpacked my bag. All the way.",
+     "pause": 0.6,
+     "beat": {
+      "set": "bedroom",
+      "time": "night",
+      "cast": [
+       {
+        "who": "jonah",
+        "spot": "A",
+        "face": "smile",
+        "do": "hold",
+        "prop": "backpack"
+       }
+      ],
+      "cam": "medium:0"
+     }
+    },
+    {
+     "text": "In this town, every family has a photo on the wall. Now, so do I.",
+     "speed": 0.95,
+     "beat": {
+      "set": "living",
+      "time": "day",
+      "cast": [
+       {
+        "who": "jonah",
+        "spot": "couch1",
+        "face": "laugh"
+       },
+       {
+        "who": "tess",
+        "spot": "couch2",
+        "face": "laugh",
+        "do": "cheer"
+       },
+       {
+        "who": "joy",
+        "spot": "A",
+        "face": "smile"
+       },
+       {
+        "who": "sam",
+        "spot": "B",
+        "face": "smile"
+       }
+      ],
+      "cam": "wide",
+      "photo": "Our Family",
+      "fx": [
+       "hearts"
+      ],
+      "tree": true
+     }
+    }
+   ]
+  }
+ ]
+}

@@ -233,5 +233,19 @@
   ],
   "part1_at": "2026-12-31T12:00:00-05:00",
   "made": "2026-12-25"
+ },
+ {
+  "id": "s3_jonah",
+  "title": "Jonah's photo",
+  "theme": "boy who recently came to live with a new family isn't in any of their photos and keeps his bag packed; on New Year's Day they give him an empty frame for their first family photo together",
+  "narrator": "am_echo:0.6+bm_daniel:0.4",
+  "characters": [
+   "jonah",
+   "joy",
+   "sam",
+   "tess"
+  ],
+  "part1_at": "2026-12-31T20:00:00-05:00",
+  "made": "2026-12-26"
  }
 ]
