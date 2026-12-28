@@ -1,0 +1,572 @@
+{
+ "id": "s3_owen",
+ "title": "Owen's group chat",
+ "label": "owen's story",
+ "narrator": "am_adam:0.4+bm_daniel:0.6",
+ "narrator_age": "child",
+ "key": 0,
+ "hook1": "everyone's in\nthe group chat\nexcept me",
+ "hook2": "someone was\npounding on\nour door",
+ "caption1": "Every kid in his class got a phone for Christmas, and every plan happened without him. Have you ever been left out of the group chat? 👇",
+ "caption2": "Tag the friend who'd knock on your door 🚪",
+ "theme": "the only kid in class without a phone misses every plan made in the group chat; Marcus tapes a paper 'group chat' to his front door, the whole street signs it, and they all go sledding",
+ "characters": {
+  "owen": {
+   "base": "kid1",
+   "shirt": "#e0782a",
+   "pants": "#34343f",
+   "skin": "#c68e62",
+   "hair": "short",
+   "hairColor": "#1a1210",
+   "face": "neutral"
+  },
+  "owen_w": {
+   "base": "kid1",
+   "shirt": "#e0782a",
+   "pants": "#34343f",
+   "skin": "#c68e62",
+   "hair": "short",
+   "hairColor": "#1a1210",
+   "coat": "#e0782a",
+   "beanie": "#2a6ad0",
+   "face": "neutral"
+  },
+  "owenmom": {
+   "base": "adult3",
+   "shirt": "#3a8a8a",
+   "pants": "#3a3a48",
+   "skin": "#c68e62",
+   "hair": "bun",
+   "hairColor": "#1a1210"
+  },
+  "marcus_w": {
+   "base": "marcus",
+   "coat": "#2f6fd0"
+  },
+  "danny_w": {
+   "base": "danny",
+   "coat": "#2a7a5a",
+   "beanie": "#e0a030"
+  },
+  "lily_w": {
+   "base": "lily",
+   "coat": "#f0c040"
+  },
+  "k1": {
+   "base": "kid0",
+   "coat": "#c0392b",
+   "beanie": "#f2f2f2"
+  },
+  "k2": {
+   "base": "kid2",
+   "coat": "#8a3ab0"
+  }
+ },
+ "parts": [
+  {
+   "lines": [
+    {
+     "text": "In this town, everyone's in the group chat.",
+     "pause": 0.3,
+     "beat": {
+      "set": "cafeteria",
+      "time": "day",
+      "cast": [
+       {
+        "who": "kid0",
+        "spot": "seat1",
+        "face": "laugh",
+        "do": "laugh",
+        "prop": "phone"
+       },
+       {
+        "who": "marcus",
+        "spot": "seat2",
+        "face": "laugh",
+        "do": "laugh",
+        "prop": "phone"
+       },
+       {
+        "who": "danny",
+        "spot": "seat3",
+        "face": "smile",
+        "do": "stand",
+        "prop": "phone"
+       },
+       {
+        "who": "kid2",
+        "spot": "seat4",
+        "face": "laugh",
+        "do": "laugh",
+        "prop": "phone"
+       }
+      ],
+      "cam": "wide",
+      "extras": 6,
+      "extrasFace": "smile"
+     }
+    },
+    {
+     "text": "Except for me.",
+     "pause": 0.6,
+     "speed": 0.95,
+     "beat": {
+      "set": "hallway",
+      "time": "day",
+      "cast": [
+       {
+        "who": "owen",
+        "spot": "A",
+        "face": "sad",
+        "do": "look_down"
+       }
+      ],
+      "cam": "close:0"
+     }
+    },
+    {
+     "text": "After Christmas, every kid in my class got a phone. I didn't.",
+     "pause": 0.4,
+     "beat": {
+      "set": "school",
+      "time": "morning",
+      "sign": "Welcome Back!",
+      "cast": [
+       {
+        "who": "owen",
+        "spot": "A",
+        "face": "sad",
+        "do": "look_down"
+       },
+       {
+        "who": "kid3",
+        "spot": "B",
+        "face": "laugh",
+        "do": "hold",
+        "prop": "phone"
+       },
+       {
+        "who": "kid4",
+        "spot": "B",
+        "face": "laugh",
+        "do": "hold",
+        "prop": "phone"
+       }
+      ],
+      "cam": "two:0,1"
+     }
+    },
+    {
+     "text": "Mom says I have to wait until I'm thirteen. I'm ten.",
+     "pause": 0.5,
+     "beat": {
+      "set": "kitchen",
+      "time": "night",
+      "cast": [
+       {
+        "who": "owenmom",
+        "spot": "table2",
+        "face": "soft",
+        "do": "talk"
+       },
+       {
+        "who": "owen",
+        "spot": "table1",
+        "face": "sad",
+        "do": "look_down"
+       }
+      ],
+      "cam": "two:0,1"
+     }
+    },
+    {
+     "text": "So every plan happens without me. I only hear about it on Monday.",
+     "pause": 0.4,
+     "beat": {
+      "set": "hallway",
+      "time": "day",
+      "cast": [
+       {
+        "who": "owen",
+        "spot": "A",
+        "face": "sad",
+        "do": "stand"
+       },
+       {
+        "who": "marcus",
+        "spot": "C",
+        "face": "laugh",
+        "do": "laugh"
+       },
+       {
+        "who": "danny",
+        "spot": "C",
+        "face": "laugh",
+        "do": "laugh"
+       }
+      ],
+      "cam": "wide"
+     }
+    },
+    {
+     "text": "Dude, the sledding was epic! Wait... where were you?",
+     "voice": "am_puck",
+     "age": "child",
+     "pause": 0.4,
+     "beat": {
+      "set": "hallway",
+      "time": "day",
+      "cast": [
+       {
+        "who": "marcus",
+        "spot": "B",
+        "face": "talk",
+        "do": "talk"
+       },
+       {
+        "who": "owen",
+        "spot": "A",
+        "face": "sad"
+       }
+      ],
+      "cam": "medium:0"
+     }
+    },
+    {
+     "text": "I didn't even know there was sledding.",
+     "pause": 0.6,
+     "speed": 0.95,
+     "beat": {
+      "set": "hallway",
+      "time": "day",
+      "cast": [
+       {
+        "who": "owen",
+        "spot": "A",
+        "face": "talksad",
+        "do": "talk"
+       }
+      ],
+      "cam": "close:0"
+     }
+    },
+    {
+     "text": "That Saturday, I watched them all walk to the big hill. Without me.",
+     "pause": 0.5,
+     "beat": {
+      "set": "street",
+      "time": "day",
+      "weather": "snow",
+      "cast": [
+       {
+        "who": "owen_w",
+        "spot": "A",
+        "face": "sad",
+        "do": "shiver"
+       },
+       {
+        "who": "marcus_w",
+        "spot": "B",
+        "face": "laugh",
+        "do": "walk",
+        "facing": "right"
+       },
+       {
+        "who": "danny_w",
+        "spot": "B",
+        "face": "smile",
+        "do": "walk",
+        "facing": "right"
+       }
+      ],
+      "cam": "two:0,1",
+      "fx": [
+       "snow"
+      ]
+     }
+    },
+    {
+     "text": "Then on Sunday morning, someone started pounding on our front door.",
+     "pause": 0.8,
+     "beat": {
+      "set": "living",
+      "time": "morning",
+      "cast": [
+       {
+        "who": "owen",
+        "spot": "couch1",
+        "face": "surprised",
+        "do": "look_up"
+       }
+      ],
+      "cam": "close:0"
+     }
+    }
+   ]
+  },
+  {
+   "lines": [
+    {
+     "text": "It was Marcus. Covered in snow, holding a stack of paper.",
+     "pause": 0.4,
+     "beat": {
+      "set": "street",
+      "time": "morning",
+      "weather": "snow",
+      "cast": [
+       {
+        "who": "marcus_w",
+        "spot": "B",
+        "face": "laugh",
+        "do": "hold",
+        "prop": "paper"
+       },
+       {
+        "who": "owen_w",
+        "spot": "A",
+        "face": "surprised"
+       }
+      ],
+      "cam": "two:0,1",
+      "fx": [
+       "snow"
+      ]
+     }
+    },
+    {
+     "text": "No phone? No problem. We're doing this the old way!",
+     "voice": "am_puck",
+     "age": "child",
+     "pause": 0.4,
+     "beat": {
+      "set": "street",
+      "time": "morning",
+      "weather": "snow",
+      "cast": [
+       {
+        "who": "marcus_w",
+        "spot": "B",
+        "face": "talk",
+        "do": "talk",
+        "prop": "paper"
+       }
+      ],
+      "cam": "medium:0",
+      "fx": [
+       "snow"
+      ]
+     }
+    },
+    {
+     "text": "He taped it to our front door. Our very own group chat.",
+     "pause": 0.7,
+     "beat": {
+      "set": "insert",
+      "kind": "note",
+      "text": [
+       "OWEN'S GROUP CHAT",
+       "Marcus: sledding 2pm!",
+       "Danny: I'll bring cocoa",
+       "Lily: me too!!!",
+       "Knock twice if you're in"
+      ]
+     }
+    },
+    {
+     "text": "By lunch, every kid on our street had signed it.",
+     "pause": 0.4,
+     "beat": {
+      "set": "street",
+      "time": "day",
+      "weather": "snow",
+      "cast": [
+       {
+        "who": "lily_w",
+        "spot": "A",
+        "face": "laugh",
+        "do": "cheer"
+       },
+       {
+        "who": "k1",
+        "spot": "B",
+        "face": "laugh",
+        "do": "wave"
+       },
+       {
+        "who": "k2",
+        "spot": "C",
+        "face": "smile",
+        "do": "wave"
+       },
+       {
+        "who": "danny_w",
+        "spot": "D",
+        "face": "laugh",
+        "do": "cheer"
+       }
+      ],
+      "cam": "wide",
+      "fx": [
+       "snow"
+      ]
+     }
+    },
+    {
+     "text": "Knock knock! Sledding at two. You in?",
+     "voice": "am_liam",
+     "age": "child",
+     "pause": 0.4,
+     "beat": {
+      "set": "street",
+      "time": "day",
+      "weather": "snow",
+      "cast": [
+       {
+        "who": "danny_w",
+        "spot": "B",
+        "face": "talk",
+        "do": "talk"
+       }
+      ],
+      "cam": "medium:0",
+      "fx": [
+       "snow"
+      ]
+     }
+    },
+    {
+     "text": "I grabbed my coat so fast, I put it on backwards.",
+     "pause": 0.4,
+     "beat": {
+      "set": "street",
+      "time": "day",
+      "weather": "snow",
+      "cast": [
+       {
+        "who": "owen_w",
+        "spot": "A",
+        "face": "laugh",
+        "do": "laugh"
+       }
+      ],
+      "cam": "close:0",
+      "fx": [
+       "snow"
+      ]
+     }
+    },
+    {
+     "text": "We flew down the big hill all afternoon, screaming the whole way.",
+     "pause": 0.5,
+     "beat": {
+      "set": "park",
+      "time": "day",
+      "weather": "snow",
+      "cast": [
+       {
+        "who": "owen_w",
+        "spot": "B",
+        "face": "laugh",
+        "do": "run"
+       },
+       {
+        "who": "marcus_w",
+        "spot": "C",
+        "face": "laugh",
+        "do": "run"
+       },
+       {
+        "who": "danny_w",
+        "spot": "D",
+        "face": "laugh",
+        "do": "cheer"
+       },
+       {
+        "who": "lily_w",
+        "spot": "A",
+        "face": "laugh",
+        "do": "jump"
+       }
+      ],
+      "cam": "wide",
+      "fx": [
+       "snow"
+      ]
+     }
+    },
+    {
+     "text": "Now the paper on my door is full. Mom had to tape up a second one.",
+     "pause": 0.5,
+     "beat": {
+      "set": "street",
+      "time": "dusk",
+      "weather": "snow",
+      "cast": [
+       {
+        "who": "owen_w",
+        "spot": "A",
+        "face": "laugh",
+        "do": "point"
+       },
+       {
+        "who": "owenmom",
+        "spot": "B",
+        "face": "laugh",
+        "do": "laugh"
+       }
+      ],
+      "cam": "two:0,1",
+      "fx": [
+       "snow"
+      ]
+     }
+    },
+    {
+     "text": "In this town, everyone's in the group chat. Now, so am I.",
+     "speed": 0.95,
+     "beat": {
+      "set": "street",
+      "time": "dusk",
+      "weather": "snow",
+      "cast": [
+       {
+        "who": "owen_w",
+        "spot": "C",
+        "face": "laugh",
+        "do": "cheer"
+       },
+       {
+        "who": "marcus_w",
+        "spot": "B",
+        "face": "laugh",
+        "do": "clap"
+       },
+       {
+        "who": "danny_w",
+        "spot": "D",
+        "face": "laugh",
+        "do": "cheer"
+       },
+       {
+        "who": "lily_w",
+        "spot": "A",
+        "face": "laugh",
+        "do": "jump"
+       },
+       {
+        "who": "k1",
+        "spot": "E",
+        "face": "smile",
+        "do": "wave"
+       }
+      ],
+      "cam": "wide",
+      "fx": [
+       "snow"
+      ]
+     }
+    }
+   ]
+  }
+ ]
+}
