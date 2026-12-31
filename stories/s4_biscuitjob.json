@@ -1,0 +1,649 @@
+{
+ "id": "s4_biscuitjob",
+ "title": "Biscuit's job",
+ "label": "biscuit's story",
+ "narrator": "am_adam",
+ "narrator_age": "teen",
+ "key": 6,
+ "hook1": "every dog in\ntown has a job\nexcept me",
+ "hook2": "mr. ruiz slipped\non the ice",
+ "caption1": "Every dog in town has a job except Biscuit, so on the first snowy morning back to school he followed Mr. Ruiz to work. What job would your dog have? 🐶👇",
+ "caption2": "Tag someone whose dog is a hero 🐾",
+ "theme": "Biscuit, Mr. Ruiz's dog, is the only dog in town without a job; on the first icy school morning after break Mr. Ruiz slips and his stop sign slides away, Biscuit brings it back, and he becomes the official crossing helper",
+ "characters": {
+  "rex": {
+   "type": "dog",
+   "color": "#a0522d",
+   "collar": false
+  },
+  "pepper": {
+   "type": "dog",
+   "color": "#8c8c94",
+   "collar": false
+  },
+  "scout": {
+   "type": "dog",
+   "color": "#2a2a2e",
+   "collar": true
+  },
+  "gus": {
+   "base": "adult2",
+   "shirt": "#2e7d5b",
+   "pants": "#3a3a48",
+   "skin": "#c68e62",
+   "hair": "short",
+   "hairColor": "#3a2a1a",
+   "face": "neutral"
+  },
+  "june": {
+   "base": "kid1",
+   "shirt": "#d94f70",
+   "pants": "#333340",
+   "skin": "#c68e62",
+   "hair": "long",
+   "hairColor": "#2a1a10",
+   "small": false,
+   "coat": "#7a3fb0",
+   "beanie": "#f2c14e",
+   "face": "neutral"
+  },
+  "lily_w": {
+   "base": "lily",
+   "coat": "#f0c040"
+  },
+  "marcus_w": {
+   "base": "marcus",
+   "coat": "#2f6fd0"
+  },
+  "danny_w": {
+   "base": "danny",
+   "coat": "#2a7a5a",
+   "beanie": "#e0a030"
+  },
+  "k1": {
+   "base": "kid0",
+   "coat": "#c0392b",
+   "beanie": "#f2f2f2"
+  },
+  "farmer": {
+   "base": "adult3",
+   "coat": "#6a8a3a",
+   "cap": "#aa3333"
+  }
+ },
+ "parts": [
+  {
+   "lines": [
+    {
+     "text": "In this town, every dog has a job.",
+     "pause": 0.3,
+     "beat": {
+      "set": "park",
+      "time": "day",
+      "weather": "snow",
+      "cast": [
+       {
+        "who": "june",
+        "spot": "A",
+        "face": "smile",
+        "do": "wave"
+       },
+       {
+        "who": "pepper",
+        "spot": "A",
+        "face": "happy",
+        "do": "sit"
+       },
+       {
+        "who": "farmer",
+        "spot": "C",
+        "face": "smile",
+        "do": "wave"
+       },
+       {
+        "who": "scout",
+        "spot": "C",
+        "face": "happy",
+        "do": "sit"
+       },
+       {
+        "who": "gus",
+        "spot": "E",
+        "face": "smile",
+        "do": "wave"
+       },
+       {
+        "who": "rex",
+        "spot": "E",
+        "face": "happy",
+        "do": "sit"
+       }
+      ],
+      "cam": "wide",
+      "fx": [
+       "snow"
+      ]
+     }
+    },
+    {
+     "text": "Except for me.",
+     "pause": 0.6,
+     "speed": 0.95,
+     "beat": {
+      "set": "living",
+      "time": "day",
+      "cast": [
+       {
+        "who": "biscuit",
+        "spot": "floor",
+        "face": "sad",
+        "do": "lie"
+       }
+      ],
+      "cam": "close:0"
+     }
+    },
+    {
+     "text": "Rex guards the corner store. He's very serious about it.",
+     "pause": 0.4,
+     "beat": {
+      "set": "store",
+      "time": "day",
+      "sign": "Gus's Corner Store",
+      "cast": [
+       {
+        "who": "rex",
+        "spot": "A",
+        "face": "happy",
+        "do": "sit"
+       },
+       {
+        "who": "gus",
+        "spot": "counter",
+        "face": "smile",
+        "do": "wave"
+       }
+      ],
+      "cam": "medium:0"
+     }
+    },
+    {
+     "text": "Pepper walks June to school every single morning.",
+     "pause": 0.4,
+     "beat": {
+      "set": "school",
+      "time": "morning",
+      "weather": "snow",
+      "cast": [
+       {
+        "who": "june",
+        "spot": "B",
+        "face": "laugh",
+        "do": "stand",
+        "prop": "backpack"
+       },
+       {
+        "who": "pepper",
+        "spot": "B",
+        "face": "happy",
+        "do": "happy"
+       }
+      ],
+      "cam": "two:0,1",
+      "fx": [
+       "snow"
+      ]
+     }
+    },
+    {
+     "text": "Me? I just wait by the door while Mr. Ruiz goes to work.",
+     "pause": 0.5,
+     "beat": {
+      "set": "living",
+      "time": "morning",
+      "cast": [
+       {
+        "who": "ruiz_vest",
+        "spot": "B",
+        "face": "soft",
+        "do": "wave"
+       },
+       {
+        "who": "biscuit",
+        "spot": "B",
+        "face": "sad",
+        "do": "sad"
+       }
+      ],
+      "cam": "medium:1"
+     }
+    },
+    {
+     "text": "He helps the kids cross the street. I watch from the window.",
+     "pause": 0.4,
+     "beat": {
+      "set": "street",
+      "time": "morning",
+      "weather": "snow",
+      "cast": [
+       {
+        "who": "ruiz_vest",
+        "spot": "C",
+        "face": "smile",
+        "do": "hold",
+        "prop": "sign",
+        "propText": "STOP"
+       },
+       {
+        "who": "marcus_w",
+        "spot": "B",
+        "face": "smile",
+        "do": "walk",
+        "prop": "backpack"
+       },
+       {
+        "who": "danny_w",
+        "spot": "D",
+        "face": "smile",
+        "do": "walk",
+        "prop": "backpack"
+       }
+      ],
+      "cam": "wide",
+      "fx": [
+       "snow"
+      ]
+     }
+    },
+    {
+     "text": "Monday was the first school day after break. The street was pure ice.",
+     "pause": 0.4,
+     "beat": {
+      "set": "school",
+      "time": "morning",
+      "weather": "snow",
+      "sign": "Welcome Back!",
+      "cast": [
+       {
+        "who": "lily_w",
+        "spot": "A",
+        "face": "smile",
+        "do": "walk",
+        "prop": "backpack"
+       },
+       {
+        "who": "k1",
+        "spot": "B",
+        "face": "smile",
+        "do": "walk",
+        "prop": "backpack"
+       },
+       {
+        "who": "marcus_w",
+        "spot": "C",
+        "face": "laugh",
+        "do": "walk",
+        "prop": "backpack"
+       }
+      ],
+      "cam": "wide",
+      "extras": 5,
+      "fx": [
+       "snow"
+      ]
+     }
+    },
+    {
+     "text": "So I slipped out the door and followed him. Just to help a little.",
+     "pause": 0.4,
+     "beat": {
+      "set": "street",
+      "time": "morning",
+      "weather": "snow",
+      "cast": [
+       {
+        "who": "biscuit",
+        "spot": "B",
+        "face": "happy",
+        "do": "walk",
+        "facing": "right"
+       }
+      ],
+      "cam": "follow:0",
+      "fx": [
+       "snow"
+      ]
+     }
+    },
+    {
+     "text": "Then Mr. Ruiz slipped on the ice, and his stop sign went sliding away.",
+     "pause": 0.8,
+     "beat": {
+      "set": "street",
+      "time": "morning",
+      "weather": "snow",
+      "cast": [
+       {
+        "who": "ruiz_vest",
+        "spot": "road",
+        "face": "surprised",
+        "do": "sit"
+       },
+       {
+        "who": "biscuit",
+        "spot": "B",
+        "face": "surprised",
+        "do": "sit",
+        "facing": 0
+       }
+      ],
+      "cam": "close:0",
+      "fx": [
+       "snow"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "lines": [
+    {
+     "text": "I didn't think. I just ran.",
+     "pause": 0.3,
+     "speed": 1.05,
+     "beat": {
+      "set": "street",
+      "time": "morning",
+      "weather": "snow",
+      "cast": [
+       {
+        "who": "biscuit",
+        "spot": "B",
+        "face": "happy",
+        "do": "run",
+        "facing": "left"
+       }
+      ],
+      "cam": "follow:0",
+      "fx": [
+       "snow"
+      ]
+     }
+    },
+    {
+     "text": "I grabbed that sign in my teeth and dragged it all the way back to him.",
+     "pause": 0.4,
+     "beat": {
+      "set": "street",
+      "time": "morning",
+      "weather": "snow",
+      "cast": [
+       {
+        "who": "biscuit",
+        "spot": "road",
+        "face": "happy",
+        "do": "jump"
+       },
+       {
+        "who": "ruiz_vest",
+        "spot": "road",
+        "face": "surprised",
+        "do": "sit"
+       }
+      ],
+      "props": [
+       {
+        "kind": "sign",
+        "at": "road"
+       }
+      ],
+      "cam": "two:1,0",
+      "fx": [
+       "snow"
+      ]
+     }
+    },
+    {
+     "text": "Biscuit! Good boy! You saved the whole morning!",
+     "voice": "am_onyx",
+     "age": "elder",
+     "pause": 0.4,
+     "beat": {
+      "set": "street",
+      "time": "morning",
+      "weather": "snow",
+      "cast": [
+       {
+        "who": "ruiz_vest",
+        "spot": "road",
+        "face": "laugh",
+        "do": "talk",
+        "prop": "sign",
+        "propText": "STOP"
+       },
+       {
+        "who": "biscuit",
+        "spot": "road",
+        "face": "happy",
+        "do": "happy"
+       }
+      ],
+      "cam": "medium:0",
+      "fx": [
+       "snow"
+      ]
+     }
+    },
+    {
+     "text": "Mr. Ruiz stood back up, and every kid crossed safe and sound.",
+     "pause": 0.4,
+     "beat": {
+      "set": "street",
+      "time": "morning",
+      "weather": "snow",
+      "cast": [
+       {
+        "who": "ruiz_vest",
+        "spot": "C",
+        "face": "smile",
+        "do": "hold",
+        "prop": "sign",
+        "propText": "STOP"
+       },
+       {
+        "who": "biscuit",
+        "spot": "C",
+        "face": "happy",
+        "do": "sit"
+       },
+       {
+        "who": "lily_w",
+        "spot": "B",
+        "face": "smile",
+        "do": "walk",
+        "prop": "backpack"
+       },
+       {
+        "who": "marcus_w",
+        "spot": "D",
+        "face": "laugh",
+        "do": "walk",
+        "prop": "backpack"
+       },
+       {
+        "who": "k1",
+        "spot": "E",
+        "face": "smile",
+        "do": "walk",
+        "prop": "backpack"
+       }
+      ],
+      "cam": "wide",
+      "fx": [
+       "snow"
+      ]
+     }
+    },
+    {
+     "text": "Every kid stopped to pat my head. Lily said I was a hero.",
+     "pause": 0.4,
+     "beat": {
+      "set": "street",
+      "time": "morning",
+      "weather": "snow",
+      "cast": [
+       {
+        "who": "lily_w",
+        "spot": "A",
+        "face": "laugh",
+        "do": "laugh"
+       },
+       {
+        "who": "biscuit",
+        "spot": "A",
+        "face": "happy",
+        "do": "jump"
+       },
+       {
+        "who": "danny_w",
+        "spot": "B",
+        "face": "laugh",
+        "do": "clap"
+       }
+      ],
+      "cam": "two:0,1",
+      "fx": [
+       "snow"
+      ]
+     }
+    },
+    {
+     "text": "The next morning, Mr. Ruiz hung something new on our door.",
+     "pause": 0.5,
+     "beat": {
+      "set": "living",
+      "time": "morning",
+      "cast": [
+       {
+        "who": "ruiz_vest",
+        "spot": "B",
+        "face": "smile",
+        "do": "point"
+       },
+       {
+        "who": "biscuit",
+        "spot": "B",
+        "face": "happy",
+        "do": "jump"
+       }
+      ],
+      "cam": "medium:0"
+     }
+    },
+    {
+     "text": "My very own job.",
+     "pause": 0.7,
+     "beat": {
+      "set": "insert",
+      "kind": "sign",
+      "text": [
+       "OFFICIAL",
+       "CROSSING",
+       "HELPER:",
+       "BISCUIT"
+      ]
+     }
+    },
+    {
+     "text": "Morning, Biscuit! Morning, Mr. Ruiz!",
+     "voice": "af_sky",
+     "age": "child",
+     "pause": 0.4,
+     "beat": {
+      "set": "street",
+      "time": "morning",
+      "weather": "snow",
+      "cast": [
+       {
+        "who": "lily_w",
+        "spot": "B",
+        "face": "talk",
+        "do": "wave"
+       },
+       {
+        "who": "biscuit",
+        "spot": "road",
+        "face": "happy",
+        "do": "happy"
+       },
+       {
+        "who": "ruiz_vest",
+        "spot": "road",
+        "face": "laugh",
+        "do": "hold",
+        "prop": "sign",
+        "propText": "STOP"
+       }
+      ],
+      "cam": "medium:0",
+      "fx": [
+       "snow"
+      ]
+     }
+    },
+    {
+     "text": "In this town, every dog has a job. Now, so do I.",
+     "speed": 0.95,
+     "beat": {
+      "set": "street",
+      "time": "morning",
+      "weather": "snow",
+      "cast": [
+       {
+        "who": "biscuit",
+        "spot": "C",
+        "face": "happy",
+        "do": "jump"
+       },
+       {
+        "who": "ruiz_vest",
+        "spot": "C",
+        "face": "laugh",
+        "do": "cheer"
+       },
+       {
+        "who": "lily_w",
+        "spot": "B",
+        "face": "laugh",
+        "do": "cheer"
+       },
+       {
+        "who": "marcus_w",
+        "spot": "D",
+        "face": "laugh",
+        "do": "cheer"
+       },
+       {
+        "who": "danny_w",
+        "spot": "A",
+        "face": "laugh",
+        "do": "clap"
+       },
+       {
+        "who": "k1",
+        "spot": "E",
+        "face": "smile",
+        "do": "wave"
+       }
+      ],
+      "cam": "wide",
+      "fx": [
+       "snow",
+       "confetti"
+      ]
+     }
+    }
+   ]
+  }
+ ]
+}

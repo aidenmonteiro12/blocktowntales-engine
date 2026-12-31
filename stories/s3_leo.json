@@ -1,0 +1,603 @@
+{
+ "id": "s3_leo",
+ "title": "Leo's lesson",
+ "label": "leo's story",
+ "narrator": "am_echo:0.5+bm_lewis:0.5",
+ "narrator_age": "child",
+ "key": -4,
+ "hook1": "everyone went\nback to school\nexcept me",
+ "hook2": "my whole class\nwas outside\nmy window",
+ "caption1": "He broke his leg on the last day of winter break and had to watch his class go back to school without him. Have you ever missed out on something big? 👇",
+ "caption2": "Tag the classmate who'd show up at your door 📚",
+ "theme": "boy who broke his leg sledding has to stay home while his class goes back to school after winter break and thinks they forgot him; the whole class shows up with letter signs, Ms. Harlow teaches the lesson in his living room, and everyone signs his cast",
+ "characters": {
+  "leo": {
+   "base": "kid1",
+   "shirt": "#e04848",
+   "pants": "#34343f",
+   "skin": "#f0c8a0",
+   "hair": "short",
+   "hairColor": "#7a4a20",
+   "face": "neutral"
+  },
+  "leomom": {
+   "base": "adult1",
+   "shirt": "#9a6ac0",
+   "pants": "#3a3a48",
+   "skin": "#f0c8a0",
+   "hair": "long",
+   "hairColor": "#7a4a20"
+  },
+  "harlow_c": {
+   "base": "harlow",
+   "coat": "#6a5a8a"
+  },
+  "marcus_w": {
+   "base": "marcus",
+   "coat": "#2f6fd0"
+  },
+  "danny_w": {
+   "base": "danny",
+   "coat": "#2a7a5a",
+   "beanie": "#e0a030"
+  },
+  "sophie_c": {
+   "base": "sophie",
+   "coat": "#3a8fc0"
+  },
+  "k1": {
+   "base": "kid0",
+   "coat": "#c0392b",
+   "beanie": "#f2f2f2"
+  },
+  "k2": {
+   "base": "kid2",
+   "coat": "#8a3ab0"
+  }
+ },
+ "parts": [
+  {
+   "lines": [
+    {
+     "text": "In this town, everyone's going back to school on Monday.",
+     "pause": 0.3,
+     "beat": {
+      "set": "school",
+      "time": "morning",
+      "weather": "snow",
+      "sign": "Welcome Back!",
+      "cast": [
+       {
+        "who": "marcus_w",
+        "spot": "A",
+        "face": "laugh",
+        "do": "walk",
+        "prop": "backpack"
+       },
+       {
+        "who": "danny_w",
+        "spot": "B",
+        "face": "smile",
+        "do": "wave",
+        "prop": "backpack"
+       },
+       {
+        "who": "k1",
+        "spot": "C",
+        "face": "laugh",
+        "do": "walk",
+        "prop": "backpack"
+       },
+       {
+        "who": "sophie_c",
+        "spot": "D",
+        "face": "smile",
+        "do": "walk",
+        "prop": "backpack"
+       }
+      ],
+      "cam": "wide",
+      "extras": 6,
+      "extrasFace": "smile",
+      "fx": [
+       "snow"
+      ]
+     }
+    },
+    {
+     "text": "Except for me.",
+     "pause": 0.6,
+     "speed": 0.95,
+     "beat": {
+      "set": "bedroom",
+      "time": "morning",
+      "cast": [
+       {
+        "who": "leo",
+        "spot": "bedside",
+        "face": "sad",
+        "do": "look_down"
+       }
+      ],
+      "cam": "close:0"
+     }
+    },
+    {
+     "text": "I broke my leg sledding on the last day of break. Three whole weeks at home.",
+     "pause": 0.4,
+     "beat": {
+      "set": "bedroom",
+      "time": "day",
+      "cast": [
+       {
+        "who": "leo",
+        "spot": "bedside",
+        "face": "sad",
+        "do": "look_down",
+        "prop": "blanket"
+       },
+       {
+        "who": "leomom",
+        "spot": "A",
+        "face": "soft",
+        "do": "stand"
+       }
+      ],
+      "cam": "wide"
+     }
+    },
+    {
+     "text": "Monday morning, I watched my friends walk to school without me.",
+     "pause": 0.4,
+     "beat": {
+      "set": "street",
+      "time": "morning",
+      "weather": "snow",
+      "cast": [
+       {
+        "who": "marcus_w",
+        "spot": "B",
+        "face": "laugh",
+        "do": "walk",
+        "facing": "right",
+        "prop": "backpack"
+       },
+       {
+        "who": "danny_w",
+        "spot": "B",
+        "face": "smile",
+        "do": "walk",
+        "facing": "right",
+        "prop": "backpack"
+       }
+      ],
+      "cam": "follow:0",
+      "fx": [
+       "snow"
+      ]
+     }
+    },
+    {
+     "text": "My class tried a video call so I could join. But it kept freezing.",
+     "pause": 0.4,
+     "beat": {
+      "set": "bedroom",
+      "time": "day",
+      "cast": [
+       {
+        "who": "leo",
+        "spot": "bedside",
+        "face": "sad",
+        "do": "hold",
+        "prop": "phone"
+       }
+      ],
+      "cam": "medium:0"
+     }
+    },
+    {
+     "text": "Then the call just ended.",
+     "pause": 0.7,
+     "beat": {
+      "set": "insert",
+      "kind": "phone",
+      "from": "Room 4 Class",
+      "text": [
+       "Leo? You're frozen",
+       "We can't hear you!",
+       ">hello??",
+       ">can you hear me?",
+       "Call ended"
+      ]
+     }
+    },
+    {
+     "text": "By Thursday, nobody had called again. I figured they forgot about me.",
+     "pause": 0.5,
+     "speed": 0.95,
+     "beat": {
+      "set": "bedroom",
+      "time": "night",
+      "cast": [
+       {
+        "who": "leo",
+        "spot": "bed",
+        "face": "sad",
+        "do": "lie",
+        "prop": "blanket"
+       }
+      ],
+      "cam": "close:0"
+     }
+    },
+    {
+     "text": "Then on Friday morning, Mom threw open my curtains.",
+     "pause": 0.4,
+     "beat": {
+      "set": "bedroom",
+      "time": "morning",
+      "cast": [
+       {
+        "who": "leo",
+        "spot": "bedside",
+        "face": "surprised",
+        "do": "look_up"
+       },
+       {
+        "who": "leomom",
+        "spot": "A",
+        "face": "smile",
+        "do": "point"
+       }
+      ],
+      "cam": "two:0,1"
+     }
+    },
+    {
+     "text": "Leo, honey. You need to see this.",
+     "voice": "af_bella",
+     "pause": 0.8,
+     "beat": {
+      "set": "bedroom",
+      "time": "morning",
+      "cast": [
+       {
+        "who": "leomom",
+        "spot": "A",
+        "face": "talk",
+        "do": "talk"
+       },
+       {
+        "who": "leo",
+        "spot": "bedside",
+        "face": "surprised"
+       }
+      ],
+      "cam": "medium:0"
+     }
+    }
+   ]
+  },
+  {
+   "lines": [
+    {
+     "text": "My whole class was standing in the snow outside my window.",
+     "pause": 0.5,
+     "beat": {
+      "set": "street",
+      "time": "morning",
+      "weather": "snow",
+      "cast": [
+       {
+        "who": "marcus_w",
+        "spot": "A",
+        "face": "laugh",
+        "do": "hold",
+        "prop": "sign",
+        "propText": "WE"
+       },
+       {
+        "who": "danny_w",
+        "spot": "B",
+        "face": "laugh",
+        "do": "hold",
+        "prop": "sign",
+        "propText": "MISS"
+       },
+       {
+        "who": "sophie_c",
+        "spot": "C",
+        "face": "smile",
+        "do": "hold",
+        "prop": "sign",
+        "propText": "YOU"
+       },
+       {
+        "who": "k1",
+        "spot": "D",
+        "face": "laugh",
+        "do": "hold",
+        "prop": "sign",
+        "propText": "LEO!"
+       },
+       {
+        "who": "harlow_c",
+        "spot": "E",
+        "face": "smile",
+        "do": "wave"
+       }
+      ],
+      "cam": "wide",
+      "fx": [
+       "snow"
+      ]
+     }
+    },
+    {
+     "text": "If Leo can't come to class, then class comes to Leo.",
+     "voice": "af_sarah",
+     "pause": 0.4,
+     "beat": {
+      "set": "street",
+      "time": "morning",
+      "weather": "snow",
+      "cast": [
+       {
+        "who": "harlow_c",
+        "spot": "B",
+        "face": "talk",
+        "do": "talk"
+       },
+       {
+        "who": "marcus_w",
+        "spot": "A",
+        "face": "laugh",
+        "do": "cheer"
+       }
+      ],
+      "cam": "medium:0",
+      "fx": [
+       "snow"
+      ]
+     }
+    },
+    {
+     "text": "Mom let everyone inside, snowy boots and all.",
+     "pause": 0.4,
+     "beat": {
+      "set": "living",
+      "time": "day",
+      "cast": [
+       {
+        "who": "leo",
+        "spot": "couch1",
+        "face": "surprised",
+        "do": "sit",
+        "prop": "blanket"
+       },
+       {
+        "who": "marcus_w",
+        "spot": "A",
+        "face": "laugh",
+        "do": "walk_in"
+       },
+       {
+        "who": "danny_w",
+        "spot": "B",
+        "face": "laugh",
+        "do": "walk_in"
+       },
+       {
+        "who": "sophie_c",
+        "spot": "C",
+        "face": "smile",
+        "do": "walk_in"
+       },
+       {
+        "who": "harlow_c",
+        "spot": "door",
+        "face": "smile",
+        "do": "wave"
+       }
+      ],
+      "cam": "wide"
+     }
+    },
+    {
+     "text": "Ms. Harlow taught the whole spelling lesson right in our living room.",
+     "pause": 0.4,
+     "beat": {
+      "set": "living",
+      "time": "day",
+      "cast": [
+       {
+        "who": "harlow_c",
+        "spot": "A",
+        "face": "talk",
+        "do": "talk",
+        "prop": "book"
+       },
+       {
+        "who": "leo",
+        "spot": "couch1",
+        "face": "smile",
+        "do": "sit"
+       },
+       {
+        "who": "danny_w",
+        "spot": "floor",
+        "face": "smile",
+        "do": "sit"
+       },
+       {
+        "who": "k1",
+        "spot": "couch2",
+        "face": "smile",
+        "do": "sit"
+       }
+      ],
+      "cam": "medium:0"
+     }
+    },
+    {
+     "text": "Then everyone signed my cast.",
+     "pause": 0.7,
+     "beat": {
+      "set": "insert",
+      "kind": "drawing",
+      "text": [
+       "Get well soon Leo!",
+       "Fastest sledder - Marcus",
+       "Save me a cookie - Danny",
+       "We miss you - Ms. H",
+       "Room 4 loves you!"
+      ]
+     }
+    },
+    {
+     "text": "We saved your seat. Nobody's allowed to sit in it!",
+     "voice": "am_puck",
+     "age": "child",
+     "pause": 0.4,
+     "beat": {
+      "set": "living",
+      "time": "day",
+      "cast": [
+       {
+        "who": "marcus_w",
+        "spot": "B",
+        "face": "talk",
+        "do": "talk",
+        "facing": 1
+       },
+       {
+        "who": "leo",
+        "spot": "couch1",
+        "face": "laugh",
+        "do": "laugh"
+       }
+      ],
+      "cam": "medium:0"
+     }
+    },
+    {
+     "text": "Every Friday after that, my class came over for Lessons at Leo's.",
+     "pause": 0.5,
+     "beat": {
+      "set": "living",
+      "time": "day",
+      "cast": [
+       {
+        "who": "leo",
+        "spot": "couch1",
+        "face": "laugh",
+        "do": "laugh"
+       },
+       {
+        "who": "marcus_w",
+        "spot": "A",
+        "face": "laugh",
+        "do": "cheer"
+       },
+       {
+        "who": "danny_w",
+        "spot": "B",
+        "face": "laugh",
+        "do": "clap"
+       },
+       {
+        "who": "sophie_c",
+        "spot": "C",
+        "face": "smile",
+        "do": "clap"
+       },
+       {
+        "who": "harlow_c",
+        "spot": "door",
+        "face": "smile",
+        "do": "clap"
+       }
+      ],
+      "cam": "wide",
+      "fx": [
+       "confetti"
+      ]
+     }
+    },
+    {
+     "text": "Three weeks later, I finally walked back into class.",
+     "pause": 0.5,
+     "beat": {
+      "set": "classroom",
+      "time": "day",
+      "cast": [
+       {
+        "who": "leo",
+        "spot": "A",
+        "face": "smile",
+        "do": "walk_in"
+       },
+       {
+        "who": "harlow",
+        "spot": "front",
+        "face": "smile",
+        "do": "clap"
+       }
+      ],
+      "cam": "medium:0",
+      "extras": 10,
+      "extrasFace": "laugh",
+      "board": [
+       "Welcome Back",
+       "Leo!"
+      ]
+     }
+    },
+    {
+     "text": "In this town, everyone's going back to school. Now, so am I.",
+     "speed": 0.95,
+     "beat": {
+      "set": "classroom",
+      "time": "day",
+      "cast": [
+       {
+        "who": "leo",
+        "spot": "aisle",
+        "face": "laugh",
+        "do": "cheer"
+       },
+       {
+        "who": "marcus",
+        "spot": "A",
+        "face": "laugh",
+        "do": "cheer"
+       },
+       {
+        "who": "danny",
+        "spot": "B",
+        "face": "laugh",
+        "do": "clap"
+       },
+       {
+        "who": "harlow",
+        "spot": "front",
+        "face": "smile",
+        "do": "clap"
+       }
+      ],
+      "cam": "low:0",
+      "extras": 8,
+      "extrasFace": "laugh",
+      "board": [
+       "Welcome Back",
+       "Leo!"
+      ],
+      "fx": [
+       "confetti"
+      ]
+     }
+    }
+   ]
+  }
+ ]
+}

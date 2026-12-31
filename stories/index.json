@@ -280,5 +280,23 @@
   ],
   "part1_at": "2027-01-02T12:00:00-05:00",
   "made": "2026-12-27"
+ },
+ {
+  "id": "s3_leo",
+  "title": "Leo's lesson",
+  "theme": "boy who broke his leg sledding has to stay home while his class goes back to school after winter break and thinks they forgot him; the whole class shows up with letter signs, Ms. Harlow teaches the lesson in his living room, and everyone signs his cast",
+  "narrator": "am_echo:0.5+bm_lewis:0.5",
+  "characters": [
+   "leo",
+   "leomom",
+   "harlow_c",
+   "marcus_w",
+   "danny_w",
+   "sophie_c",
+   "k1",
+   "k2"
+  ],
+  "part1_at": "2027-01-02T20:00:00-05:00",
+  "made": "2026-12-30"
  }
 ]
