@@ -298,5 +298,25 @@
   ],
   "part1_at": "2027-01-02T20:00:00-05:00",
   "made": "2026-12-30"
+ },
+ {
+  "id": "s4_biscuitjob",
+  "title": "Biscuit's job",
+  "theme": "Biscuit, Mr. Ruiz's dog, is the only dog in town without a job; on the first icy school morning after break Mr. Ruiz slips and his stop sign slides away, Biscuit brings it back, and he becomes the official crossing helper",
+  "narrator": "am_adam",
+  "characters": [
+   "rex",
+   "pepper",
+   "scout",
+   "gus",
+   "june",
+   "lily_w",
+   "marcus_w",
+   "danny_w",
+   "k1",
+   "farmer"
+  ],
+  "part1_at": "2027-01-03T17:00:00-05:00",
+  "made": "2026-12-30"
  }
 ]

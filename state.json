@@ -1,6 +1,23 @@
 {
- "last_slot": "2027-01-03T12:00:00-05:00",
- "ready": [],
+ "last_slot": "2027-01-03T20:00:00-05:00",
+ "ready": [
+  {
+   "story": "s4_biscuitjob",
+   "part": 1,
+   "asset": "6b35d629d4a4df948b056ad8",
+   "dueAt": "2027-01-03T17:00:00-05:00",
+   "caption": "Every dog in town has a job except Biscuit, so on the first snowy morning back to school he followed Mr. Ruiz to work. What job would your dog have? 🐶👇 Part 2 at 8 PM on my page 👉 #inthistown #sadstory #storytime #blocktown",
+   "seconds": 33.7
+  },
+  {
+   "story": "s4_biscuitjob",
+   "part": 2,
+   "asset": "6b35d62ae91b07b2f6310620",
+   "dueAt": "2027-01-03T20:00:00-05:00",
+   "caption": "Tag someone whose dog is a hero 🐾 #inthistown #sadstory #storytime #blocktown",
+   "seconds": 30.5
+  }
+ ],
  "posted": [
   {
    "asset": "6b26d9297d05501a253b88df",
@@ -434,6 +451,15 @@
    ],
    "posts_created": 3,
    "problems": "Queued s3_hector p1+p2 and s3_jayletter p1 (Buffer now 10/10 scheduled, through Dec 31 noon ET). No Buffer errors; all sent posts went out within ~9 min of due time. add_repo tool not available but repo was already cloned with push access. upload_client_file refused in scheduled session; used upload_asset + PUT. No comments in the last 14 days. Followers 6, 30-day views 4,318: below monetization threshold. Only 1 story made (backlog reached 7)."
+  },
+  {
+   "date": "2026-12-30",
+   "stories_made": [
+    "s3_leo",
+    "s4_biscuitjob"
+   ],
+   "posts_created": 9,
+   "problems": "No runs were saved for Dec 28 or Dec 29, so Buffer had only 1 post scheduled (Dec 31 noon) when this run started. Queued all 7 ready items (s3_jayletter p2, s3_jonah p1+p2, s3_ruizgrand p1+p2, s3_owen p1+p2) plus s3_leo p1+p2. Buffer now 10/10 scheduled, through Jan 3 noon ET; s4_biscuitjob waits in ready. No Buffer errors; all sent posts went out within ~11 min of due time. add_repo not available but repo already cloned with push access. upload_client_file refused in scheduled session; used upload_asset + PUT. No comments in the last 14 days. Followers 6, 30-day views 5,545: below monetization threshold."
   }
  ],
  "monetize": {
