@@ -3,14 +3,6 @@
  "ready": [
   {
    "story": "s4_zoe",
-   "part": 1,
-   "asset": "6b3725e972f9a1108d008d01",
-   "dueAt": "2027-01-04T12:00:00-05:00",
-   "caption": "Her best friend moved away over winter break, so now she walks to school alone. Have you ever had a best friend move away? 👇 Part 2 at 5 PM on my page 👉 #inthistown #sadstory #storytime #blocktown",
-   "seconds": 36.9
-  },
-  {
-   "story": "s4_zoe",
    "part": 2,
    "asset": "6b3725e98396a525d2ac52c8",
    "dueAt": "2027-01-04T17:00:00-05:00",
@@ -407,6 +399,15 @@
    "caption": "Tag someone whose dog is a hero 🐾 #inthistown #sadstory #storytime #blocktown",
    "seconds": 30.5,
    "post": "6b3722544ded4d9c91be4d84"
+  },
+  {
+   "story": "s4_zoe",
+   "part": 1,
+   "asset": "6b3725e972f9a1108d008d01",
+   "dueAt": "2027-01-04T12:00:00-05:00",
+   "caption": "Her best friend moved away over winter break, so now she walks to school alone. Have you ever had a best friend move away? 👇 Part 2 at 5 PM on my page 👉 #inthistown #sadstory #storytime #blocktown",
+   "seconds": 36.9,
+   "post": "6b3726b91ce30ac4b7d4e097"
   }
  ],
  "runs": [
@@ -494,6 +495,15 @@
    ],
    "posts_created": 9,
    "problems": "No runs were saved for Dec 28 or Dec 29, so Buffer had only 1 post scheduled (Dec 31 noon) when this run started. Queued all 7 ready items (s3_jayletter p2, s3_jonah p1+p2, s3_ruizgrand p1+p2, s3_owen p1+p2) plus s3_leo p1+p2. Buffer now 10/10 scheduled, through Jan 3 noon ET; s4_biscuitjob waits in ready. No Buffer errors; all sent posts went out within ~11 min of due time. add_repo not available but repo already cloned with push access. upload_client_file refused in scheduled session; used upload_asset + PUT. No comments in the last 14 days. Followers 6, 30-day views 5,545: below monetization threshold."
+  },
+  {
+   "date": "2026-12-31",
+   "stories_made": [
+    "s4_zoe",
+    "s4_nia"
+   ],
+   "posts_created": 3,
+   "problems": "Queued s4_biscuitjob p1+p2 and s4_zoe p1 (Buffer now 10/10 scheduled, through Jan 4 noon ET); s4_zoe p2 and s4_nia p1+p2 wait in ready. No Buffer errors; all sent posts went out within ~11 min of due time. add_repo not available but repo already cloned with push access. upload_client_file refused in scheduled session; used upload_asset + PUT. Note: files copied to /mnt/user-data/outputs grow ~5.9 KB after copy, so PUT the original out/<id>/partN.mp4 instead. No comments in the last 14 days. Followers 6, 30-day views 5,951: below monetization threshold."
   }
  ],
  "monetize": {
