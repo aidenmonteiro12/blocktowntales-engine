@@ -336,5 +336,24 @@
   ],
   "part1_at": "2027-01-04T12:00:00-05:00",
   "made": "2026-12-31"
+ },
+ {
+  "id": "s4_nia",
+  "title": "Nia's dance",
+  "theme": "teen girl's truck-driver dad promises to make the school's Snowflake Dance but a snowstorm closes the highway; she sits alone in the hallway until he arrives just before the last song, having followed the snowplow all the way, and she teaches him the steps",
+  "narrator": "af_nova:0.65+af_jessica:0.35",
+  "characters": [
+   "nia",
+   "nia_d",
+   "niadad",
+   "nana",
+   "plow",
+   "g1",
+   "g2",
+   "d1",
+   "d2"
+  ],
+  "part1_at": "2027-01-04T20:00:00-05:00",
+  "made": "2026-12-31"
  }
 ]

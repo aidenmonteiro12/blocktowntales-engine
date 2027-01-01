@@ -1,5 +1,5 @@
 {
- "last_slot": "2027-01-04T17:00:00-05:00",
+ "last_slot": "2027-01-05T12:00:00-05:00",
  "ready": [
   {
    "story": "s4_zoe",
@@ -16,6 +16,22 @@
    "dueAt": "2027-01-04T17:00:00-05:00",
    "caption": "Tag the friend who'd leave you a jar of notes 💌 #inthistown #sadstory #storytime #blocktown",
    "seconds": 33.3
+  },
+  {
+   "story": "s4_nia",
+   "part": 1,
+   "asset": "6b372690a48f01aa3e24a854",
+   "dueAt": "2027-01-04T20:00:00-05:00",
+   "caption": "Her dad drives trucks across the country and promised he'd be home for the school's Snowflake Dance, then a snowstorm closed the highway. Would you have waited for him? 👇 Part 2 tomorrow at noon on my page 👉 #inthistown #sadstory #storytime #blocktown",
+   "seconds": 33.8
+  },
+  {
+   "story": "s4_nia",
+   "part": 2,
+   "asset": "6b37269000d17fdba37e3c5b",
+   "dueAt": "2027-01-05T12:00:00-05:00",
+   "caption": "Tag a dad who'd drive through a blizzard for you ❄️ #inthistown #sadstory #storytime #blocktown",
+   "seconds": 29.9
   }
  ],
  "posted": [
