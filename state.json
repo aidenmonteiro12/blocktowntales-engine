@@ -1,23 +1,6 @@
 {
  "last_slot": "2027-01-03T20:00:00-05:00",
- "ready": [
-  {
-   "story": "s4_biscuitjob",
-   "part": 1,
-   "asset": "6b35d629d4a4df948b056ad8",
-   "dueAt": "2027-01-03T17:00:00-05:00",
-   "caption": "Every dog in town has a job except Biscuit, so on the first snowy morning back to school he followed Mr. Ruiz to work. What job would your dog have? 🐶👇 Part 2 at 8 PM on my page 👉 #inthistown #sadstory #storytime #blocktown",
-   "seconds": 33.7
-  },
-  {
-   "story": "s4_biscuitjob",
-   "part": 2,
-   "asset": "6b35d62ae91b07b2f6310620",
-   "dueAt": "2027-01-03T20:00:00-05:00",
-   "caption": "Tag someone whose dog is a hero 🐾 #inthistown #sadstory #storytime #blocktown",
-   "seconds": 30.5
-  }
- ],
+ "ready": [],
  "posted": [
   {
    "asset": "6b26d9297d05501a253b88df",
@@ -373,6 +356,24 @@
    "caption": "Tag the classmate who'd show up at your door 📚 #inthistown #sadstory #storytime #blocktown",
    "seconds": 34.9,
    "post": "6b35d5a32d966fc1e3fbaba7"
+  },
+  {
+   "story": "s4_biscuitjob",
+   "part": 1,
+   "asset": "6b35d629d4a4df948b056ad8",
+   "dueAt": "2027-01-03T17:00:00-05:00",
+   "caption": "Every dog in town has a job except Biscuit, so on the first snowy morning back to school he followed Mr. Ruiz to work. What job would your dog have? 🐶👇 Part 2 at 8 PM on my page 👉 #inthistown #sadstory #storytime #blocktown",
+   "seconds": 33.7,
+   "post": "6b37225085d68a419c009c79"
+  },
+  {
+   "story": "s4_biscuitjob",
+   "part": 2,
+   "asset": "6b35d62ae91b07b2f6310620",
+   "dueAt": "2027-01-03T20:00:00-05:00",
+   "caption": "Tag someone whose dog is a hero 🐾 #inthistown #sadstory #storytime #blocktown",
+   "seconds": 30.5,
+   "post": "6b3722544ded4d9c91be4d84"
   }
  ],
  "runs": [
