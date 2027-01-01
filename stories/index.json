@@ -318,5 +318,23 @@
   ],
   "part1_at": "2027-01-03T17:00:00-05:00",
   "made": "2026-12-30"
+ },
+ {
+  "id": "s4_zoe",
+  "title": "Zoe's jar of notes",
+  "theme": "girl's best friend moves away over winter break and she walks to school alone; the jar of notes her friend left tells her to say hi to quiet Sophie, who her friend also told about her, and they become best friends",
+  "narrator": "af_alloy:0.6+af_river:0.4",
+  "characters": [
+   "zoe",
+   "zoe_c",
+   "maya_c",
+   "sophie_c",
+   "marcus_w",
+   "danny_w",
+   "k1",
+   "k2"
+  ],
+  "part1_at": "2027-01-04T12:00:00-05:00",
+  "made": "2026-12-31"
  }
 ]

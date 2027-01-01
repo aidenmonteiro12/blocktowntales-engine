@@ -1,0 +1,502 @@
+{
+ "id": "s4_zoe",
+ "title": "Zoe's jar of notes",
+ "label": "zoe's story",
+ "narrator": "af_alloy:0.6+af_river:0.4",
+ "narrator_age": "child",
+ "key": 2,
+ "hook1": "my best friend\nmoved away\nover break",
+ "hook2": "the note wasn't\nabout her\nat all",
+ "caption1": "Her best friend moved away over winter break, so now she walks to school alone. Have you ever had a best friend move away? 👇",
+ "caption2": "Tag the friend who'd leave you a jar of notes 💌",
+ "theme": "girl's best friend moves away over winter break and she walks to school alone; the jar of notes her friend left tells her to say hi to quiet Sophie, who her friend also told about her, and they become best friends",
+ "characters": {
+  "zoe": {
+   "base": "kid3",
+   "shirt": "#f08a24",
+   "pants": "#34343f",
+   "skin": "#c68e62",
+   "hair": "long",
+   "hairColor": "#2a1a10",
+   "face": "neutral"
+  },
+  "zoe_c": {
+   "base": "kid3",
+   "shirt": "#f08a24",
+   "pants": "#34343f",
+   "skin": "#c68e62",
+   "hair": "long",
+   "hairColor": "#2a1a10",
+   "coat": "#f08a24",
+   "beanie": "#f2f2f2",
+   "face": "neutral"
+  },
+  "maya_c": {
+   "base": "kid2",
+   "shirt": "#7a5ad0",
+   "pants": "#333340",
+   "skin": "#f7dcc0",
+   "hair": "bun",
+   "hairColor": "#c08040",
+   "coat": "#7a5ad0"
+  },
+  "sophie_c": {
+   "base": "sophie",
+   "coat": "#3a8fc0"
+  },
+  "marcus_w": {
+   "base": "marcus",
+   "coat": "#2f6fd0"
+  },
+  "danny_w": {
+   "base": "danny",
+   "coat": "#2a7a5a",
+   "beanie": "#e0a030"
+  },
+  "k1": {
+   "base": "kid0",
+   "coat": "#c0392b",
+   "beanie": "#f2f2f2"
+  },
+  "k2": {
+   "base": "kid5",
+   "coat": "#8a3ab0"
+  }
+ },
+ "parts": [
+  {
+   "lines": [
+    {
+     "text": "In this town, everyone walks to school with their best friend.",
+     "pause": 0.3,
+     "beat": {
+      "set": "street",
+      "time": "morning",
+      "weather": "snow",
+      "cast": [
+       {
+        "who": "marcus_w",
+        "spot": "A",
+        "face": "laugh",
+        "do": "walk",
+        "prop": "backpack"
+       },
+       {
+        "who": "danny_w",
+        "spot": "A",
+        "face": "laugh",
+        "do": "walk",
+        "prop": "backpack"
+       },
+       {
+        "who": "k1",
+        "spot": "C",
+        "face": "smile",
+        "do": "walk",
+        "prop": "backpack"
+       },
+       {
+        "who": "k2",
+        "spot": "C",
+        "face": "laugh",
+        "do": "walk",
+        "prop": "backpack"
+       }
+      ],
+      "cam": "wide",
+      "extras": 4,
+      "extrasFace": "smile",
+      "fx": [
+       "snow"
+      ]
+     }
+    },
+    {
+     "text": "Except for me.",
+     "pause": 0.6,
+     "speed": 0.95,
+     "beat": {
+      "set": "street",
+      "time": "morning",
+      "weather": "snow",
+      "cast": [
+       {
+        "who": "zoe_c",
+        "spot": "B",
+        "face": "sad",
+        "do": "look_down",
+        "prop": "backpack"
+       }
+      ],
+      "cam": "close:0",
+      "fx": [
+       "snow"
+      ]
+     }
+    },
+    {
+     "text": "My best friend Maya moved away over winter break. Three states away.",
+     "pause": 0.4,
+     "beat": {
+      "set": "street",
+      "time": "day",
+      "weather": "snow",
+      "cast": [
+       {
+        "who": "zoe_c",
+        "spot": "B",
+        "face": "cry",
+        "do": "look_down"
+       },
+       {
+        "who": "maya_c",
+        "spot": "B",
+        "face": "sad",
+        "do": "wave"
+       }
+      ],
+      "cam": "two:0,1",
+      "fx": [
+       "snow"
+      ]
+     }
+    },
+    {
+     "text": "We walked to school together every single day since kindergarten.",
+     "pause": 0.4,
+     "beat": {
+      "set": "school",
+      "time": "morning",
+      "sign": "Maple Elementary",
+      "cast": [
+       {
+        "who": "zoe_c",
+        "spot": "B",
+        "face": "laugh",
+        "do": "walk",
+        "prop": "backpack"
+       },
+       {
+        "who": "maya_c",
+        "spot": "C",
+        "face": "laugh",
+        "do": "walk",
+        "prop": "backpack"
+       }
+      ],
+      "cam": "two:0,1",
+      "grade": "warm"
+     }
+    },
+    {
+     "text": "Now her desk in class just sits there, empty.",
+     "pause": 0.5,
+     "speed": 0.95,
+     "beat": {
+      "set": "classroom",
+      "time": "day",
+      "cast": [
+       {
+        "who": "zoe",
+        "spot": "desk2",
+        "face": "sad",
+        "do": "look_down"
+       }
+      ],
+      "cam": "medium:0",
+      "extras": 6,
+      "board": [
+       "Welcome Back!",
+       "Happy New Year"
+      ]
+     }
+    },
+    {
+     "text": "At lunch, I sat by myself and pretended to read.",
+     "pause": 0.4,
+     "beat": {
+      "set": "cafeteria",
+      "time": "day",
+      "cast": [
+       {
+        "who": "zoe",
+        "spot": "seat2",
+        "face": "sad",
+        "do": "hold",
+        "prop": "book"
+       }
+      ],
+      "cam": "medium:0",
+      "extras": 5,
+      "extrasFace": "laugh"
+     }
+    },
+    {
+     "text": "Before she left, Maya gave me a jar. Open one note every morning, she said.",
+     "pause": 0.4,
+     "beat": {
+      "set": "bedroom",
+      "time": "night",
+      "cast": [
+       {
+        "who": "zoe",
+        "spot": "bedside",
+        "face": "sad",
+        "do": "hold",
+        "prop": "jar"
+       }
+      ],
+      "cam": "medium:0"
+     }
+    },
+    {
+     "text": "But I was too sad to open a single one.",
+     "pause": 0.5,
+     "speed": 0.92,
+     "beat": {
+      "set": "bedroom",
+      "time": "night",
+      "cast": [
+       {
+        "who": "zoe",
+        "spot": "bedside",
+        "face": "cry",
+        "do": "look_down",
+        "prop": "jar"
+       }
+      ],
+      "cam": "close:0"
+     }
+    },
+    {
+     "text": "Then on Friday, I finally opened the first note. And it wasn't about Maya at all.",
+     "pause": 0.8,
+     "beat": {
+      "set": "bedroom",
+      "time": "morning",
+      "cast": [
+       {
+        "who": "zoe",
+        "spot": "bedside",
+        "face": "surprised",
+        "do": "hold",
+        "prop": "paper"
+       }
+      ],
+      "cam": "close:0"
+     }
+    }
+   ]
+  },
+  {
+   "lines": [
+    {
+     "text": "It said, say hi to the quiet girl by the window. She eats alone too.",
+     "pause": 0.6,
+     "beat": {
+      "set": "insert",
+      "kind": "note",
+      "text": [
+       "Zoe,",
+       "Say hi to the quiet",
+       "girl by the window.",
+       "She eats alone too.",
+       "Love, Maya"
+      ]
+     }
+    },
+    {
+     "text": "Sophie. She sat by the window every lunch. I'd never even talked to her.",
+     "pause": 0.4,
+     "beat": {
+      "set": "cafeteria",
+      "time": "day",
+      "cast": [
+       {
+        "who": "sophie",
+        "spot": "seat4",
+        "face": "sad",
+        "do": "look_down"
+       }
+      ],
+      "cam": "close:0",
+      "extras": 5,
+      "extrasFace": "laugh"
+     }
+    },
+    {
+     "text": "So on Monday, I put my tray down right next to hers.",
+     "pause": 0.4,
+     "beat": {
+      "set": "cafeteria",
+      "time": "day",
+      "cast": [
+       {
+        "who": "zoe",
+        "spot": "seat3",
+        "face": "soft",
+        "do": "sit"
+       },
+       {
+        "who": "sophie",
+        "spot": "seat4",
+        "face": "surprised",
+        "do": "sit"
+       }
+      ],
+      "cam": "two:0,1",
+      "extras": 5
+     }
+    },
+    {
+     "text": "Hi. I'm Zoe. Maya said I should say hi.",
+     "pause": 0.4,
+     "beat": {
+      "set": "cafeteria",
+      "time": "day",
+      "cast": [
+       {
+        "who": "zoe",
+        "spot": "seat3",
+        "face": "talk",
+        "do": "talk"
+       },
+       {
+        "who": "sophie",
+        "spot": "seat4",
+        "face": "soft",
+        "do": "sit"
+       }
+      ],
+      "cam": "medium:0",
+      "extras": 5
+     }
+    },
+    {
+     "text": "Maya told me about you too. She said we'd be best friends.",
+     "voice": "af_jessica",
+     "age": "child",
+     "pause": 0.6,
+     "beat": {
+      "set": "cafeteria",
+      "time": "day",
+      "cast": [
+       {
+        "who": "sophie",
+        "spot": "seat4",
+        "face": "talk",
+        "do": "talk"
+       },
+       {
+        "who": "zoe",
+        "spot": "seat3",
+        "face": "surprised",
+        "do": "sit"
+       }
+      ],
+      "cam": "medium:0",
+      "extras": 5
+     }
+    },
+    {
+     "text": "Every morning after that, we opened one of Maya's notes together.",
+     "pause": 0.4,
+     "beat": {
+      "set": "street",
+      "time": "morning",
+      "weather": "snow",
+      "cast": [
+       {
+        "who": "zoe_c",
+        "spot": "B",
+        "face": "laugh",
+        "do": "hold",
+        "prop": "jar"
+       },
+       {
+        "who": "sophie_c",
+        "spot": "B",
+        "face": "laugh",
+        "do": "laugh",
+        "prop": "backpack"
+       }
+      ],
+      "cam": "two:0,1",
+      "fx": [
+       "snow"
+      ]
+     }
+    },
+    {
+     "text": "And every Sunday, we called Maya. All three of us, laughing.",
+     "pause": 0.4,
+     "beat": {
+      "set": "bedroom",
+      "time": "day",
+      "cast": [
+       {
+        "who": "zoe",
+        "spot": "A",
+        "face": "laugh",
+        "do": "laugh",
+        "prop": "phone"
+       },
+       {
+        "who": "sophie",
+        "spot": "B",
+        "face": "laugh",
+        "do": "wave"
+       }
+      ],
+      "cam": "two:0,1"
+     }
+    },
+    {
+     "text": "In this town, everyone walks to school with their best friend. Now, so do I.",
+     "speed": 0.95,
+     "beat": {
+      "set": "school",
+      "time": "morning",
+      "weather": "snow",
+      "sign": "Maple Elementary",
+      "cast": [
+       {
+        "who": "zoe_c",
+        "spot": "C",
+        "face": "laugh",
+        "do": "handhold",
+        "with": 1,
+        "prop": "backpack"
+       },
+       {
+        "who": "sophie_c",
+        "spot": "C",
+        "face": "laugh",
+        "do": "handhold",
+        "with": 0,
+        "prop": "backpack"
+       },
+       {
+        "who": "marcus_w",
+        "spot": "A",
+        "face": "laugh",
+        "do": "wave"
+       },
+       {
+        "who": "danny_w",
+        "spot": "E",
+        "face": "smile",
+        "do": "wave"
+       }
+      ],
+      "cam": "two:0,1",
+      "fx": [
+       "snow",
+       "confetti"
+      ]
+     }
+    }
+   ]
+  }
+ ]
+}

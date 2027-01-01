@@ -1,0 +1,495 @@
+{
+ "id": "s4_nia",
+ "title": "Nia's dance",
+ "label": "nia's story",
+ "narrator": "af_nova:0.65+af_jessica:0.35",
+ "narrator_age": "teen",
+ "key": -2,
+ "hook1": "dad promised\nhe'd make it\nthis year",
+ "hook2": "i heard boots\nin the hallway",
+ "caption1": "Her dad drives trucks across the country and promised he'd be home for the school's Snowflake Dance, then a snowstorm closed the highway. Would you have waited for him? 👇",
+ "caption2": "Tag a dad who'd drive through a blizzard for you ❄️",
+ "theme": "teen girl's truck-driver dad promises to make the school's Snowflake Dance but a snowstorm closes the highway; she sits alone in the hallway until he arrives just before the last song, having followed the snowplow all the way, and she teaches him the steps",
+ "characters": {
+  "nia": {
+   "base": "kid4",
+   "shirt": "#3aa0a0",
+   "pants": "#2a2a38",
+   "skin": "#8a5a3c",
+   "hair": "long",
+   "hairColor": "#1a1010",
+   "hoodie": true,
+   "face": "neutral"
+  },
+  "nia_d": {
+   "base": "kid4",
+   "shirt": "#3aa0a0",
+   "skin": "#8a5a3c",
+   "hair": "long",
+   "hairColor": "#1a1010",
+   "dress": true,
+   "face": "neutral"
+  },
+  "niadad": {
+   "base": "adult2",
+   "shirt": "#5a7a3a",
+   "pants": "#3a3a48",
+   "skin": "#8a5a3c",
+   "hair": "short",
+   "hairColor": "#1a1010",
+   "coat": "#b86a2a",
+   "cap": "#3a5a9a"
+  },
+  "nana": {
+   "base": "adult3",
+   "shirt": "#c06080",
+   "pants": "#4a4050",
+   "skin": "#8a5a3c",
+   "hair": "bun",
+   "hairColor": "#d8d8d8",
+   "glasses": true
+  },
+  "plow": {
+   "base": "adult5",
+   "shirt": "#444444",
+   "skin": "#f0c8a0",
+   "coat": "#f08a24",
+   "beanie": "#333333"
+  },
+  "g1": {
+   "base": "kid1",
+   "shirt": "#e890b0",
+   "skin": "#f7dcc0",
+   "hair": "long",
+   "hairColor": "#c08040",
+   "dress": true
+  },
+  "g2": {
+   "base": "kid2",
+   "shirt": "#b0a0f0",
+   "skin": "#d9a77e",
+   "hair": "bun",
+   "hairColor": "#3a2214",
+   "dress": true
+  },
+  "d1": {
+   "base": "adult0",
+   "shirt": "#3a5a8a",
+   "skin": "#f7dcc0"
+  },
+  "d2": {
+   "base": "adult1",
+   "shirt": "#6a3a3a",
+   "skin": "#d9a77e"
+  }
+ },
+ "parts": [
+  {
+   "lines": [
+    {
+     "text": "In this town, everyone dances with their dad at the Snowflake Dance.",
+     "pause": 0.3,
+     "beat": {
+      "set": "stage",
+      "time": "night",
+      "sign": "Snowflake Dance",
+      "crowd": false,
+      "cast": [
+       {
+        "who": "g1",
+        "spot": "stageL",
+        "face": "laugh",
+        "do": "handhold",
+        "with": 1
+       },
+       {
+        "who": "d1",
+        "spot": "stageL",
+        "face": "laugh",
+        "do": "handhold",
+        "with": 0
+       },
+       {
+        "who": "g2",
+        "spot": "stageR",
+        "face": "laugh",
+        "do": "handhold",
+        "with": 3
+       },
+       {
+        "who": "d2",
+        "spot": "stageR",
+        "face": "smile",
+        "do": "handhold",
+        "with": 2
+       }
+      ],
+      "cam": "wide",
+      "spotlight": false
+     }
+    },
+    {
+     "text": "Except for me.",
+     "pause": 0.6,
+     "speed": 0.95,
+     "beat": {
+      "set": "hallway",
+      "time": "night",
+      "sign": "Snowflake Dance",
+      "cast": [
+       {
+        "who": "nia_d",
+        "spot": "A",
+        "face": "sad",
+        "do": "look_down"
+       }
+      ],
+      "cam": "close:0"
+     }
+    },
+    {
+     "text": "My dad drives a big truck all over the country. He's gone weeks at a time.",
+     "pause": 0.4,
+     "beat": {
+      "set": "living",
+      "time": "day",
+      "photo": "Dad & Nia",
+      "cast": [
+       {
+        "who": "nia",
+        "spot": "couch1",
+        "face": "sad",
+        "do": "hold",
+        "prop": "phone"
+       }
+      ],
+      "cam": "medium:0"
+     }
+    },
+    {
+     "text": "But this year, he promised. He'd be home for the dance.",
+     "pause": 0.4,
+     "beat": {
+      "set": "living",
+      "time": "day",
+      "cast": [
+       {
+        "who": "nia",
+        "spot": "B",
+        "face": "laugh",
+        "do": "cheer"
+       },
+       {
+        "who": "niadad",
+        "spot": "B",
+        "face": "smile",
+        "do": "point"
+       }
+      ],
+      "cam": "two:0,1",
+      "grade": "warm"
+     }
+    },
+    {
+     "text": "I bought a dress. I even practiced the steps with Grandma.",
+     "pause": 0.4,
+     "beat": {
+      "set": "bedroom",
+      "time": "day",
+      "cast": [
+       {
+        "who": "nia_d",
+        "spot": "A",
+        "face": "laugh",
+        "do": "handhold",
+        "with": 1
+       },
+       {
+        "who": "nana",
+        "spot": "A",
+        "face": "laugh",
+        "do": "handhold",
+        "with": 0
+       }
+      ],
+      "cam": "two:0,1"
+     }
+    },
+    {
+     "text": "Then the night of the dance, the snowstorm hit.",
+     "pause": 0.5,
+     "beat": {
+      "set": "street",
+      "time": "night",
+      "weather": "snow",
+      "cast": [
+       {
+        "who": "nia_d",
+        "spot": "B",
+        "face": "sad",
+        "do": "shiver"
+       }
+      ],
+      "cam": "medium:0",
+      "fx": [
+       "snow"
+      ]
+     }
+    },
+    {
+     "text": "And Dad texted me.",
+     "pause": 0.7,
+     "beat": {
+      "set": "insert",
+      "kind": "phone",
+      "from": "Dad",
+      "text": [
+       "Highway's closed, kiddo.",
+       "I'm so sorry.",
+       "I'm still 200 miles away.",
+       ">it's ok dad",
+       ">just be safe"
+      ]
+     }
+    },
+    {
+     "text": "So I went to the dance anyway, and sat in the hallway by myself.",
+     "pause": 0.5,
+     "speed": 0.95,
+     "beat": {
+      "set": "hallway",
+      "time": "night",
+      "sign": "Snowflake Dance",
+      "cast": [
+       {
+        "who": "nia_d",
+        "spot": "floor",
+        "face": "cry",
+        "do": "sit"
+       }
+      ],
+      "cam": "medium:0"
+     }
+    },
+    {
+     "text": "Then, right before the last song, I heard heavy boots coming down the hall.",
+     "pause": 0.8,
+     "beat": {
+      "set": "hallway",
+      "time": "night",
+      "sign": "Snowflake Dance",
+      "cast": [
+       {
+        "who": "nia_d",
+        "spot": "floor",
+        "face": "surprised",
+        "do": "look_up"
+       }
+      ],
+      "cam": "close:0"
+     }
+    }
+   ]
+  },
+  {
+   "lines": [
+    {
+     "text": "It was my dad. Covered in snow, still in his work boots.",
+     "pause": 0.5,
+     "beat": {
+      "set": "hallway",
+      "time": "night",
+      "sign": "Snowflake Dance",
+      "cast": [
+       {
+        "who": "nia_d",
+        "spot": "A",
+        "face": "surprised",
+        "do": "stand"
+       },
+       {
+        "who": "niadad",
+        "spot": "A",
+        "face": "smile",
+        "do": "stand"
+       }
+      ],
+      "cam": "two:0,1"
+     }
+    },
+    {
+     "text": "Dad? How did you get here?",
+     "pause": 0.4,
+     "beat": {
+      "set": "hallway",
+      "time": "night",
+      "cast": [
+       {
+        "who": "nia_d",
+        "spot": "A",
+        "face": "happycry",
+        "do": "talk"
+       }
+      ],
+      "cam": "close:0"
+     }
+    },
+    {
+     "text": "A snowplow was clearing the road. I followed it the whole way. I wasn't missing this.",
+     "voice": "bm_george:0.6+am_fenrir:0.4",
+     "pause": 0.5,
+     "beat": {
+      "set": "hallway",
+      "time": "night",
+      "cast": [
+       {
+        "who": "niadad",
+        "spot": "B",
+        "face": "talk",
+        "do": "talk"
+       }
+      ],
+      "cam": "medium:0"
+     }
+    },
+    {
+     "text": "The plow driver even waved from the door.",
+     "pause": 0.4,
+     "beat": {
+      "set": "school",
+      "time": "night",
+      "weather": "snow",
+      "cast": [
+       {
+        "who": "plow",
+        "spot": "door",
+        "face": "laugh",
+        "do": "wave"
+       }
+      ],
+      "cam": "medium:0",
+      "fx": [
+       "snow"
+      ]
+     }
+    },
+    {
+     "text": "Dad didn't know a single step. So I taught him, right there.",
+     "pause": 0.4,
+     "beat": {
+      "set": "stage",
+      "time": "night",
+      "sign": "Snowflake Dance",
+      "crowd": false,
+      "cast": [
+       {
+        "who": "nia_d",
+        "spot": "stage",
+        "face": "laugh",
+        "do": "handhold",
+        "with": 1
+       },
+       {
+        "who": "niadad",
+        "spot": "stage",
+        "face": "laugh",
+        "do": "handhold",
+        "with": 0
+       }
+      ],
+      "cam": "two:0,1",
+      "spotlight": false
+     }
+    },
+    {
+     "text": "We danced the last song together, snowy boots and all.",
+     "pause": 0.5,
+     "beat": {
+      "set": "stage",
+      "time": "night",
+      "sign": "Snowflake Dance",
+      "crowdDo": "clap",
+      "crowdFace": "smile",
+      "cast": [
+       {
+        "who": "nia_d",
+        "spot": "stage",
+        "face": "laugh",
+        "do": "handhold",
+        "with": 1
+       },
+       {
+        "who": "niadad",
+        "spot": "stage",
+        "face": "happycry",
+        "do": "handhold",
+        "with": 0
+       }
+      ],
+      "cam": "wide",
+      "spotlight": false
+     }
+    },
+    {
+     "text": "Everyone cheered. Even the plow driver came inside to clap.",
+     "pause": 0.5,
+     "beat": {
+      "set": "hallway",
+      "time": "night",
+      "sign": "Snowflake Dance",
+      "cast": [
+       {
+        "who": "plow",
+        "spot": "B",
+        "face": "laugh",
+        "do": "clap"
+       },
+       {
+        "who": "g1",
+        "spot": "A",
+        "face": "laugh",
+        "do": "cheer"
+       }
+      ],
+      "cam": "two:0,1",
+      "fx": [
+       "confetti"
+      ]
+     }
+    },
+    {
+     "text": "In this town, everyone dances with their dad. Now, so do I.",
+     "speed": 0.95,
+     "beat": {
+      "set": "stage",
+      "time": "night",
+      "sign": "Snowflake Dance",
+      "crowdDo": "clap",
+      "crowdFace": "laugh",
+      "cast": [
+       {
+        "who": "nia_d",
+        "spot": "stage",
+        "face": "laugh",
+        "do": "handhold",
+        "with": 1
+       },
+       {
+        "who": "niadad",
+        "spot": "stage",
+        "face": "laugh",
+        "do": "handhold",
+        "with": 0
+       }
+      ],
+      "cam": "two:0,1",
+      "fx": [
+       "confetti"
+      ],
+      "spotlight": false
+     }
+    }
+   ]
+  }
+ ]
+}

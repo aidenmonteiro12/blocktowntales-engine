@@ -1,6 +1,23 @@
 {
- "last_slot": "2027-01-03T20:00:00-05:00",
- "ready": [],
+ "last_slot": "2027-01-04T17:00:00-05:00",
+ "ready": [
+  {
+   "story": "s4_zoe",
+   "part": 1,
+   "asset": "6b3725e972f9a1108d008d01",
+   "dueAt": "2027-01-04T12:00:00-05:00",
+   "caption": "Her best friend moved away over winter break, so now she walks to school alone. Have you ever had a best friend move away? 👇 Part 2 at 5 PM on my page 👉 #inthistown #sadstory #storytime #blocktown",
+   "seconds": 36.9
+  },
+  {
+   "story": "s4_zoe",
+   "part": 2,
+   "asset": "6b3725e98396a525d2ac52c8",
+   "dueAt": "2027-01-04T17:00:00-05:00",
+   "caption": "Tag the friend who'd leave you a jar of notes 💌 #inthistown #sadstory #storytime #blocktown",
+   "seconds": 33.3
+  }
+ ],
  "posted": [
   {
    "asset": "6b26d9297d05501a253b88df",
