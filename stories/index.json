@@ -371,5 +371,25 @@
   ],
   "part1_at": "2027-01-05T17:00:00-05:00",
   "made": "2027-01-01"
+ },
+ {
+  "id": "s4_andre",
+  "title": "Coach Andre",
+  "theme": "teen cut from the winter soccer team three years in a row practices alone at the park every night; the coach sees him and asks him to coach the little kids' team (with Lily and Mia), who score their first goal and call him Coach Andre",
+  "narrator": "bm_fable:0.5+bm_daniel:0.5",
+  "characters": [
+   "andre",
+   "andre_w",
+   "coach",
+   "andredad",
+   "p1",
+   "p2",
+   "lily_w",
+   "mia_w",
+   "t1",
+   "t2"
+  ],
+  "part1_at": "2027-01-06T12:00:00-05:00",
+  "made": "2027-01-01"
  }
 ]

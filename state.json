@@ -1,5 +1,5 @@
 {
- "last_slot": "2027-01-05T20:00:00-05:00",
+ "last_slot": "2027-01-06T17:00:00-05:00",
  "ready": [
   {
    "story": "s4_lina",
@@ -16,6 +16,22 @@
    "dueAt": "2027-01-05T20:00:00-05:00",
    "caption": "Tag someone whose family recipe brings everyone together 🥟 #inthistown #sadstory #storytime #blocktown",
    "seconds": 33.7
+  },
+  {
+   "story": "s4_andre",
+   "part": 1,
+   "asset": "6b3877cca48f01aa3e26c192",
+   "dueAt": "2027-01-06T12:00:00-05:00",
+   "caption": "He got cut from the soccer team three years in a row, so he practiced alone in the snow every night. Have you ever not made the team? 👇 Part 2 at 5 PM on my page 👉 #inthistown #sadstory #storytime #blocktown",
+   "seconds": 30.0
+  },
+  {
+   "story": "s4_andre",
+   "part": 2,
+   "asset": "6b3877ccab26feef8bb59045",
+   "dueAt": "2027-01-06T17:00:00-05:00",
+   "caption": "Tag the coach who believed in you ⚽ #inthistown #sadstory #storytime #blocktown",
+   "seconds": 29.7
   }
  ],
  "posted": [
