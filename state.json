@@ -539,6 +539,15 @@
    ],
    "posts_created": 3,
    "problems": "Queued s4_biscuitjob p1+p2 and s4_zoe p1 (Buffer now 10/10 scheduled, through Jan 4 noon ET); s4_zoe p2 and s4_nia p1+p2 wait in ready. No Buffer errors; all sent posts went out within ~11 min of due time. add_repo not available but repo already cloned with push access. upload_client_file refused in scheduled session; used upload_asset + PUT. Note: files copied to /mnt/user-data/outputs grow ~5.9 KB after copy, so PUT the original out/<id>/partN.mp4 instead. No comments in the last 14 days. Followers 6, 30-day views 5,951: below monetization threshold."
+  },
+  {
+   "date": "2027-01-01",
+   "stories_made": [
+    "s4_lina",
+    "s4_andre"
+   ],
+   "posts_created": 3,
+   "problems": "Queued s4_zoe p2 and s4_nia p1+p2 (Buffer now 10/10 scheduled, through Jan 5 noon ET); s4_lina p1+p2 and s4_andre p1+p2 wait in ready. No Buffer errors; all sent posts went out within ~10 min of due time. add_repo not available but repo already cloned with push access. Used upload_asset + PUT of the original out/<id>/partN.mp4. No comments in the last 14 days. Followers 6, 30-day views 5,951: below monetization threshold."
   }
  ],
  "monetize": {
