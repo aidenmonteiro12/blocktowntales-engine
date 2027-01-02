@@ -1,0 +1,542 @@
+{
+ "id": "s4_lina",
+ "title": "Lina's Family Night",
+ "label": "lina's story",
+ "narrator": "bf_lily:0.6+af_alloy:0.4",
+ "narrator_age": "child",
+ "key": -2,
+ "hook1": "she says her\nenglish isn't\ngood enough",
+ "hook2": "then the door\nopened and\neveryone turned",
+ "caption1": "Her mom speaks another language and never comes to school events, so she went to Family Night alone. Have you ever translated for your parents? 👇",
+ "caption2": "Tag someone whose family recipe brings everyone together 🥟",
+ "theme": "girl who translates for her shy mom goes to school Family Night alone because Mom is embarrassed by her English; Mom shows up with a tray of homemade dumplings, teaches the class to make them with Lina translating, and the class thanks her in her language",
+ "characters": {
+  "lina": {
+   "base": "kid1",
+   "shirt": "#1fa3a3",
+   "pants": "#30303c",
+   "skin": "#eec49c",
+   "hair": "long",
+   "hairColor": "#1a1410",
+   "face": "neutral"
+  },
+  "linamom": {
+   "base": "adult2",
+   "shirt": "#c8463c",
+   "pants": "#3a3440",
+   "skin": "#eec49c",
+   "hair": "bun",
+   "hairColor": "#1a1410",
+   "face": "neutral"
+  },
+  "p1": {
+   "base": "adult0",
+   "shirt": "#3a5a8a",
+   "skin": "#f7dcc0"
+  },
+  "p2": {
+   "base": "adult4",
+   "shirt": "#7a4a8a",
+   "skin": "#8a5a3c",
+   "hair": "long",
+   "hairColor": "#2a1a10"
+  },
+  "k1": {
+   "base": "kid0",
+   "shirt": "#e0a030"
+  },
+  "k2": {
+   "base": "kid5",
+   "shirt": "#5a9a3a"
+  }
+ },
+ "parts": [
+  {
+   "lines": [
+    {
+     "text": "In this town, everyone brings a parent to Family Night.",
+     "pause": 0.3,
+     "beat": {
+      "set": "classroom",
+      "time": "night",
+      "board": [
+       "Family Night",
+       "Welcome!"
+      ],
+      "cast": [
+       {
+        "who": "p1",
+        "spot": "A",
+        "face": "laugh",
+        "do": "wave"
+       },
+       {
+        "who": "k1",
+        "spot": "A",
+        "face": "laugh",
+        "do": "cheer"
+       },
+       {
+        "who": "p2",
+        "spot": "B",
+        "face": "smile",
+        "do": "clap"
+       },
+       {
+        "who": "k2",
+        "spot": "B",
+        "face": "laugh",
+        "do": "jump"
+       },
+       {
+        "who": "harlow",
+        "spot": "front",
+        "face": "smile",
+        "do": "wave"
+       }
+      ],
+      "cam": "wide",
+      "extras": 6,
+      "extrasFace": "smile"
+     }
+    },
+    {
+     "text": "Except for me.",
+     "pause": 0.6,
+     "speed": 0.95,
+     "beat": {
+      "set": "hallway",
+      "time": "night",
+      "sign": "Family Night!",
+      "cast": [
+       {
+        "who": "lina",
+        "spot": "A",
+        "face": "sad",
+        "do": "look_down"
+       }
+      ],
+      "cam": "close:0"
+     }
+    },
+    {
+     "text": "My mom speaks another language. At the store, I do all the talking for her.",
+     "pause": 0.4,
+     "beat": {
+      "set": "store",
+      "time": "day",
+      "cast": [
+       {
+        "who": "lina",
+        "spot": "A",
+        "face": "talk",
+        "do": "talk"
+       },
+       {
+        "who": "linamom",
+        "spot": "A",
+        "face": "soft",
+        "do": "stand"
+       }
+      ],
+      "cam": "two:0,1"
+     }
+    },
+    {
+     "text": "She says her English isn't good enough for school.",
+     "pause": 0.4,
+     "speed": 0.95,
+     "beat": {
+      "set": "kitchen",
+      "time": "night",
+      "cast": [
+       {
+        "who": "linamom",
+        "spot": "A",
+        "face": "sad",
+        "do": "look_down"
+       }
+      ],
+      "cam": "medium:0"
+     }
+    },
+    {
+     "text": "But at home, she makes the best dumplings in the whole world.",
+     "pause": 0.4,
+     "beat": {
+      "set": "kitchen",
+      "time": "dusk",
+      "cast": [
+       {
+        "who": "lina",
+        "spot": "table1",
+        "face": "laugh",
+        "do": "laugh"
+       },
+       {
+        "who": "linamom",
+        "spot": "table2",
+        "face": "smile",
+        "do": "stand"
+       }
+      ],
+      "props": [
+       {
+        "kind": "tray",
+        "at": "table"
+       }
+      ],
+      "cam": "two:0,1",
+      "grade": "warm"
+     }
+    },
+    {
+     "text": "Then Ms. Harlow sent a note home. Bring a dish from your family's kitchen.",
+     "pause": 0.5,
+     "beat": {
+      "set": "insert",
+      "kind": "note",
+      "text": [
+       "Family Night!",
+       "Friday at 6 PM",
+       "Bring a dish from",
+       "your family's kitchen",
+       "- Ms. Harlow"
+      ]
+     }
+    },
+    {
+     "text": "I begged her to come. She just shook her head.",
+     "pause": 0.5,
+     "speed": 0.95,
+     "beat": {
+      "set": "kitchen",
+      "time": "night",
+      "cast": [
+       {
+        "who": "lina",
+        "spot": "table1",
+        "face": "talksad",
+        "do": "talk"
+       },
+       {
+        "who": "linamom",
+        "spot": "table2",
+        "face": "sad",
+        "do": "look_down"
+       }
+      ],
+      "cam": "two:0,1"
+     }
+    },
+    {
+     "text": "So on Friday, I walked into Family Night alone.",
+     "pause": 0.4,
+     "speed": 0.95,
+     "beat": {
+      "set": "hallway",
+      "time": "night",
+      "sign": "Family Night!",
+      "cast": [
+       {
+        "who": "lina",
+        "spot": "B",
+        "face": "sad",
+        "do": "look_down",
+        "prop": "backpack"
+       }
+      ],
+      "cam": "medium:0"
+     }
+    },
+    {
+     "text": "Halfway through, the door opened. And everyone turned around.",
+     "pause": 0.8,
+     "beat": {
+      "set": "classroom",
+      "time": "night",
+      "board": [
+       "Family Night",
+       "Welcome!"
+      ],
+      "cast": [
+       {
+        "who": "lina",
+        "spot": "desk2",
+        "face": "surprised",
+        "do": "look_up"
+       }
+      ],
+      "cam": "close:0",
+      "extras": 7,
+      "extrasFace": "surprised"
+     }
+    }
+   ]
+  },
+  {
+   "lines": [
+    {
+     "text": "It was my mom. She came after all, carrying a big tray of her dumplings.",
+     "pause": 0.5,
+     "beat": {
+      "set": "classroom",
+      "time": "night",
+      "board": [
+       "Family Night",
+       "Welcome!"
+      ],
+      "cast": [
+       {
+        "who": "linamom",
+        "spot": "aisle",
+        "face": "smile",
+        "do": "give",
+        "prop": "tray"
+       }
+      ],
+      "cam": "close:0"
+     }
+    },
+    {
+     "text": "I don't have good words. So I bring food.",
+     "voice": "af_aoede:0.6+af_bella:0.4",
+     "age": "adult",
+     "pause": 0.6,
+     "speed": 0.92,
+     "beat": {
+      "set": "classroom",
+      "time": "night",
+      "board": [
+       "Family Night",
+       "Welcome!"
+      ],
+      "cast": [
+       {
+        "who": "linamom",
+        "spot": "A",
+        "face": "talk",
+        "do": "talk"
+       },
+       {
+        "who": "lina",
+        "spot": "A",
+        "face": "surprised",
+        "do": "stand"
+       }
+      ],
+      "cam": "two:0,1"
+     }
+    },
+    {
+     "text": "Ms. Harlow took one bite, and her eyes went wide.",
+     "pause": 0.4,
+     "beat": {
+      "set": "classroom",
+      "time": "night",
+      "board": [
+       "Family Night",
+       "Welcome!"
+      ],
+      "cast": [
+       {
+        "who": "harlow",
+        "spot": "front",
+        "face": "surprised",
+        "do": "stand"
+       }
+      ],
+      "props": [
+       {
+        "kind": "tray",
+        "at": "front"
+       }
+      ],
+      "cam": "close:0"
+     }
+    },
+    {
+     "text": "In five minutes, the whole tray was gone.",
+     "pause": 0.4,
+     "beat": {
+      "set": "classroom",
+      "time": "night",
+      "board": [
+       "Family Night",
+       "Welcome!"
+      ],
+      "cast": [
+       {
+        "who": "p1",
+        "spot": "A",
+        "face": "laugh",
+        "do": "laugh"
+       },
+       {
+        "who": "k1",
+        "spot": "A",
+        "face": "laugh",
+        "do": "cheer"
+       },
+       {
+        "who": "p2",
+        "spot": "B",
+        "face": "laugh",
+        "do": "clap"
+       },
+       {
+        "who": "k2",
+        "spot": "B",
+        "face": "laugh",
+        "do": "jump"
+       },
+       {
+        "who": "linamom",
+        "spot": "front",
+        "face": "smile",
+        "do": "stand"
+       }
+      ],
+      "cam": "wide",
+      "extras": 6,
+      "extrasFace": "laugh"
+     }
+    },
+    {
+     "text": "Would you teach us how to make them? Lina can help translate.",
+     "voice": "af_sarah",
+     "age": "adult",
+     "pause": 0.5,
+     "beat": {
+      "set": "classroom",
+      "time": "night",
+      "board": [
+       "Family Night",
+       "Welcome!"
+      ],
+      "cast": [
+       {
+        "who": "harlow",
+        "spot": "A",
+        "face": "talk",
+        "do": "talk"
+       },
+       {
+        "who": "linamom",
+        "spot": "A",
+        "face": "surprised",
+        "do": "stand"
+       }
+      ],
+      "cam": "two:0,1"
+     }
+    },
+    {
+     "text": "So my mom taught the whole class, and I said every word right after her.",
+     "pause": 0.4,
+     "beat": {
+      "set": "classroom",
+      "time": "night",
+      "board": [
+       "Family Night",
+       "Welcome!"
+      ],
+      "cast": [
+       {
+        "who": "linamom",
+        "spot": "front",
+        "face": "talk",
+        "do": "talk"
+       },
+       {
+        "who": "lina",
+        "spot": "A",
+        "face": "laugh",
+        "do": "talk"
+       }
+      ],
+      "cam": "two:0,1",
+      "extras": 7,
+      "extrasFace": "smile"
+     }
+    },
+    {
+     "text": "At the end, everyone said thank you in her language. She cried the happy kind.",
+     "pause": 0.5,
+     "beat": {
+      "set": "classroom",
+      "time": "night",
+      "board": [
+       "Family Night",
+       "Welcome!"
+      ],
+      "cast": [
+       {
+        "who": "linamom",
+        "spot": "front",
+        "face": "happycry",
+        "do": "stand"
+       },
+       {
+        "who": "lina",
+        "spot": "A",
+        "face": "laugh",
+        "do": "stand"
+       }
+      ],
+      "cam": "two:0,1",
+      "fx": [
+       "hearts"
+      ],
+      "extras": 7,
+      "extrasFace": "laugh"
+     }
+    },
+    {
+     "text": "In this town, everyone brings a parent to Family Night. Now, so do I.",
+     "speed": 0.95,
+     "beat": {
+      "set": "classroom",
+      "time": "night",
+      "board": [
+       "Family Night",
+       "Welcome!"
+      ],
+      "cast": [
+       {
+        "who": "lina",
+        "spot": "A",
+        "face": "laugh",
+        "do": "handhold",
+        "with": 1
+       },
+       {
+        "who": "linamom",
+        "spot": "A",
+        "face": "happycry",
+        "do": "handhold",
+        "with": 0
+       },
+       {
+        "who": "harlow",
+        "spot": "front",
+        "face": "smile",
+        "do": "clap"
+       },
+       {
+        "who": "k1",
+        "spot": "B",
+        "face": "laugh",
+        "do": "cheer"
+       }
+      ],
+      "cam": "two:0,1",
+      "fx": [
+       "confetti"
+      ]
+     }
+    }
+   ]
+  }
+ ]
+}

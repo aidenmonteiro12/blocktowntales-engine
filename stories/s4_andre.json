@@ -1,0 +1,549 @@
+{
+ "id": "s4_andre",
+ "title": "Coach Andre",
+ "label": "andre's story",
+ "narrator": "bm_fable:0.5+bm_daniel:0.5",
+ "narrator_age": "teen",
+ "key": 4,
+ "hook1": "cut from the\nteam three\nyears in a row",
+ "hook2": "the coach walked\nstraight over",
+ "caption1": "He got cut from the soccer team three years in a row, so he practiced alone in the snow every night. Have you ever not made the team? 👇",
+ "caption2": "Tag the coach who believed in you ⚽",
+ "theme": "teen cut from the winter soccer team three years in a row practices alone at the park every night; the coach sees him and asks him to coach the little kids' team (with Lily and Mia), who score their first goal and call him Coach Andre",
+ "characters": {
+  "andre": {
+   "base": "kid2",
+   "shirt": "#d4402c",
+   "pants": "#2a2a38",
+   "skin": "#b8835a",
+   "hair": "short",
+   "hairColor": "#1a1010",
+   "hoodie": true,
+   "face": "neutral"
+  },
+  "andre_w": {
+   "base": "kid2",
+   "shirt": "#d4402c",
+   "pants": "#2a2a38",
+   "skin": "#b8835a",
+   "hair": "short",
+   "hairColor": "#1a1010",
+   "coat": "#d4402c",
+   "beanie": "#2a2a38",
+   "face": "neutral"
+  },
+  "coach": {
+   "base": "adult1",
+   "shirt": "#2a5a9a",
+   "pants": "#333340",
+   "skin": "#f0c8a0",
+   "hair": "short",
+   "hairColor": "#5a3a20",
+   "coat": "#2a5a9a",
+   "cap": "#2a5a9a"
+  },
+  "andredad": {
+   "base": "adult3",
+   "shirt": "#5a6a3a",
+   "pants": "#3a3a48",
+   "skin": "#b8835a",
+   "hair": "short",
+   "hairColor": "#1a1010",
+   "glasses": true
+  },
+  "p1": {
+   "base": "kid0",
+   "shirt": "#f2f2f2",
+   "coat": "#2a5a9a"
+  },
+  "p2": {
+   "base": "kid4",
+   "shirt": "#f2f2f2",
+   "coat": "#2a5a9a",
+   "beanie": "#f2f2f2"
+  },
+  "lily_w": {
+   "base": "lily",
+   "coat": "#e890b0"
+  },
+  "mia_w": {
+   "base": "mia",
+   "coat": "#f0c040"
+  },
+  "t1": {
+   "base": "kid1",
+   "small": true,
+   "shirt": "#e0a030",
+   "coat": "#e0a030",
+   "skin": "#f7dcc0"
+  },
+  "t2": {
+   "base": "kid5",
+   "small": true,
+   "shirt": "#3a9a5a",
+   "coat": "#3a9a5a",
+   "skin": "#8a5a3c"
+  }
+ },
+ "parts": [
+  {
+   "lines": [
+    {
+     "text": "In this town, everyone's on a team.",
+     "pause": 0.3,
+     "beat": {
+      "set": "field",
+      "time": "day",
+      "weather": "snow",
+      "cast": [
+       {
+        "who": "p1",
+        "spot": "A",
+        "face": "laugh",
+        "do": "run",
+        "prop": "ball"
+       },
+       {
+        "who": "p2",
+        "spot": "B",
+        "face": "laugh",
+        "do": "cheer"
+       },
+       {
+        "who": "marcus",
+        "spot": "C",
+        "face": "laugh",
+        "do": "cheer"
+       },
+       {
+        "who": "jayden",
+        "spot": "D",
+        "face": "smile",
+        "do": "clap"
+       }
+      ],
+      "cam": "wide",
+      "extras": 5,
+      "extrasFace": "laugh",
+      "fx": [
+       "snow"
+      ]
+     }
+    },
+    {
+     "text": "Except for me.",
+     "pause": 0.6,
+     "speed": 0.95,
+     "beat": {
+      "set": "field",
+      "time": "day",
+      "weather": "snow",
+      "cast": [
+       {
+        "who": "andre_w",
+        "spot": "A",
+        "face": "sad",
+        "do": "look_down"
+       }
+      ],
+      "cam": "close:0",
+      "fx": [
+       "snow"
+      ]
+     }
+    },
+    {
+     "text": "I tried out for the winter soccer team three years in a row.",
+     "pause": 0.4,
+     "beat": {
+      "set": "field",
+      "time": "day",
+      "cast": [
+       {
+        "who": "andre",
+        "spot": "B",
+        "face": "smile",
+        "do": "stand",
+        "prop": "ball"
+       }
+      ],
+      "cam": "medium:0"
+     }
+    },
+    {
+     "text": "This year, my name still wasn't on the list.",
+     "pause": 0.5,
+     "speed": 0.95,
+     "beat": {
+      "set": "insert",
+      "kind": "sign",
+      "text": [
+       "Winter Team",
+       "Cole  Ben  Ty",
+       "Sam  Jamal  Eli",
+       "Nate  Max  Leo",
+       "See you Monday!"
+      ]
+     }
+    },
+    {
+     "text": "So every day after school, I practiced alone in the park.",
+     "pause": 0.4,
+     "beat": {
+      "set": "park",
+      "time": "dusk",
+      "weather": "snow",
+      "cast": [
+       {
+        "who": "andre_w",
+        "spot": "B",
+        "face": "neutral",
+        "do": "stand",
+        "prop": "ball"
+       }
+      ],
+      "cam": "wide",
+      "fx": [
+       "snow"
+      ]
+     }
+    },
+    {
+     "text": "Kicking the ball at the same old tree until it got dark.",
+     "pause": 0.4,
+     "speed": 0.95,
+     "beat": {
+      "set": "park",
+      "time": "night",
+      "weather": "snow",
+      "cast": [
+       {
+        "who": "andre_w",
+        "spot": "tree",
+        "face": "sad",
+        "do": "look_down",
+        "prop": "ball"
+       }
+      ],
+      "cam": "medium:0",
+      "fx": [
+       "snow"
+      ]
+     }
+    },
+    {
+     "text": "Maybe next year, buddy.",
+     "voice": "am_fenrir",
+     "age": "adult",
+     "pause": 0.4,
+     "beat": {
+      "set": "kitchen",
+      "time": "night",
+      "cast": [
+       {
+        "who": "andredad",
+        "spot": "table2",
+        "face": "talksad",
+        "do": "talk"
+       },
+       {
+        "who": "andre",
+        "spot": "table1",
+        "face": "sad",
+        "do": "look_down"
+       }
+      ],
+      "cam": "two:0,1"
+     }
+    },
+    {
+     "text": "He'd said that three years in a row too.",
+     "pause": 0.5,
+     "speed": 0.92,
+     "beat": {
+      "set": "kitchen",
+      "time": "night",
+      "cast": [
+       {
+        "who": "andre",
+        "spot": "table1",
+        "face": "sad",
+        "do": "look_down"
+       }
+      ],
+      "cam": "close:0"
+     }
+    },
+    {
+     "text": "Then one night, the coach saw me at the park. And he walked straight over.",
+     "pause": 0.8,
+     "beat": {
+      "set": "park",
+      "time": "night",
+      "weather": "snow",
+      "cast": [
+       {
+        "who": "andre_w",
+        "spot": "B",
+        "face": "surprised",
+        "do": "stand",
+        "prop": "ball"
+       },
+       {
+        "who": "coach",
+        "spot": "C",
+        "face": "neutral",
+        "do": "stand"
+       }
+      ],
+      "cam": "two:0,1",
+      "fx": [
+       "snow"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "lines": [
+    {
+     "text": "I thought he'd tell me to go home. Instead, he asked me something.",
+     "pause": 0.4,
+     "beat": {
+      "set": "park",
+      "time": "night",
+      "weather": "snow",
+      "cast": [
+       {
+        "who": "andre_w",
+        "spot": "B",
+        "face": "sad",
+        "do": "stand"
+       },
+       {
+        "who": "coach",
+        "spot": "B",
+        "face": "soft",
+        "do": "stand"
+       }
+      ],
+      "cam": "two:0,1",
+      "fx": [
+       "snow"
+      ]
+     }
+    },
+    {
+     "text": "The little kids' team needs a coach. You want the job?",
+     "voice": "bm_george:0.6+am_eric:0.4",
+     "age": "adult",
+     "pause": 0.5,
+     "beat": {
+      "set": "park",
+      "time": "night",
+      "weather": "snow",
+      "cast": [
+       {
+        "who": "coach",
+        "spot": "B",
+        "face": "talk",
+        "do": "talk"
+       }
+      ],
+      "cam": "medium:0",
+      "fx": [
+       "snow"
+      ]
+     }
+    },
+    {
+     "text": "Me? A coach? I'd never even made a team.",
+     "pause": 0.5,
+     "beat": {
+      "set": "park",
+      "time": "night",
+      "weather": "snow",
+      "cast": [
+       {
+        "who": "andre_w",
+        "spot": "B",
+        "face": "surprised",
+        "do": "talk"
+       }
+      ],
+      "cam": "close:0",
+      "fx": [
+       "snow"
+      ]
+     }
+    },
+    {
+     "text": "My new team was six little kids. Lily and Mia had never scored a goal.",
+     "pause": 0.4,
+     "beat": {
+      "set": "field",
+      "time": "day",
+      "cast": [
+       {
+        "who": "andre_w",
+        "spot": "B",
+        "face": "soft",
+        "do": "stand"
+       },
+       {
+        "who": "lily_w",
+        "spot": "C",
+        "face": "smile",
+        "do": "wave"
+       },
+       {
+        "who": "mia_w",
+        "spot": "C",
+        "face": "smile",
+        "do": "jump"
+       },
+       {
+        "who": "t1",
+        "spot": "A",
+        "face": "smile",
+        "do": "wave"
+       },
+       {
+        "who": "t2",
+        "spot": "A",
+        "face": "laugh",
+        "do": "jump"
+       }
+      ],
+      "cam": "wide"
+     }
+    },
+    {
+     "text": "So I taught them everything I'd practiced at that old tree.",
+     "pause": 0.4,
+     "beat": {
+      "set": "field",
+      "time": "day",
+      "cast": [
+       {
+        "who": "andre_w",
+        "spot": "B",
+        "face": "talk",
+        "do": "talk"
+       },
+       {
+        "who": "lily_w",
+        "spot": "B",
+        "face": "laugh",
+        "do": "hold",
+        "prop": "ball"
+       }
+      ],
+      "cam": "two:0,1"
+     }
+    },
+    {
+     "text": "At our first game, Lily kicked the ball as hard as she could. Goal!",
+     "pause": 0.5,
+     "beat": {
+      "set": "field",
+      "time": "day",
+      "cast": [
+       {
+        "who": "lily_w",
+        "spot": "goal",
+        "face": "laugh",
+        "do": "cheer"
+       },
+       {
+        "who": "mia_w",
+        "spot": "goal",
+        "face": "laugh",
+        "do": "jump"
+       }
+      ],
+      "cam": "two:0,1",
+      "fx": [
+       "confetti"
+      ]
+     }
+    },
+    {
+     "text": "Coach Andre! We did it!",
+     "voice": "af_sky",
+     "age": "child",
+     "pause": 0.6,
+     "beat": {
+      "set": "field",
+      "time": "day",
+      "cast": [
+       {
+        "who": "lily_w",
+        "spot": "B",
+        "face": "laugh",
+        "do": "talk"
+       },
+       {
+        "who": "andre_w",
+        "spot": "B",
+        "face": "happycry",
+        "do": "laugh"
+       }
+      ],
+      "cam": "two:0,1"
+     }
+    },
+    {
+     "text": "In this town, everyone's on a team. Now, so am I.",
+     "speed": 0.95,
+     "beat": {
+      "set": "field",
+      "time": "day",
+      "cast": [
+       {
+        "who": "andre_w",
+        "spot": "B",
+        "face": "laugh",
+        "do": "cheer"
+       },
+       {
+        "who": "lily_w",
+        "spot": "B",
+        "face": "laugh",
+        "do": "cheer"
+       },
+       {
+        "who": "mia_w",
+        "spot": "C",
+        "face": "laugh",
+        "do": "jump"
+       },
+       {
+        "who": "t1",
+        "spot": "C",
+        "face": "laugh",
+        "do": "cheer"
+       },
+       {
+        "who": "coach",
+        "spot": "A",
+        "face": "smile",
+        "do": "clap"
+       },
+       {
+        "who": "andredad",
+        "spot": "A",
+        "face": "happycry",
+        "do": "clap"
+       }
+      ],
+      "cam": "wide",
+      "fx": [
+       "confetti"
+      ]
+     }
+    }
+   ]
+  }
+ ]
+}

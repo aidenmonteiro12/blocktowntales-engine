@@ -355,5 +355,21 @@
   ],
   "part1_at": "2027-01-04T20:00:00-05:00",
   "made": "2026-12-31"
+ },
+ {
+  "id": "s4_lina",
+  "title": "Lina's Family Night",
+  "theme": "girl who translates for her shy mom goes to school Family Night alone because Mom is embarrassed by her English; Mom shows up with a tray of homemade dumplings, teaches the class to make them with Lina translating, and the class thanks her in her language",
+  "narrator": "bf_lily:0.6+af_alloy:0.4",
+  "characters": [
+   "lina",
+   "linamom",
+   "p1",
+   "p2",
+   "k1",
+   "k2"
+  ],
+  "part1_at": "2027-01-05T17:00:00-05:00",
+  "made": "2027-01-01"
  }
 ]
